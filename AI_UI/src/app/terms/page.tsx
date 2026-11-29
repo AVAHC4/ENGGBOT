@@ -11,7 +11,7 @@ export default function TermsPage() {
 
       <ScrollProgress className="fixed left-0 right-0 top-0 z-50 h-[3px] bg-white shadow-[0_0_15px_rgba(255,255,255,0.8)] drop-shadow-[0_0_8px_rgba(255,255,255,0.6)]" containerRef={containerRef} />
 
-      <div className="mx-auto w-full max-w-4xl px-6 pt-20 pb-0">
+      <div className="mx-auto w-full max-w-4xl px-6 pt-10 pb-0">
         <h1 className="mb-0 text-3xl font-bold">Terms and Conditions</h1>
         <p className="text-muted-foreground">
           Please read these Terms and Conditions carefully before using this application.
@@ -24,7 +24,7 @@ export default function TermsPage() {
         className="mx-auto w-full max-w-4xl overflow-y-auto px-6 pb-24"
         style={{ maxHeight: 'calc(100vh - 8rem)' }}
       >
-        <section className="space-y-4 pb-10">
+        <section className="space-y-4 pb-10 pt-5">
           <h2 className="text-xl font-semibold">1. Acceptance of Terms</h2>
           <p>
             By accessing or using the Service (&quot;Service&quot;), you agree to these Terms and our Privacy Policy. If you do not agree,
