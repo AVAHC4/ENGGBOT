@@ -14,15 +14,13 @@ export async function GET(req: NextRequest) {
             return NextResponse.json({ error: 'Missing email' }, { status: 400 });
         }
 
-         
+
         let { data, error } = await supabaseAdmin
             .from('conversations')
             .select('id, title, pinned, created_at, updated_at')
             .eq('user_email', email)
             .order('updated_at', { ascending: false });
 
-        // Keep existing conversation history accessible until the optional
-        // pinning migration has been deployed.
         if (error && isMissingPinnedColumn(error)) {
             const fallback = await supabaseAdmin
                 .from('conversations')
@@ -43,15 +41,15 @@ export async function GET(req: NextRequest) {
     }
 }
 
- 
- 
- 
+
+
+
 export async function POST(req: NextRequest) {
     try {
         const body = await req.json();
         const email = (body?.email || '').toLowerCase();
         const title = body?.title || 'New Conversation';
-        const id = body?.id;  
+        const id = body?.id;
         const pinned = body?.pinned === true;
 
         console.log('[API] POST /api/conversations - Creating conversation:', { email, title, id: id?.substring(0, 8) });
@@ -60,14 +58,14 @@ export async function POST(req: NextRequest) {
             return NextResponse.json({ error: 'Missing email' }, { status: 400 });
         }
 
-         
+
         const insertData: any = {
             user_email: email,
             title,
             pinned,
         };
 
-         
+
         if (id) {
             insertData.id = id;
         }
