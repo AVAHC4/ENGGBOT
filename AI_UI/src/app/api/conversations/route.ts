@@ -22,7 +22,7 @@ export async function GET(req: NextRequest) {
             .order('updated_at', { ascending: false });
 
         // Keep existing conversation history accessible until the optional
-        // pinning migration has been deployed.
+
         if (error && isMissingPinnedColumn(error)) {
             const fallback = await supabaseAdmin
                 .from('conversations')
