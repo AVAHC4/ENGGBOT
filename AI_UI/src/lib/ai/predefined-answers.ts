@@ -7,7 +7,7 @@ interface PredefinedEntry {
 }
 
 const PREDEFINED_QA: PredefinedEntry[] = [
-  // ── 1. Operating System ────────────────────────────────────────
+  // ── 1. Operating System ───────────────────────────────────────
   {
     keywords: [
       'what is an operating system',
