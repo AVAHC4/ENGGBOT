@@ -10,9 +10,8 @@ export const LANGUAGE_IDS = {
   javascript: 63,
   java: 91,
   c: 50,
-  cpp: 53,
+  cpp: 54,
 };
-
 
 
 export function mapLanguageId(languageId: string): number {
