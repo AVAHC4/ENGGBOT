@@ -10,7 +10,7 @@ export const LANGUAGE_IDS = {
   javascript: 63,
   java: 91,
   c: 50,
-  cpp: 54,
+  cpp: 53,
 };
 
 
