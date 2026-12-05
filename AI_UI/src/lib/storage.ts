@@ -137,7 +137,7 @@ async function saveConversationToDatabase(id: string, messages: any[], title?: s
 
     if (!knownConversations.has(id)) {
       let generatedTitle: string | undefined = title;
-      const esponse = await fetch(`/api/conversations/${id}?email=${encodeURIComponent(email)}`);
+      const response = await fetch(`/api/conversations/${id}?email=${encodeURIComponent(email)}`);
 
 
       let conversationExists = false;
