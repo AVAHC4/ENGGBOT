@@ -14,6 +14,7 @@ export const LANGUAGE_IDS = {
 };
 
 
+
 export function mapLanguageId(languageId: string): number {
   return LANGUAGE_IDS[languageId as keyof typeof LANGUAGE_IDS] || 71;
 }
