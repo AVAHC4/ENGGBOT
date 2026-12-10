@@ -1,0 +1,123 @@
+.trigger {
+  display: inline-grid;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  place-items: center;
+  position: relative;
+  border-radius: 50%;
+  color: rgb(255 255 255 / 75%);
+  cursor: pointer;
+}
+
+.trigger::before {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgb(255 255 255 / 16%);
+  border-radius: inherit;
+  background: linear-gradient(rgb(255 255 255 / 14%), rgb(255 255 255 / 4%));
+  content: "";
+}
+
+.triggerIcon {
+  position: relative;
+}
+
+.trigger:hover {
+  color: white;
+}
+
+.trigger:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+
+.trigger::before,
+.triggerIcon {
+  transition: opacity 90ms ease-out 140ms;
+}
+
+.trigger[data-state="open"]::before,
+.trigger[data-state="open"] .triggerIcon {
+  opacity: 0;
+  transition-delay: 0ms;
+}
+
+.content {
+  --glass-top: 0px;
+  --glass-right: calc(100% - 24px);
+  --glass-bottom: calc(100% - 24px);
+  --glass-left: 0px;
+  --glass-origin: inset(var(--glass-top) var(--glass-right) var(--glass-bottom) var(--glass-left) round 12px);
+
+  z-index: 49;
+  min-width: 11.5rem;
+  padding: 4px;
+  border: 1px solid rgb(255 255 255 / 18%);
+  border-radius: 16px;
+  outline: none;
+  background: linear-gradient(155deg, rgb(255 255 255 / 12%), transparent 65%), rgb(25 27 32 / 88%);
+  box-shadow: inset 0 1px rgb(255 255 255 / 10%), 0 12px 36px rgb(0 0 0 / 34%);
+  backdrop-filter: blur(22px) saturate(1.4);
+}
+
+.content[data-align="end"] {
+  --glass-right: 0px;
+  --glass-left: calc(100% - 24px);
+}
+
+.content[data-side="top"] {
+  --glass-top: calc(100% - 24px);
+  --glass-bottom: 0px;
+}
+
+.content[data-state="open"] {
+  animation: pour 260ms cubic-bezier(0.2, 0.8, 0.25, 1) both;
+}
+
+.content[data-state="closed"] {
+  animation: retract 190ms cubic-bezier(0.45, 0, 0.6, 1) both;
+  pointer-events: none;
+}
+
+.content[data-state="open"] .items {
+  animation: reveal 180ms ease-out 45ms both;
+}
+
+.content[data-state="closed"] .items {
+  animation: reveal 70ms ease-in reverse both;
+}
+
+@keyframes pour {
+  from { clip-path: var(--glass-origin); }
+  to { clip-path: inset(-36px round 16px); }
+}
+
+@keyframes retract {
+  from { clip-path: inset(-36px round 16px); }
+  to { clip-path: var(--glass-origin); }
+}
+
+@keyframes reveal {
+  from { opacity: 0; filter: blur(3px); }
+  to { opacity: 1; filter: blur(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trigger::before,
+  .triggerIcon {
+    transition: none;
+  }
+
+  .content[data-state],
+  .content[data-state] .items {
+    animation: none;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .content {
+    background: #25262c;
+    backdrop-filter: none;
+  }
+}

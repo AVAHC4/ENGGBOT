@@ -13,10 +13,16 @@ import {
   AlertDialogHeader,
   AlertDialogTitle,
 } from "@/components/ui/alert-dialog"
+import {
+  GlassMenu,
+  GlassMenuContent,
+  GlassMenuItem,
+  GlassMenuSeparator,
+  GlassMenuTrigger,
+} from "@/components/liquid-glass/glass-menu"
 import { Button } from "@/components/ui/button"
-import { Input } from "@/components/ui/input"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
-import { MoreVertical, Search, Paperclip, Smile, Plus, X, Sparkles, ChevronDown, Trash2 } from "lucide-react"
+import { Ellipsis, MoreVertical, Search, Paperclip, Smile, Plus, X, Trash2 } from "lucide-react"
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu"
 import { TeamManagementDialog } from "@/components/teams/team-management-dialog"
 import { AddPeopleDialog } from "@/components/teams/add-people-dialog"
@@ -99,9 +105,8 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
   const [showTeamManagement, setShowTeamManagement] = useState(false)
   const [showAddPeople, setShowAddPeople] = useState(false)
   const [hiddenMessageIds, setHiddenMessageIds] = useState<Set<string>>(new Set())
-  const [contextMenu, setContextMenu] = useState<{ x: number; y: number; message: Message; isOwn: boolean } | null>(null)
+  const [openMessageMenuId, setOpenMessageMenuId] = useState<string | null>(null)
   const [pendingDelete, setPendingDelete] = useState<{ messageId: string; scope: DeleteScope } | null>(null)
-  const [dotMenu, setDotMenu] = useState<string | null>(null)
   const [teamMembers, setTeamMembers] = useState(0)
   const [showSearch, setShowSearch] = useState(false)
   const [searchQuery, setSearchQuery] = useState("")
@@ -121,7 +126,7 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
 
   useEffect(() => {
     setPendingDelete(null)
-    setContextMenu(null)
+    setOpenMessageMenuId(null)
     if (!selectedTeamId) {
       const empty = new Set<string>()
       setHiddenMessageIds(empty)
@@ -133,19 +138,6 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
     hiddenMessageIdsRef.current = loaded
     setHiddenMessageIds(loaded)
   }, [selectedTeamId])
-
-  useEffect(() => {
-    const closeMenu = () => { setContextMenu(null); setDotMenu(null) }
-    window.addEventListener('click', closeMenu)
-    window.addEventListener('scroll', closeMenu, true)
-    window.addEventListener('resize', closeMenu)
-    return () => {
-      window.removeEventListener('click', closeMenu)
-      window.removeEventListener('scroll', closeMenu, true)
-      window.removeEventListener('resize', closeMenu)
-    }
-  }, [])
-
 
   useEffect(() => {
     if (!selectedTeamId) {
@@ -367,21 +359,13 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
     }
   }
 
-  const handleContextMenu = (event: React.MouseEvent<HTMLDivElement>, msg: Message) => {
+  const handleContextMenu = (event: React.MouseEvent<HTMLDivElement>, messageId: string) => {
     event.preventDefault()
-    const target = event.currentTarget
-    const rect = target.getBoundingClientRect()
-    setContextMenu({
-      x: msg.isOwn ? rect.left : rect.right,
-      y: rect.top + rect.height / 2,
-      message: msg,
-      isOwn: msg.isOwn,
-    })
+    setOpenMessageMenuId(messageId)
   }
 
   const requestDelete = (messageId: string, scope: DeleteScope) => {
     setPendingDelete({ messageId, scope })
-    setContextMenu(null)
   }
 
   const handleDeleteForMe = (messageId: string) => {
@@ -554,7 +538,7 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
         </div>
       )}
 
-      <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-transparent">
+      <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-transparent" onScroll={() => setOpenMessageMenuId(null)}>
         {messages.length === 0 ? (
           <div className="flex items-center justify-center h-full">
             <div className="text-center">
@@ -612,7 +596,7 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
                     style={{
                       borderRadius: msg.isOwn ? '20px 20px 6px 20px' : '20px 20px 20px 6px'
                     }}
-                    onContextMenu={(event) => handleContextMenu(event, msg)}
+                    onContextMenu={(event) => handleContextMenu(event, msg.id)}
                   >
                     {/* Liquid glass highlight effect */}
                     <div
@@ -627,28 +611,39 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
                       <p className="text-[11px] opacity-60">
                         {msg.timestamp}
                       </p>
-                      <button
-                        className="teams-msg-dot"
-                        onClick={(e) => {
-                          e.stopPropagation()
-                          e.nativeEvent.stopImmediatePropagation()
-                          // Use the message bubble's rect (grandparent), same as right-click
-                          const bubbleEl = e.currentTarget.parentElement?.parentElement
-                          if (!bubbleEl) return
-                          const rect = bubbleEl.getBoundingClientRect()
-                          setTimeout(() => {
-                            setContextMenu({
-                              x: msg.isOwn ? rect.left : rect.right,
-                              y: rect.top + rect.height / 2,
-                              message: msg,
-                              isOwn: msg.isOwn,
-                            })
-                          }, 0)
+                      <GlassMenu
+                        modal={false}
+                        open={openMessageMenuId === msg.id}
+                        onOpenChange={(open) => {
+                          setOpenMessageMenuId((current) => {
+                            if (open) return msg.id
+                            return current === msg.id ? null : current
+                          })
                         }}
-                        aria-label="Message options"
                       >
-                        <ChevronDown size={12} />
-                      </button>
+                        <GlassMenuTrigger
+                          aria-label="Message options"
+                          onClick={() => setOpenMessageMenuId((current) => current === msg.id ? null : msg.id)}
+                        >
+                          <Ellipsis size={14} aria-hidden />
+                        </GlassMenuTrigger>
+                        <GlassMenuContent
+                          align={msg.isOwn ? "end" : "start"}
+                          onCloseAutoFocus={(event) => {
+                            if (pendingDelete) event.preventDefault()
+                          }}
+                        >
+                          <GlassMenuItem onSelect={() => requestDelete(msg.id, "me")}>
+                            <Trash2 aria-hidden />
+                            Delete for me
+                          </GlassMenuItem>
+                          <GlassMenuSeparator />
+                          <GlassMenuItem destructive onSelect={() => requestDelete(msg.id, "everyone")}>
+                            <Trash2 aria-hidden />
+                            Delete for everyone
+                          </GlassMenuItem>
+                        </GlassMenuContent>
+                      </GlassMenu>
                     </div>
                   </div>
                 </div>
@@ -656,30 +651,6 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
             ))
         )}
       </div>
-
-      {contextMenu && (
-        <div
-          className="fixed z-50 min-w-[180px] rounded-md border border-border bg-popover text-popover-foreground shadow-lg"
-          style={{
-            top: contextMenu.y,
-            left: contextMenu.isOwn ? contextMenu.x - 8 : contextMenu.x + 8,
-            transform: contextMenu.isOwn ? 'translate(-100%, -50%)' : 'translate(0%, -50%)',
-          }}
-        >
-          <button
-            className="w-full px-3 py-2 text-left text-sm hover:bg-muted"
-            onClick={() => requestDelete(contextMenu.message.id, "me")}
-          >
-            Delete for me
-          </button>
-          <button
-            className="w-full px-3 py-2 text-left text-sm text-destructive hover:bg-destructive/10"
-            onClick={() => requestDelete(contextMenu.message.id, "everyone")}
-          >
-            Delete for everyone
-          </button>
-        </div>
-      )}
 
       {pendingDelete && (
         <AlertDialog
