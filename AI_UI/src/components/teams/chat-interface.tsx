@@ -3,6 +3,16 @@
 import type React from "react"
 
 import { useEffect, useRef, useState } from "react"
+import {
+  AlertDialog,
+  AlertDialogAction,
+  AlertDialogCancel,
+  AlertDialogContent,
+  AlertDialogDescription,
+  AlertDialogFooter,
+  AlertDialogHeader,
+  AlertDialogTitle,
+} from "@/components/ui/alert-dialog"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
@@ -23,6 +33,8 @@ interface Message {
   avatar?: string
   serverTs?: string
 }
+
+type DeleteScope = "me" | "everyone"
 
 interface Team {
   id: string
@@ -88,6 +100,7 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
   const [showAddPeople, setShowAddPeople] = useState(false)
   const [hiddenMessageIds, setHiddenMessageIds] = useState<Set<string>>(new Set())
   const [contextMenu, setContextMenu] = useState<{ x: number; y: number; message: Message; isOwn: boolean } | null>(null)
+  const [pendingDelete, setPendingDelete] = useState<{ messageId: string; scope: DeleteScope } | null>(null)
   const [dotMenu, setDotMenu] = useState<string | null>(null)
   const [teamMembers, setTeamMembers] = useState(0)
   const [showSearch, setShowSearch] = useState(false)
@@ -107,6 +120,8 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
   }, [hiddenMessageIds])
 
   useEffect(() => {
+    setPendingDelete(null)
+    setContextMenu(null)
     if (!selectedTeamId) {
       const empty = new Set<string>()
       setHiddenMessageIds(empty)
@@ -364,29 +379,41 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
     })
   }
 
-  const handleDeleteForMe = (msg: Message) => {
-    if (!selectedTeamId) return
-    const u = getCurrentUser()
-    const next = new Set(hiddenMessageIdsRef.current)
-    next.add(msg.id)
-    hiddenMessageIdsRef.current = next
-    setHiddenMessageIds(next)
-    persistHiddenMessages(selectedTeamId, u.email, next)
-    setMessages((prev) => prev.filter((m) => m.id !== msg.id))
+  const requestDelete = (messageId: string, scope: DeleteScope) => {
+    setPendingDelete({ messageId, scope })
     setContextMenu(null)
   }
 
-  const handleDeleteForEveryone = async (msg: Message) => {
+  const handleDeleteForMe = (messageId: string) => {
+    if (!selectedTeamId) return
+    const u = getCurrentUser()
+    const next = new Set(hiddenMessageIdsRef.current)
+    next.add(messageId)
+    hiddenMessageIdsRef.current = next
+    setHiddenMessageIds(next)
+    persistHiddenMessages(selectedTeamId, u.email, next)
+    setMessages((prev) => prev.filter((m) => m.id !== messageId))
+  }
+
+  const handleDeleteForEveryone = async (messageId: string) => {
     if (!selectedTeamId) return
     const u = getCurrentUser()
     try {
-      await deleteTeamMessage(selectedTeamId, msg.id, u.email)
-      setMessages((prev) => prev.filter((m) => m.id !== msg.id))
+      await deleteTeamMessage(selectedTeamId, messageId, u.email)
+      setMessages((prev) => prev.filter((m) => m.id !== messageId))
     } catch (error) {
       console.error('Failed to delete message', error)
       alert('Unable to delete message for everyone')
-    } finally {
-      setContextMenu(null)
+    }
+  }
+
+  const confirmDelete = () => {
+    if (!pendingDelete) return
+    const { messageId, scope } = pendingDelete
+    if (scope === "me") {
+      handleDeleteForMe(messageId)
+    } else {
+      void handleDeleteForEveryone(messageId)
     }
   }
 
@@ -641,17 +668,45 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
         >
           <button
             className="w-full px-3 py-2 text-left text-sm hover:bg-muted"
-            onClick={() => handleDeleteForMe(contextMenu.message)}
+            onClick={() => requestDelete(contextMenu.message.id, "me")}
           >
             Delete for me
           </button>
           <button
             className="w-full px-3 py-2 text-left text-sm text-destructive hover:bg-destructive/10"
-            onClick={() => handleDeleteForEveryone(contextMenu.message)}
+            onClick={() => requestDelete(contextMenu.message.id, "everyone")}
           >
             Delete for everyone
           </button>
         </div>
+      )}
+
+      {pendingDelete && (
+        <AlertDialog
+          open
+          onOpenChange={(open) => {
+            if (!open) setPendingDelete(null)
+          }}
+        >
+          <AlertDialogContent>
+            <AlertDialogHeader>
+              <AlertDialogTitle>
+                {pendingDelete.scope === "me" ? "Delete for me?" : "Delete for everyone?"}
+              </AlertDialogTitle>
+              <AlertDialogDescription>
+                {pendingDelete.scope === "me"
+                  ? "This message will be removed from your view. Other team members will still see it."
+                  : "This message will be removed from the chat for all team members."}
+              </AlertDialogDescription>
+            </AlertDialogHeader>
+            <AlertDialogFooter>
+              <AlertDialogCancel>Cancel</AlertDialogCancel>
+              <AlertDialogAction onClick={confirmDelete} className="bg-destructive text-destructive-foreground hover:bg-destructive/90">
+                {pendingDelete.scope === "me" ? "Delete for me" : "Delete for everyone"}
+              </AlertDialogAction>
+            </AlertDialogFooter>
+          </AlertDialogContent>
+        </AlertDialog>
       )}
 
       {/* Liquid Glass Input */}
