@@ -4,7 +4,6 @@ import React from "react"
 import { Bot, FileText, RotateCw, Search, SendIcon, Mic, MicOff, Loader2 } from "lucide-react"
 import { useState, useRef } from "react"
 
-// VoiceInput component inline
 interface VoiceInputProps {
   onTranscription: (text: string) => void;
   disabled?: boolean;
@@ -110,8 +109,8 @@ const VoiceInput: React.FC<VoiceInputProps> = ({ onTranscription, disabled = fal
         onClick={isRecording ? stopRecording : startRecording}
         disabled={disabled || isProcessing}
         className={`p-2 rounded-full transition-all ${isRecording
-            ? 'bg-red-500 text-white animate-pulse'
-            : 'bg-zinc-800 text-zinc-300 hover:bg-zinc-700'
+          ? 'bg-red-500 text-white animate-pulse'
+          : 'bg-zinc-800 text-zinc-300 hover:bg-zinc-700'
           } ${disabled || isProcessing ? 'opacity-50 cursor-not-allowed' : ''}`}
         title={isRecording ? "Stop recording" : "Start voice input"}
       >
