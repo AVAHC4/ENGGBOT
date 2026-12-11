@@ -133,7 +133,7 @@ const VoiceInput: React.FC<VoiceInputProps> = ({ onTranscription, disabled = fal
   );
 };
 
-
+// Mock component replacements for missing modules
 const Button = ({ className, disabled, onClick, children }) => (
   <button className={className} disabled={disabled} onClick={onClick}>
     {children}
