@@ -5,7 +5,7 @@ import bcrypt from "bcrypt";
 
 const BASE_URL = process.env.NODE_ENV === 'production'
     ? 'https://enggbot.vercel.app'
-    : (process.env.BASE_URL || process.env.CLIENT_URL || 'http://localhost:3000');
+    : (process.env.BASE_URL || process.env.CLIENT_URL || 'http://localhost:5173');
 
 const AUTH_REDIRECT_URL = process.env.NODE_ENV === 'production'
     ? `${BASE_URL}/AI_UI/?auth_success=true`

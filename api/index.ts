@@ -86,7 +86,7 @@ async function main() {
   // Middleware
   app.use(cors({
     origin: [
-      process.env.CLIENT_URL || "http://localhost:3000",
+      process.env.CLIENT_URL || "http://localhost:5173",
       "http://localhost:5173",
       "https://enggbot.vercel.app",
       "http://localhost:3001",
@@ -130,7 +130,7 @@ async function main() {
     const config = {
       clientID: process.env.GOOGLE_CLIENT_ID || "Not set",
       clientSecret: process.env.GOOGLE_CLIENT_SECRET ? "Set (length: " + process.env.GOOGLE_CLIENT_SECRET.length + ")" : "Not set",
-      callbackURL: `${process.env.CLIENT_URL || 'http://localhost:3000'}/api/auth/google/callback`,
+      callbackURL: `${process.env.CLIENT_URL || 'http://localhost:5173'}/api/auth/google/callback`,
       sessionSecret: process.env.SESSION_SECRET ? "Set (length: " + process.env.SESSION_SECRET.length + ")" : "Not set",
     };
     res.json({

@@ -37,7 +37,7 @@ export const initGoogleAuth = (app: any) => {
 
   const BASE_URL = process.env.NODE_ENV === 'production'
     ? 'https://enggbot.vercel.app'
-    : (process.env.BASE_URL || process.env.CLIENT_URL || 'http://localhost:3000');
+    : (process.env.BASE_URL || process.env.CLIENT_URL || 'http://localhost:5173');
 
   const CALLBACK_URL = process.env.NODE_ENV === 'production'
     ? 'https://enggbot.vercel.app/api/auth/google/callback'

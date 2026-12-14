@@ -17,7 +17,7 @@ GOOGLE_CLIENT_SECRET=your-google-client-secret
 SESSION_SECRET=your-session-secret-key
 
 # Client URL Configuration
-CLIENT_URL=http://localhost:3000
+CLIENT_URL=http://localhost:5173
 
 # Supabase Configuration
 SUPABASE_URL=your-supabase-url
