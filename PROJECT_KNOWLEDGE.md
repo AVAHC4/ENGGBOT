@@ -53,7 +53,7 @@ This document provides a comprehensive overview of the ENGGBOT project, includin
 ├── AI_UI/                  # AI/Python scripts (e.g., speech_recognition.py)
 ├── python-clients/         # NVIDIA Riva Python clients (cloned dynamically)
 ├── package.json            # Root project dependencies and NPM scripts
-├── vite.config.ts          # Vite configuration (proxies /api to localhost:5173)
+├── vite.config.ts          # Vite configuration (proxies /api to localhost:3000)
 ├── tailwind.config.ts      # Tailwind CSS configuration
 └── PROJECT_DESCRIPTION.md  # Original project documentation
 ```
@@ -68,7 +68,7 @@ The frontend uses `wouter` for routing. Key routes include:
 - `/test-riva` - A test page for NVIDIA Riva integration.
 
 ### Backend APIs & Proxies
-- **Vite Proxy (`vite.config.ts`)**: In development, Vite runs on port `5173` and proxies any request starting with `/api` to `http://localhost:5173`.
+- **Vite Proxy (`vite.config.ts`)**: In development, Vite runs on port `5173` and proxies any request starting with `/api` to `http://localhost:3000`.
 - **Main Server (`api/index.ts`)**: Initializes `dotenv`, connects to Supabase, configures Express sessions, and sets up Passport.js for OAuth. Exposes `/api/auth/*` and `/api/user`.
 - **Speech Server (`server/routes.ts`)**: Exposes `/transcribe` and `/speech-to-text`. It uses `multer` to handle audio uploads, then uses `child_process.exec` to run Python scripts (`transcribe_file_offline.py` or `speech_recognition.py`) that communicate with NVIDIA Riva services.
 
