@@ -24,6 +24,14 @@
     --input: 214.3 31.8% 91.4%;
     --ring: 222.2 84% 4.9%;
     --radius: 0.5rem;
+    --card-deal-bg: #ffffff;
+    --card-deal-ink: #0f172a;
+    --card-deal-mute: #475569;
+    --card-deal-border: rgba(15, 23, 42, 0.1);
+    --card-deal-tint: #2563eb;
+    --card-deal-tint-ink: #ffffff;
+    --card-deal-shade: #1e293b;
+    --card-deal-glow: 0.48;
   }
 
   .dark {
@@ -46,6 +54,14 @@
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
     --ring: 212.7 26.8% 83.9%;
+    --card-deal-bg: #05070c;
+    --card-deal-ink: #f8fafc;
+    --card-deal-mute: #94a3b8;
+    --card-deal-border: rgba(255, 255, 255, 0.09);
+    --card-deal-tint: #0a45ff;
+    --card-deal-tint-ink: #ffffff;
+    --card-deal-shade: #020617;
+    --card-deal-glow: 0.95;
   }
 
   * {
