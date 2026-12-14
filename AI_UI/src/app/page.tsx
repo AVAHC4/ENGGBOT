@@ -15,13 +15,13 @@ export default function Home() {
   const router = useRouter();
 
   useEffect(() => {
-     
+
     const authenticated = checkExternalAuth();
     setIsAuthenticated(authenticated);
     setIsLoading(false);
 
     if (!authenticated) {
-      window.location.href = process.env.NEXT_PUBLIC_MAIN_APP_URL || 'http://localhost:3000/login';
+      window.location.href = process.env.NEXT_PUBLIC_MAIN_APP_URL || 'http://localhost:5173/login';
     }
   }, []);
 
@@ -33,7 +33,7 @@ export default function Home() {
     );
   }
 
-   
+
   if (isAuthenticated) {
     return (
       <main className="min-h-screen chat-page overflow-hidden">
