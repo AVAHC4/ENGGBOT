@@ -91,22 +91,24 @@ export default function Home() {
   }
 
   return (
-    <div className="min-h-screen relative overflow-hidden bg-background">
+    <div className="min-h-screen relative overflow-x-clip bg-background">
       <BackgroundPaths />
-      <div className="relative z-10 container mx-auto px-4 md:px-0">
-        <HeroSection />
+      <div className="relative z-10">
+        <div className="container mx-auto px-4 md:px-0">
+          <HeroSection />
 
-        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-100px" }} variants={fadeInUp}>
-          <ContentSection />
-        </motion.div>
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-100px" }} variants={fadeInUp}>
+            <ContentSection />
+          </motion.div>
+        </div>
 
-        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-100px" }} variants={fadeInUp}>
-          <FeaturesSection />
-        </motion.div>
+        <FeaturesSection />
 
-        <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-50px" }} variants={fadeInUp}>
-          <FooterSection />
-        </motion.div>
+        <div className="container mx-auto px-4 md:px-0">
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true, margin: "-50px" }} variants={fadeInUp}>
+            <FooterSection />
+          </motion.div>
+        </div>
       </div>
     </div>
   );

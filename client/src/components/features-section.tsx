@@ -1,66 +1,115 @@
-import { Cpu, Fingerprint, Pencil, Settings2, Sparkles, Zap } from "lucide-react"
+import { Cpu, Fingerprint, Pencil, Settings2, Sparkles, Zap, type LucideIcon } from "lucide-react"
 import { motion } from "framer-motion"
+import { CardDeal, type DealCard } from "@/components/ui/card-deal"
 
-const containerVariants = {
-  hidden: { opacity: 0 },
-  visible: {
-    opacity: 1,
-    transition: {
-      staggerChildren: 0.1,
-      delayChildren: 0.2
-    }
-  }
+type FeatureItem = {
+  icon: LucideIcon
+  accentClass: string
+  title: string
+  description: string
 }
 
-const itemVariants = {
-  hidden: { opacity: 0, y: 30, filter: "blur(5px)" },
-  visible: { 
-    opacity: 1, 
-    y: 0, 
-    filter: "blur(0px)",
-    transition: { type: "spring", bounce: 0.4, duration: 1 } 
+const features: FeatureItem[] = [
+  {
+    icon: Zap,
+    accentClass: "[--card-accent:#2563eb] dark:[--card-accent:#60a5fa]",
+    title: "Instant Answers",
+    description: "Get explanations sourced directly from professors' notes, slides, and textbooks in seconds.",
+  },
+  {
+    icon: Cpu,
+    accentClass: "[--card-accent:#9333ea] dark:[--card-accent:#c084fc]",
+    title: "Faculty-Validated Content",
+    description: "All answers are cross-checked with university materials to ensure accuracy.",
+  },
+  {
+    icon: Fingerprint,
+    accentClass: "[--card-accent:#059669] dark:[--card-accent:#34d399]",
+    title: "Privacy-First Design",
+    description: "No personal data collection. Your queries and history remain confidential.",
+  },
+  {
+    icon: Pencil,
+    accentClass: "[--card-accent:#d97706] dark:[--card-accent:#fbbf24]",
+    title: "Multilingual Support",
+    description: "Ask questions in English, Hindi, Telugu, or Tamil for seamless understanding.",
+  },
+  {
+    icon: Settings2,
+    accentClass: "[--card-accent:#db2777] dark:[--card-accent:#f472b6]",
+    title: "Exam Prep Tools",
+    description: "Access interactive past papers and quizzes to test your knowledge.",
+  },
+  {
+    icon: Sparkles,
+    accentClass: "[--card-accent:#4f46e5] dark:[--card-accent:#818cf8]",
+    title: "Open-Source Ecosystem",
+    description: "Built with free, customizable tools like LangChain and Mistral-7B for transparency and scalability.",
+  },
+]
+
+const cards: DealCard[] = features.map((feature) => {
+  const Icon = feature.icon
+  return {
+    label: `${feature.title}: ${feature.description}`,
+    content: (
+      <div
+        className="flex h-full w-full flex-col border"
+        style={{
+          borderRadius: "var(--radius)",
+          padding: "7.5cqw",
+          backgroundColor: "var(--deal-bg, var(--card-deal-bg))",
+          borderColor: "var(--deal-border, var(--card-deal-border))",
+          color: "var(--deal-ink, var(--card-deal-ink))",
+        }}
+      >
+        <div
+          className={`inline-flex shrink-0 items-center justify-center border ${feature.accentClass}`}
+          style={{
+            width: "12.5cqw",
+            height: "12.5cqw",
+            borderRadius: "3.4cqw",
+            backgroundColor:
+              "var(--deal-icon-bg, color-mix(in srgb, var(--card-accent) 12%, transparent))",
+            borderColor:
+              "var(--deal-icon-border, color-mix(in srgb, var(--card-accent) 22%, transparent))",
+            color: "var(--deal-icon, var(--card-accent))",
+          }}
+        >
+          <Icon style={{ width: "5.8cqw", height: "5.8cqw" }} />
+        </div>
+
+        <h3
+          className="font-semibold tracking-tight"
+          style={{
+            marginTop: "6.5cqw",
+            fontSize: "5.5cqw",
+            lineHeight: 1.25,
+          }}
+        >
+          {feature.title}
+        </h3>
+
+        <p
+          style={{
+            marginTop: "3.2cqw",
+            fontSize: "4.2cqw",
+            lineHeight: 1.55,
+            color: "var(--deal-mute, var(--card-deal-mute))",
+          }}
+        >
+          {feature.description}
+        </p>
+      </div>
+    ),
   }
-}
+})
 
 export default function Features() {
-  const features = [
-    {
-      icon: <Zap className="size-5 text-blue-500" />,
-      title: "Instant Answers",
-      description: "Get explanations sourced directly from professors' notes, slides, and textbooks in seconds."
-    },
-    {
-      icon: <Cpu className="size-5 text-purple-500" />,
-      title: "Faculty-Validated Content",
-      description: "All answers are cross-checked with university materials to ensure accuracy."
-    },
-    {
-      icon: <Fingerprint className="size-5 text-emerald-500" />,
-      title: "Privacy-First Design",
-      description: "No personal data collection. Your queries and history remain confidential."
-    },
-    {
-      icon: <Pencil className="size-5 text-amber-500" />,
-      title: "Multilingual Support",
-      description: "Ask questions in English, Hindi, Telugu, or Tamil for seamless understanding."
-    },
-    {
-      icon: <Settings2 className="size-5 text-pink-500" />,
-      title: "Exam Prep Tools",
-      description: "Access interactive past papers and quizzes to test your knowledge."
-    },
-    {
-      icon: <Sparkles className="size-5 text-indigo-500" />,
-      title: "Open-Source Ecosystem",
-      description: "Built with free, customizable tools like LangChain and Mistral-7B for transparency and scalability."
-    }
-  ]
-
   return (
-    <section className="py-16 md:py-24 relative">
-      <div className="absolute inset-0 bg-gradient-to-b from-transparent via-blue-500/5 to-transparent pointer-events-none" />
-      <div className="mx-auto max-w-6xl space-y-12 px-6 md:space-y-20 relative z-10">
-        <motion.div 
+    <div id="features" className="relative">
+      <div className="pt-16 pb-8 md:pt-24 md:pb-12 mx-auto max-w-6xl px-6 relative z-10">
+        <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -74,42 +123,17 @@ export default function Features() {
             ENGGBOT is evolving to be more than just a chatbot. It supports an entire ecosystem — from course materials to AI-driven tools, empowering students and educators to achieve their academic goals.
           </p>
         </motion.div>
-
-        <motion.div 
-          variants={containerVariants}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-50px" }}
-          className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3 mx-auto"
-        >
-          {features.map((feature, i) => (
-            <motion.div 
-              key={i}
-              variants={itemVariants}
-              whileHover={{ 
-                scale: 1.03, 
-                y: -5,
-                transition: { type: "spring", stiffness: 400, damping: 25 }
-              }}
-              className="group relative overflow-hidden rounded-3xl border bg-background p-8 transition-all hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:border-primary/20 dark:hover:shadow-[0_8px_30px_rgb(255,255,255,0.05)]"
-            >
-              <div className="absolute inset-0 bg-gradient-to-br from-primary/5 via-transparent to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
-              
-              <div className="relative z-10 space-y-4">
-                <div className="inline-flex size-12 items-center justify-center rounded-2xl bg-muted/50 group-hover:bg-background transition-colors shadow-sm border border-transparent group-hover:border-border">
-                  {feature.icon}
-                </div>
-                
-                <h3 className="text-xl font-semibold tracking-tight">{feature.title}</h3>
-                
-                <p className="text-muted-foreground leading-relaxed">
-                  {feature.description}
-                </p>
-              </div>
-            </motion.div>
-          ))}
-        </motion.div>
       </div>
-    </section>
+
+      <CardDeal
+        cards={cards}
+        columns={3}
+        aspect={0.76}
+        radius={24}
+        length={3.6}
+        headroom={0.12}
+        footroom={0.1}
+      />
+    </div>
   )
 }
