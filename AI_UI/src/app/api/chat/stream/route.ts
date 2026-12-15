@@ -196,11 +196,14 @@ export async function POST(request: Request) {
       });
     }
     const apiKey = process.env.VAAYA_API_KEY;
-    console.log("Debug: VAAYA_API_KEY present:", !!apiKey);
-    if (!apiKey) {
-      console.warn("VAAYA_API_KEY is not set. Configure this env var in production.");
+    const groqApiKey = process.env.GROQ_API_KEY;
+    console.log("Debug: VAAYA_API_KEY present:", !!apiKey, "GROQ_API_KEY present:", !!groqApiKey);
+    if (!apiKey && !groqApiKey) {
+      console.warn("Neither VAAYA_API_KEY nor GROQ_API_KEY is set. Configure these env vars in production.");
+    } else if (!groqApiKey) {
+      console.warn("GROQ_API_KEY is not set; Groq fallback is disabled.");
     }
-    const openRouterClient = new OpenRouterClient({ apiKey });
+    const openRouterClient = new OpenRouterClient({ apiKey, groqApiKey });
 
     const modelName = AVAILABLE_MODELS["gpt-oss"];
 
