@@ -31,7 +31,7 @@ export async function POST(request: Request) {
     const {
       message,
       hasAttachments = false,
-      model = "z-ai/glm-4.5-air:free",
+      model = AVAILABLE_MODELS["gpt-oss"],
       thinkingMode = true,
       conversationHistory = []
     } = await request.json();
@@ -60,9 +60,9 @@ export async function POST(request: Request) {
     }
 
 
-    const apiKey = process.env.OPENROUTER_API_KEY;
+    const apiKey = process.env.VAAYA_API_KEY;
     if (!apiKey) {
-      console.warn("OPENROUTER_API_KEY is not set. Configure this env var in production.");
+      console.warn("VAAYA_API_KEY is not set. Configure this env var in production.");
     }
     const openRouterClient = new OpenRouterClient({ apiKey });
 

@@ -2,13 +2,21 @@
 
 
 export const AVAILABLE_MODELS = {
-    "gpt-oss": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "gpt-oss": "vaaya/free",
+    "gpt-oss-120b": "openai/gpt-oss-120b:free",
+    "deepseek-v4-flash": "deepseek/deepseek-v4-flash:free",
+    "gemma-4": "google/gemma-4-26b-a4b-it:free",
+    "gpt-oss-20b": "openai/gpt-oss-20b:free",
 };
+
+
+const VAAYA_API_URL = "https://vaaya.ai/api/llm/v1/chat/completions";
 
 
 interface OpenRouterClientOptions {
     apiKey?: string;
     defaultModel?: string;
+    apiUrl?: string;
 }
 
 
@@ -30,29 +38,21 @@ export class OpenRouterClient {
     private headers: Record<string, string>;
 
     constructor(options?: OpenRouterClientOptions) {
-        this.apiKey = options?.apiKey?.trim() || "";
-        this.apiUrl = "https://openrouter.ai/api/v1/chat/completions";
+        const envApiKey = typeof process !== 'undefined' ? process.env.VAAYA_API_KEY : undefined;
+        this.apiKey = options?.apiKey?.trim() || envApiKey?.trim() || "";
+        this.apiUrl = options?.apiUrl || VAAYA_API_URL;
         this.defaultModel = options?.defaultModel || AVAILABLE_MODELS["gpt-oss"];
-
-
-        const refererUrl = typeof process !== 'undefined' && process.env.VERCEL_URL
-            ? `https://${process.env.VERCEL_URL}`
-            : (typeof process !== 'undefined' && process.env.NEXT_PUBLIC_SITE_URL
-                ? process.env.NEXT_PUBLIC_SITE_URL
-                : "https://enggbot.vercel.app");
 
         this.headers = {
             "Authorization": `Bearer ${this.apiKey}`,
             "Content-Type": "application/json",
-            "HTTP-Referer": refererUrl,
-            "X-Title": "EnggBot"
         };
 
         if (!this.apiKey) {
-            console.warn("OpenRouterClient initialized without an API key.");
+            console.warn("Vaaya AI client initialized without a VAAYA_API_KEY.");
         }
 
-        console.log(`Initialized OpenRouter client with model: ${this.defaultModel}`);
+        console.log(`Initialized Vaaya client with model: ${this.defaultModel}`);
     }
 
 
@@ -119,7 +119,7 @@ export class OpenRouterClient {
 
                 if (!response.ok) {
                     const errorText = await response.text().catch(() => "No error details available");
-                    console.warn(`OpenRouter API error for model ${modelName} (${response.status}): ${errorText}`);
+                    console.warn(`Vaaya API error for model ${modelName} (${response.status}): ${errorText}`);
                     throw new Error(`API Error: ${response.status} ${response.statusText} - ${errorText.substring(0, 200)}`);
                 }
 
@@ -200,7 +200,7 @@ export class OpenRouterClient {
 
             if (!response.ok) {
                 const errorText = await response.text().catch(() => "No error details available");
-                console.warn(`OpenRouter API error for model ${modelName} (${response.status}): ${errorText}`);
+                console.warn(`Vaaya API error for model ${modelName} (${response.status}): ${errorText}`);
                 throw new Error(`API Error: ${response.status} ${response.statusText} - ${errorText.substring(0, 200)}`);
             }
 

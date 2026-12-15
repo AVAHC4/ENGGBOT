@@ -116,7 +116,7 @@ export async function POST(request: Request) {
       message,
       rawMessage,
       hasAttachments = false,
-      model = "z-ai/glm-4.5-air:free",
+      model = AVAILABLE_MODELS["gpt-oss"],
       thinkingMode = true,
       engineeringMode = false,
       conversationHistory = []
@@ -195,11 +195,10 @@ export async function POST(request: Request) {
         }
       });
     }
-    const apiKey = process.env.OPENROUTER_API_KEY;
-    console.log("Debug: OPENROUTER_API_KEY present:", !!apiKey);
-    console.log("Debug: Using API Key starting with:", apiKey ? apiKey.substring(0, 8) + "..." : "undefined");
+    const apiKey = process.env.VAAYA_API_KEY;
+    console.log("Debug: VAAYA_API_KEY present:", !!apiKey);
     if (!apiKey) {
-      console.warn("OPENROUTER_API_KEY is not set. Configure this env var in production.");
+      console.warn("VAAYA_API_KEY is not set. Configure this env var in production.");
     }
     const openRouterClient = new OpenRouterClient({ apiKey });
 

@@ -21,7 +21,7 @@ export function getOpenRouterClient(): OpenRouterClient {
     if (SUPPRESS_INIT_LOG) {
 
       console.log = (...args) => {
-        if (typeof args[0] === 'string' && args[0].includes('Initialized OpenRouter client')) {
+        if (typeof args[0] === 'string' && args[0].includes('Initialized Vaaya client')) {
 
           return;
         }
@@ -52,7 +52,7 @@ export async function initializeAIClient(): Promise<Promise<void>> {
     return initializationPromise || Promise.resolve();
   }
 
-  console.log("🔄 Pre-initializing OpenRouter AI client...");
+  console.log("🔄 Pre-initializing Vaaya AI client...");
 
   initializationPromise = new Promise<void>(async (resolve) => {
     try {
@@ -64,10 +64,10 @@ export async function initializeAIClient(): Promise<Promise<void>> {
       });
 
       isInitialized = true;
-      console.log("✅ OpenRouter AI client successfully pre-initialized");
+      console.log("✅ Vaaya AI client successfully pre-initialized");
       resolve();
     } catch (error) {
-      console.error("❌ Failed to pre-initialize OpenRouter AI client:", error);
+      console.error("❌ Failed to pre-initialize Vaaya AI client:", error);
 
       isInitialized = true;
       resolve();
