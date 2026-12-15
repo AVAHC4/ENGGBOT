@@ -4,6 +4,7 @@ import argparse
 import json
 import os
 import re
+import ssl
 import subprocess
 import sys
 import time
@@ -45,6 +46,22 @@ def load_env_defaults():
                     os.environ[key] = value
 
 
+def ssl_context():
+    """Return a verifying SSL context, handling macOS Python installs without a default CA bundle."""
+    paths = ssl.get_default_verify_paths()
+    if paths.cafile or paths.capath:
+        return ssl.create_default_context()
+    try:
+        import certifi
+        return ssl.create_default_context(cafile=certifi.where())
+    except ImportError:
+        pass
+    for cafile in ('/etc/ssl/cert.pem', '/opt/homebrew/etc/openssl@3/cert.pem'):
+        if os.path.isfile(cafile):
+            return ssl.create_default_context(cafile=cafile)
+    return ssl.create_default_context()
+
+
 def message_for(diff, summary):
     payload = {
         'model': os.getenv('VAAYA_MODEL', 'vaaya/free'),
@@ -68,7 +85,7 @@ def message_for(diff, summary):
         'Authorization': 'Bearer ' + os.environ['VAAYA_API_KEY'],
         'Content-Type': 'application/json',
     })
-    with urlopen(request, timeout=90) as response:
+    with urlopen(request, timeout=90, context=ssl_context()) as response:
         result = json.load(response)
     message = (result['choices'][0]['message'].get('content') or '').strip()
     if not re.fullmatch(PREFIX + r'(\([\w./-]+\))?!?: [^\r\n\x00-\x1f]+', message) or len(message) > 72:
