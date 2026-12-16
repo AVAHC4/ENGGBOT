@@ -97,7 +97,7 @@ async function main() {
   }));
   app.use(express.json());
 
-  // Session configuration
+
   app.use(
     session({
       secret: process.env.SESSION_SECRET || "your-secret-key",
