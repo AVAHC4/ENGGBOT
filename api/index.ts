@@ -39,7 +39,7 @@ if (!envFile) {
   dotenv.config();
 }
 
-
+// Now that env vars are loaded, we can import other modules dynamically
 async function main() {
   // Dynamic imports - these run AFTER dotenv.config()
   const express = (await import("express")).default;
