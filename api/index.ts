@@ -54,7 +54,6 @@ async function main() {
   const { initTestAuth } = await import("./auth/test.js");
   const { initPasswordAuth } = await import("./auth/password.js");
 
-  // Log environment variables for debugging
   console.log("Environment Variables:");
   console.log("GOOGLE_CLIENT_ID:", process.env.GOOGLE_CLIENT_ID || "Not set");
   console.log("GOOGLE_CLIENT_SECRET:", process.env.GOOGLE_CLIENT_SECRET ? "Set (length: " + process.env.GOOGLE_CLIENT_SECRET.length + ")" : "Not set");
