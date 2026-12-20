@@ -79,7 +79,7 @@ async function main() {
 
   const app = express();
 
-  // Determine if we're in production
+
   const isProduction = process.env.NODE_ENV === 'production';
   console.log("Environment:", isProduction ? "production" : "development");
 
