@@ -22,6 +22,15 @@ import {
 } from "@/components/liquid-glass/glass-menu"
 import { Button } from "@/components/ui/button"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
+import {
+  Message,
+  MessageAvatar,
+  MessageContent,
+  MessageFooter,
+  MessageGroup,
+  MessageHeader,
+} from "@/components/ui/message"
+import { cn } from "@/lib/utils"
 import { Ellipsis, MoreVertical, Search, Paperclip, Smile, Plus, X, Trash2 } from "lucide-react"
 import { DropdownMenu, DropdownMenuContent, DropdownMenuItem, DropdownMenuTrigger } from "@/components/ui/dropdown-menu"
 import { TeamManagementDialog } from "@/components/teams/team-management-dialog"
@@ -30,7 +39,7 @@ import { getCurrentUser } from "@/lib/user"
 import { deleteTeamMessage, fetchMessages, sendMessage, listTeamMembers, archiveTeam } from "@/lib/teams-api"
 import { supabaseClient } from "@/lib/supabase-client"
 
-interface Message {
+interface TeamMessage {
   id: string
   sender: string
   content: string
@@ -101,7 +110,7 @@ const persistHiddenMessages = (teamId: string, email: string, ids: Set<string>) 
 
 export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamAvatarUpdate, onLeaveTeam, onArchiveTeam }: ChatInterfaceProps) {
   const [message, setMessage] = useState("")
-  const [messages, setMessages] = useState<Message[]>([])
+  const [messages, setMessages] = useState<TeamMessage[]>([])
   const [showTeamManagement, setShowTeamManagement] = useState(false)
   const [showAddPeople, setShowAddPeople] = useState(false)
   const [hiddenMessageIds, setHiddenMessageIds] = useState<Set<string>>(new Set())
@@ -159,7 +168,7 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
         const u = getCurrentUser()
         const data = await fetchMessages(selectedTeamId)
         if (cancelled) return
-        const mapped: Message[] = data.map((m) => ({
+        const mapped: TeamMessage[] = data.map((m) => ({
           id: m.id,
           sender: m.sender_name || m.sender_email,
           content: m.content,
@@ -192,7 +201,7 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
               try {
                 const row: any = payload.new
                 const u = getCurrentUser()
-                const msg: Message = {
+                const msg: TeamMessage = {
                   id: row.id,
                   sender: row.sender_name || row.sender_email,
                   content: row.content,
@@ -235,7 +244,7 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
         }
         setMessages((prev) => {
           if (prev.some((p) => p.id === m.id)) return prev
-          const msg: Message = {
+          const msg: TeamMessage = {
             id: m.id,
             sender: m.sender_name || m.sender_email,
             content: m.content,
@@ -266,7 +275,7 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
           const u = getCurrentUser()
           const data = await fetchMessages(selectedTeamId, 200, since)
           if (!data || data.length === 0) return
-          const mapped: Message[] = data.map((m) => ({
+          const mapped: TeamMessage[] = data.map((m) => ({
             id: m.id,
             sender: m.sender_name || m.sender_email,
             content: m.content,
@@ -421,6 +430,25 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
   }
 
   const team = teams.find((t) => t.id === selectedTeamId)
+  const filteredMessages = messages.filter((msg) => {
+    if (!searchQuery) return true
+    const query = searchQuery.toLowerCase()
+    return msg.content.toLowerCase().includes(query) || msg.sender.toLowerCase().includes(query)
+  })
+  const messageGroups: TeamMessage[][] = []
+  for (const msg of filteredMessages) {
+    const lastGroup = messageGroups[messageGroups.length - 1]
+    const prev = lastGroup?.[lastGroup.length - 1]
+    const sameSender =
+      prev &&
+      prev.isOwn === msg.isOwn &&
+      (msg.isOwn || prev.sender === msg.sender)
+    if (sameSender) {
+      lastGroup.push(msg)
+    } else {
+      messageGroups.push([msg])
+    }
+  }
 
   return (
     <div className="flex flex-col h-full bg-transparent">
@@ -532,7 +560,7 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
           </div>
           {searchQuery && (
             <p className="text-xs text-muted-foreground mt-2">
-              {messages.filter(m => m.content.toLowerCase().includes(searchQuery.toLowerCase()) || m.sender.toLowerCase().includes(searchQuery.toLowerCase())).length} results found
+              {filteredMessages.length} results found
             </p>
           )}
         </div>
@@ -555,100 +583,95 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
             </div>
           </div>
         ) : (
-          messages
-            .filter((msg) => {
-              if (!searchQuery) return true
-              const query = searchQuery.toLowerCase()
-              return msg.content.toLowerCase().includes(query) || msg.sender.toLowerCase().includes(query)
-            })
-            .map((msg) => (
-              <div
-                key={msg.id}
-                className={`flex gap-3 ${msg.isOwn ? "justify-end" : "justify-start"}`}
-              >
-                {!msg.isOwn && (
-                  <Avatar className="h-8 w-8 mt-1">
-                    <AvatarImage src={msg.avatar || "/placeholder.svg"} alt={msg.sender} />
-                    <AvatarFallback className="bg-muted text-muted-foreground text-xs">
-                      {msg.sender
-                        .split(" ")
-                        .map((n) => n[0])
-                        .join("")
-                        .slice(0, 2)}
-                    </AvatarFallback>
-                  </Avatar>
-                )}
-                <div className={`max-w-xs lg:max-w-md ${msg.isOwn ? "order-1" : ""}`}>
-                  {!msg.isOwn && <p className="text-xs text-muted-foreground mb-1 px-3">{msg.sender}</p>}
-                  <div
-                    className={`
-                      relative overflow-hidden cursor-pointer
-                      px-4 py-2.5
-                      rounded-[20px]
-                      backdrop-blur-xl
-                      transition-all duration-300 ease-out
-                      hover:scale-[1.02]
-                      ${msg.isOwn
-                        ? "bg-gradient-to-br from-zinc-700/80 via-zinc-800/90 to-zinc-900/95 text-white ml-auto shadow-[0_4px_24px_-4px_rgba(0,0,0,0.3),inset_0_1px_0_0_rgba(255,255,255,0.1)] border border-white/10"
-                        : "bg-gradient-to-br from-zinc-800/70 via-zinc-900/80 to-black/90 text-white shadow-[0_4px_24px_-4px_rgba(0,0,0,0.4),inset_0_1px_0_0_rgba(255,255,255,0.08)] border border-white/[0.06]"
-                      }
-                    `}
-                    style={{
-                      borderRadius: msg.isOwn ? '20px 20px 6px 20px' : '20px 20px 20px 6px'
-                    }}
-                    onContextMenu={(event) => handleContextMenu(event, msg.id)}
+          messageGroups.map((group) => (
+            <MessageGroup key={group[0].id} className="gap-1.5">
+              {group.map((msg, index) => {
+                const isFirstInGroup = index === 0
+                const isLastInGroup = index === group.length - 1
+
+                return (
+                  <Message
+                    key={msg.id}
+                    align={msg.isOwn ? "end" : "start"}
+                    className="gap-2.5"
                   >
-                    {/* Liquid glass highlight effect */}
-                    <div
-                      className="absolute inset-0 opacity-30 pointer-events-none"
-                      style={{
-                        background: 'radial-gradient(ellipse 80% 50% at 50% 0%, rgba(255,255,255,0.15), transparent)',
-                      }}
-                    />
-                    {/* Content */}
-                    <p className="relative text-sm leading-relaxed">{msg.content}</p>
-                    <div className="relative flex items-center gap-1 mt-1.5">
-                      <p className="text-[11px] opacity-60">
-                        {msg.timestamp}
-                      </p>
-                      <GlassMenu
-                        modal={false}
-                        open={openMessageMenuId === msg.id}
-                        onOpenChange={(open) => {
-                          setOpenMessageMenuId((current) => {
-                            if (open) return msg.id
-                            return current === msg.id ? null : current
-                          })
-                        }}
+                    {!msg.isOwn &&
+                      (isLastInGroup ? (
+                        <MessageAvatar className="mb-7 size-8 bg-zinc-800">
+                          <Avatar className="size-8">
+                            <AvatarImage src={msg.avatar || "/placeholder.svg"} alt={msg.sender} />
+                            <AvatarFallback className="bg-zinc-800 text-xs font-medium text-white/80">
+                              {msg.sender
+                                .split(" ")
+                                .map((n) => n[0])
+                                .join("")
+                                .slice(0, 2)}
+                            </AvatarFallback>
+                          </Avatar>
+                        </MessageAvatar>
+                      ) : (
+                        <div className="size-8 shrink-0" aria-hidden />
+                      ))}
+                    <MessageContent className={cn("gap-1", msg.isOwn ? "items-end" : "items-start")}>
+                      {!msg.isOwn && isFirstInGroup && (
+                        <MessageHeader className="px-1 text-xs text-muted-foreground">
+                          {msg.sender}
+                        </MessageHeader>
+                      )}
+                      <div
+                        className={cn(
+                          "w-fit max-w-xs cursor-pointer rounded-2xl border px-3.5 py-2 text-sm leading-relaxed whitespace-pre-wrap text-white wrap-break-word transition-colors lg:max-w-md",
+                          msg.isOwn
+                            ? "border-white/10 bg-zinc-800"
+                            : "border-white/[0.08] bg-zinc-900",
+                          isLastInGroup && (msg.isOwn ? "rounded-br-sm" : "rounded-bl-sm")
+                        )}
+                        onContextMenu={(event) => handleContextMenu(event, msg.id)}
                       >
-                        <GlassMenuTrigger
-                          aria-label="Message options"
-                          onClick={() => setOpenMessageMenuId((current) => current === msg.id ? null : msg.id)}
-                        >
-                          <Ellipsis size={14} aria-hidden />
-                        </GlassMenuTrigger>
-                        <GlassMenuContent
-                          align={msg.isOwn ? "end" : "start"}
-                          onCloseAutoFocus={(event) => {
-                            if (pendingDelete) event.preventDefault()
+                        {msg.content}
+                      </div>
+                      <MessageFooter className="gap-1.5 px-1 text-[11px] text-white/50">
+                        <span>{msg.timestamp}</span>
+                        <GlassMenu
+                          modal={false}
+                          open={openMessageMenuId === msg.id}
+                          onOpenChange={(open) => {
+                            setOpenMessageMenuId((current) => {
+                              if (open) return msg.id
+                              return current === msg.id ? null : current
+                            })
                           }}
                         >
-                          <GlassMenuItem onSelect={() => requestDelete(msg.id, "me")}>
-                            <Trash2 aria-hidden />
-                            Delete for me
-                          </GlassMenuItem>
-                          <GlassMenuSeparator />
-                          <GlassMenuItem destructive onSelect={() => requestDelete(msg.id, "everyone")}>
-                            <Trash2 aria-hidden />
-                            Delete for everyone
-                          </GlassMenuItem>
-                        </GlassMenuContent>
-                      </GlassMenu>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            ))
+                          <GlassMenuTrigger
+                            aria-label="Message options"
+                            onClick={() => setOpenMessageMenuId((current) => current === msg.id ? null : msg.id)}
+                          >
+                            <Ellipsis size={14} aria-hidden />
+                          </GlassMenuTrigger>
+                          <GlassMenuContent
+                            align={msg.isOwn ? "end" : "start"}
+                            onCloseAutoFocus={(event) => {
+                              if (pendingDelete) event.preventDefault()
+                            }}
+                          >
+                            <GlassMenuItem onSelect={() => requestDelete(msg.id, "me")}>
+                              <Trash2 aria-hidden />
+                              Delete for me
+                            </GlassMenuItem>
+                            <GlassMenuSeparator />
+                            <GlassMenuItem destructive onSelect={() => requestDelete(msg.id, "everyone")}>
+                              <Trash2 aria-hidden />
+                              Delete for everyone
+                            </GlassMenuItem>
+                          </GlassMenuContent>
+                        </GlassMenu>
+                      </MessageFooter>
+                    </MessageContent>
+                  </Message>
+                )
+              })}
+            </MessageGroup>
+          ))
         )}
       </div>
 
