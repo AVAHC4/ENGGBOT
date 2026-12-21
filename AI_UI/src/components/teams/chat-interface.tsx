@@ -566,7 +566,7 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
         </div>
       )}
 
-      <div className="flex-1 overflow-y-auto p-4 space-y-4 bg-transparent" onScroll={() => setOpenMessageMenuId(null)}>
+      <div className="flex-1 overflow-y-auto px-6 py-4 space-y-6 bg-transparent" onScroll={() => setOpenMessageMenuId(null)}>
         {messages.length === 0 ? (
           <div className="flex items-center justify-center h-full">
             <div className="text-center">
@@ -584,23 +584,24 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
           </div>
         ) : (
           messageGroups.map((group) => (
-            <MessageGroup key={group[0].id} className="gap-1.5">
+            <MessageGroup key={group[0].id} className="gap-1">
               {group.map((msg, index) => {
                 const isFirstInGroup = index === 0
                 const isLastInGroup = index === group.length - 1
+                const isMenuOpen = openMessageMenuId === msg.id
 
                 return (
                   <Message
                     key={msg.id}
                     align={msg.isOwn ? "end" : "start"}
-                    className="gap-2.5"
+                    className="gap-2"
                   >
                     {!msg.isOwn &&
                       (isLastInGroup ? (
-                        <MessageAvatar className="mb-7 size-8 bg-zinc-800">
+                        <MessageAvatar className="size-8 bg-neutral-200 dark:bg-[#262626]">
                           <Avatar className="size-8">
                             <AvatarImage src={msg.avatar || "/placeholder.svg"} alt={msg.sender} />
-                            <AvatarFallback className="bg-zinc-800 text-xs font-medium text-white/80">
+                            <AvatarFallback className="bg-neutral-200 text-xs font-medium text-neutral-700 dark:bg-[#262626] dark:text-neutral-200">
                               {msg.sender
                                 .split(" ")
                                 .map((n) => n[0])
@@ -612,60 +613,78 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
                       ) : (
                         <div className="size-8 shrink-0" aria-hidden />
                       ))}
-                    <MessageContent className={cn("gap-1", msg.isOwn ? "items-end" : "items-start")}>
+                    <MessageContent className={cn("gap-1.5", msg.isOwn ? "items-end" : "items-start")}>
                       {!msg.isOwn && isFirstInGroup && (
-                        <MessageHeader className="px-1 text-xs text-muted-foreground">
+                        <MessageHeader className="px-1 text-sm font-semibold leading-tight text-foreground">
                           {msg.sender}
                         </MessageHeader>
                       )}
                       <div
                         className={cn(
-                          "w-fit max-w-xs cursor-pointer rounded-2xl border px-3.5 py-2 text-sm leading-relaxed whitespace-pre-wrap text-white wrap-break-word transition-colors lg:max-w-md",
-                          msg.isOwn
-                            ? "border-white/10 bg-zinc-800"
-                            : "border-white/[0.08] bg-zinc-900",
-                          isLastInGroup && (msg.isOwn ? "rounded-br-sm" : "rounded-bl-sm")
+                          "flex max-w-full min-w-0 items-center gap-1.5",
+                          msg.isOwn && "flex-row-reverse"
                         )}
-                        onContextMenu={(event) => handleContextMenu(event, msg.id)}
                       >
-                        {msg.content}
-                      </div>
-                      <MessageFooter className="gap-1.5 px-1 text-[11px] text-white/50">
-                        <span>{msg.timestamp}</span>
-                        <GlassMenu
-                          modal={false}
-                          open={openMessageMenuId === msg.id}
-                          onOpenChange={(open) => {
-                            setOpenMessageMenuId((current) => {
-                              if (open) return msg.id
-                              return current === msg.id ? null : current
-                            })
-                          }}
+                        <div
+                          title={msg.timestamp}
+                          className={cn(
+                            "w-fit max-w-xs cursor-pointer rounded-[20px] px-4 py-2 text-sm leading-5 whitespace-pre-wrap wrap-break-word lg:max-w-md",
+                            msg.isOwn
+                              ? "bg-primary text-primary-foreground"
+                              : "bg-neutral-100 text-neutral-900 dark:bg-[#262626] dark:text-neutral-50"
+                          )}
+                          onContextMenu={(event) => handleContextMenu(event, msg.id)}
                         >
-                          <GlassMenuTrigger
-                            aria-label="Message options"
-                            onClick={() => setOpenMessageMenuId((current) => current === msg.id ? null : msg.id)}
-                          >
-                            <Ellipsis size={14} aria-hidden />
-                          </GlassMenuTrigger>
-                          <GlassMenuContent
-                            align={msg.isOwn ? "end" : "start"}
-                            onCloseAutoFocus={(event) => {
-                              if (pendingDelete) event.preventDefault()
+                          {msg.content}
+                        </div>
+                        <div
+                          className={cn(
+                            "shrink-0 transition-opacity duration-150",
+                            isMenuOpen
+                              ? "opacity-100 pointer-events-auto"
+                              : "opacity-0 pointer-events-none group-hover/message:opacity-100 group-hover/message:pointer-events-auto group-focus-within/message:opacity-100 group-focus-within/message:pointer-events-auto"
+                          )}
+                        >
+                          <GlassMenu
+                            modal={false}
+                            open={isMenuOpen}
+                            onOpenChange={(open) => {
+                              setOpenMessageMenuId((current) => {
+                                if (open) return msg.id
+                                return current === msg.id ? null : current
+                              })
                             }}
                           >
-                            <GlassMenuItem onSelect={() => requestDelete(msg.id, "me")}>
-                              <Trash2 aria-hidden />
-                              Delete for me
-                            </GlassMenuItem>
-                            <GlassMenuSeparator />
-                            <GlassMenuItem destructive onSelect={() => requestDelete(msg.id, "everyone")}>
-                              <Trash2 aria-hidden />
-                              Delete for everyone
-                            </GlassMenuItem>
-                          </GlassMenuContent>
-                        </GlassMenu>
-                      </MessageFooter>
+                            <GlassMenuTrigger
+                              aria-label="Message options"
+                              onClick={() => setOpenMessageMenuId((current) => current === msg.id ? null : msg.id)}
+                            >
+                              <Ellipsis size={14} aria-hidden />
+                            </GlassMenuTrigger>
+                            <GlassMenuContent
+                              align={msg.isOwn ? "end" : "start"}
+                              onCloseAutoFocus={(event) => {
+                                if (pendingDelete) event.preventDefault()
+                              }}
+                            >
+                              <GlassMenuItem onSelect={() => requestDelete(msg.id, "me")}>
+                                <Trash2 aria-hidden />
+                                Delete for me
+                              </GlassMenuItem>
+                              <GlassMenuSeparator />
+                              <GlassMenuItem destructive onSelect={() => requestDelete(msg.id, "everyone")}>
+                                <Trash2 aria-hidden />
+                                Delete for everyone
+                              </GlassMenuItem>
+                            </GlassMenuContent>
+                          </GlassMenu>
+                        </div>
+                      </div>
+                      {msg.isOwn && isLastInGroup && (
+                        <MessageFooter className="px-1 text-xs leading-tight text-muted-foreground">
+                          {msg.timestamp}
+                        </MessageFooter>
+                      )}
                     </MessageContent>
                   </Message>
                 )
