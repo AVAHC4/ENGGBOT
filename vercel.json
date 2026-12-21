@@ -21,6 +21,10 @@
       "destination": "https://enggbot1.vercel.app/workers/$1"
     },
     {
+      "source": "/sw.js",
+      "destination": "https://enggbot1.vercel.app/sw.js"
+    },
+    {
       "source": "/compiler",
       "destination": "https://enggbot1.vercel.app/compiler"
     },
@@ -80,6 +84,15 @@
         {
           "key": "Cache-Control",
           "value": "no-cache, no-store, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/workers/java-runner.jar",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=3600, must-revalidate"
         }
       ]
     },
