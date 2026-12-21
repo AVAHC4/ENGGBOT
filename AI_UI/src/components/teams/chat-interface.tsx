@@ -584,7 +584,10 @@ export function ChatInterface({ selectedTeamId, teams, onTeamNameUpdate, onTeamA
           </div>
         ) : (
           messageGroups.map((group) => (
-            <MessageGroup key={group[0].id} className="gap-1">
+            <MessageGroup
+              key={group[0].id}
+              className={group[0].isOwn ? "gap-2.5" : "gap-1"}
+            >
               {group.map((msg, index) => {
                 const isFirstInGroup = index === 0
                 const isLastInGroup = index === group.length - 1
