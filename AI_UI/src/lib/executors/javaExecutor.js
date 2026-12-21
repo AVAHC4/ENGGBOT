@@ -1,38 +1,71 @@
 /**
- * Java Code Executor using CheerpJ (OpenJDK in WASM/JS) with aggressive caching.
+ * Java Code Executor using CheerpJ 5.0 (OpenJDK 21) in a dedicated Web Worker
+ * with a warm in-memory compiler (java-runner.jar), real-time streaming I/O,
+ * blocking interactive stdin, and real IndexedDB bytecode caching.
  *
- * Strategy:
- * - Load CheerpJ loader from CDN (cached via Service Worker).
- * - Cache compiled bytecode in IndexedDB by source hash.
- * - Write user source to /str/ and Runner.java for stdout/stderr capture.
- * - Compile with javac, run, and read output files back.
- *
- * Performance:
- * - First run: 3-5s (downloads CheerpJ assets, cached by SW)
- * - Cached subsequent runs: < 500ms (bytecode from IndexedDB)
- * - New code after warm: 1-2s (compile only, runtime cached)
+ * Zero API / zero server: everything compiles and runs client-side.
  */
 
+const WORKER_URL = '/workers/javaWorker.js';
+const CACHE_KEY_PREFIX = 'cheerpj5-jdk21-runner-v1\0';
+const DB_NAME = 'JavaBytecodeCacheV2';
+const STORE_NAME = 'bytecode';
+const MAX_CACHE_ENTRIES = 50;
+
+// Optional profiled resource map from cjGetRuntimeResources() for faster cold starts.
+// Populated once profiled against CheerpJ 5.0; null falls back to on-demand range fetches.
+const PRELOAD_RESOURCES = null;
+
+let worker = null;
 let isInitialized = false;
-let scriptLoaded = false;
-let loadingPromise = null;
+let initPromise = null;
+let initStartTime = 0;
+
+let runCounter = 0;
+let activeRunId = null;
 let currentResolve = null;
-let cancelled = false;
+let currentMsgHandler = null;
+let currentStdout = '';
+let currentStderr = '';
+let waitingForInput = false;
+
+let onProgressCallback = null;
+
 let dbPromise = null;
 
-// IndexedDB for bytecode cache
+export function setProgressCallback(callback) {
+  onProgressCallback = typeof callback === 'function' ? callback : null;
+}
+
+function notifyProgress(stage, progress) {
+  if (typeof onProgressCallback === 'function') {
+    try {
+      onProgressCallback(stage, progress);
+    } catch {}
+  }
+}
+
+// ---------------------------------------------------------------------------
+// IndexedDB Bytecode Cache (stores actual compiled .class byte arrays in Base64)
+// ---------------------------------------------------------------------------
+
 function openDB() {
+  if (typeof indexedDB === 'undefined') return Promise.resolve(null);
   if (dbPromise) return dbPromise;
-  dbPromise = new Promise((resolve, reject) => {
-    const req = indexedDB.open('JavaBytecodeCache', 1);
-    req.onerror = () => reject(req.error);
-    req.onsuccess = () => resolve(req.result);
-    req.onupgradeneeded = (e) => {
-      const db = e.target.result;
-      if (!db.objectStoreNames.contains('bytecode')) {
-        db.createObjectStore('bytecode');
-      }
-    };
+  dbPromise = new Promise((resolve) => {
+    try {
+      const req = indexedDB.open(DB_NAME, 1);
+      req.onerror = () => resolve(null);
+      req.onsuccess = () => resolve(req.result);
+      req.onupgradeneeded = (e) => {
+        const db = e.target.result;
+        if (!db.objectStoreNames.contains(STORE_NAME)) {
+          db.createObjectStore(STORE_NAME);
+        }
+      };
+    } catch {
+      resolve(null);
+    }
   });
   return dbPromise;
 }
@@ -40,11 +73,19 @@ function openDB() {
 async function getCachedBytecode(key) {
   try {
     const db = await openDB();
-    return new Promise((resolve) => {
-      const tx = db.transaction('bytecode', 'readonly');
-      const store = tx.objectStore('bytecode');
+    if (!db) return null;
+    return await new Promise((resolve) => {
+      const tx = db.transaction(STORE_NAME, 'readonly');
+      const store = tx.objectStore(STORE_NAME);
       const req = store.get(key);
-      req.onsuccess = () => resolve(req.result);
+      req.onsuccess = () => {
+        const val = req.result;
+        if (val && typeof val.mainClass === 'string' && typeof val.classes === 'string' && val.classes.length > 0) {
+          resolve(val);
+        } else {
+          resolve(null);
+        }
+      };
       req.onerror = () => resolve(null);
     });
   } catch {
@@ -52,12 +93,44 @@ async function getCachedBytecode(key) {
   }
 }
 
-async function cacheBytecode(key, data) {
+async function cacheBytecode(key, entry) {
   try {
     const db = await openDB();
-    const tx = db.transaction('bytecode', 'readwrite');
-    const store = tx.objectStore('bytecode');
-    store.put(data, key);
+    if (!db) return;
+    const tx = db.transaction(STORE_NAME, 'readwrite');
+    const store = tx.objectStore(STORE_NAME);
+    store.put(entry, key);
+
+    // Lightweight eviction so IndexedDB never grows unbounded
+    const countReq = store.count();
+    countReq.onsuccess = () => {
+      if (countReq.result > MAX_CACHE_ENTRIES) {
+        const allKeysReq = store.getAllKeys();
+        allKeysReq.onsuccess = () => {
+          const keys = allKeysReq.result || [];
+          const records = [];
+          let remaining = keys.length;
+          if (remaining === 0) return;
+          for (const k of keys) {
+            const getReq = store.get(k);
+            getReq.onsuccess = () => {
+              records.push({ k, ts: getReq.result?.timestamp || 0 });
+              remaining--;
+              if (remaining === 0) {
+                records.sort((a, b) => a.ts - b.ts);
+                const toDelete = records.length - MAX_CACHE_ENTRIES;
+                for (let i = 0; i < toDelete; i++) {
+                  store.delete(records[i].k);
+                }
+              }
+            };
+            getReq.onerror = () => {
+              remaining--;
+            };
+          }
+        };
+      }
+    };
   } catch {}
 }
 
@@ -65,198 +138,251 @@ async function sha256(text) {
   const enc = new TextEncoder();
   const data = enc.encode(text);
   const hash = await crypto.subtle.digest('SHA-256', data);
-  const arr = Array.from(new Uint8Array(hash));
-  return arr.map(b => b.toString(16).padStart(2, '0')).join('');
+  return Array.from(new Uint8Array(hash))
+    .map((b) => b.toString(16).padStart(2, '0'))
+    .join('');
 }
 
-function loadCheerpJScript() {
-  if (scriptLoaded) return Promise.resolve();
-  if (loadingPromise) return loadingPromise;
-  loadingPromise = new Promise((resolve, reject) => {
-    try {
-      const id = 'cheerpj-loader';
-      if (document.getElementById(id)) {
-        scriptLoaded = true;
-        resolve();
-        return;
-      }
-      const s = document.createElement('script');
-      s.id = id;
-      s.src = 'https://cjrtnc.leaningtech.com/4.2/loader.js';
-      s.crossOrigin = 'anonymous';
-      s.async = true;
-      s.onload = () => { scriptLoaded = true; resolve(); };
-      s.onerror = (e) => reject(new Error('Failed to load CheerpJ loader.js'));
-      document.head.appendChild(s);
-    } catch (err) {
-      reject(err);
-    }
-  });
-  return loadingPromise;
-}
+// ---------------------------------------------------------------------------
+// Worker lifecycle
+// ---------------------------------------------------------------------------
 
 export async function init() {
-  if (isInitialized) return;
-  
-  // Register Service Worker for CheerpJ asset caching
-  if ('serviceWorker' in navigator && !navigator.serviceWorker.controller) {
+  if (isInitialized && worker) return;
+  if (initPromise) return initPromise;
+
+  initStartTime = Date.now();
+  notifyProgress('Starting Java runtime...', 5);
+
+  initPromise = new Promise((resolve, reject) => {
+    let settled = false;
+    let initTimeout = null;
+
+    const cleanupListeners = (onMessage, onError) => {
+      if (initTimeout) {
+        clearTimeout(initTimeout);
+        initTimeout = null;
+      }
+      if (worker) {
+        try { worker.removeEventListener('message', onMessage); } catch {}
+        try { worker.removeEventListener('error', onError); } catch {}
+      }
+    };
+
     try {
-      await navigator.serviceWorker.register('/sw.js');
-    } catch (e) {
-      console.warn('[JavaExecutor] SW registration failed:', e);
+      worker = new Worker(WORKER_URL, { type: 'classic' });
+    } catch (err) {
+      initPromise = null;
+      reject(new Error(`Failed to create Java worker: ${err?.message || err}`));
+      return;
     }
-  }
-  
-  await loadCheerpJScript();
-  if (typeof window === 'undefined' || !('cheerpjInit' in window)) {
-    throw new Error('CheerpJ not available in this environment');
-  }
-  // Initialize runtime and create a tiny display
-  // @ts-ignore
-  await window.cheerpjInit();
-  try {
-    // @ts-ignore
-    await window.cheerpjCreateDisplay(1, 1);
-  } catch {}
-  isInitialized = true;
+
+    const onMessage = (e) => {
+      const msg = e.data || {};
+      if (msg.type === 'BOOT') {
+        notifyProgress('Loading Java 21 runtime...', 15);
+        worker.postMessage({ type: 'INIT', preloadResources: PRELOAD_RESOURCES });
+      } else if (msg.type === 'PROGRESS') {
+        notifyProgress(msg.stage || 'Loading Java...', msg.progress || 0);
+      } else if (msg.type === 'READY') {
+        if (settled) return;
+        settled = true;
+        cleanupListeners(onMessage, onError);
+        isInitialized = true;
+        const loadTime = ((Date.now() - initStartTime) / 1000).toFixed(1);
+        console.log(`[JavaExecutor] Ready (CheerpJ 5.0 / OpenJDK ${msg.version || 21}) in ${loadTime}s`);
+        notifyProgress('Java ready!', 100);
+        resolve();
+      } else if (msg.type === 'ERROR') {
+        if (settled) return;
+        settled = true;
+        cleanupListeners(onMessage, onError);
+        try { worker.terminate(); } catch {}
+        worker = null;
+        isInitialized = false;
+        initPromise = null;
+        reject(new Error(msg.error || 'Java worker initialization error'));
+      }
+    };
+
+    const onError = (ev) => {
+      if (settled) return;
+      settled = true;
+      cleanupListeners(onMessage, onError);
+      try { worker.terminate(); } catch {}
+      worker = null;
+      isInitialized = false;
+      initPromise = null;
+      reject(new Error(ev?.message || 'Java worker failed to load'));
+    };
+
+    worker.addEventListener('message', onMessage);
+    worker.addEventListener('error', onError);
+
+    initTimeout = setTimeout(() => {
+      if (settled) return;
+      settled = true;
+      cleanupListeners(onMessage, onError);
+      try { worker.terminate(); } catch {}
+      worker = null;
+      isInitialized = false;
+      initPromise = null;
+      reject(new Error('Java runtime initialization timed out'));
+    }, 120000);
+  });
+
+  return initPromise;
 }
 
-function ensureJavaLikeClassName(name) {
-  // Very simple sanitizer: letters, digits, underscore only
-  return (name || 'MainUser').replace(/[^A-Za-z0-9_]/g, '_');
+export function preload() {
+  if (!isInitialized && !initPromise) {
+    init().catch((err) => {
+      console.warn('[JavaExecutor] Preload failed:', err?.message || err);
+    });
+  }
 }
 
-export async function execute(code, stdin = '', onInputRequest) {
-  cancelled = false;
-  if (!isInitialized) {
+/**
+ * Execute Java code with live stdout/stderr streaming and interactive stdin.
+ *
+ * @param {string} code - Java source code (full class or snippet)
+ * @param {string} stdin - Pre-filled Custom Input (if non-empty, runs in batch mode)
+ * @param {Function} onInputRequest - Called when Scanner/BufferedReader/System.in waits for input.
+ *                                    Should resolve to a string line, or null for EOF.
+ * @param {string} _langId - Unused (kept for executor interface parity)
+ * @param {Object} options - Optional streaming callbacks: { onStdout, onStderr, onStatus }
+ */
+export async function execute(code, stdin = '', onInputRequest, _langId = 'java', options = {}) {
+  const onStdout = typeof options.onStdout === 'function' ? options.onStdout : null;
+  const onStderr = typeof options.onStderr === 'function' ? options.onStderr : null;
+  const onStatus = typeof options.onStatus === 'function' ? options.onStatus : null;
+
+  if (!isInitialized || !worker) {
+    if (onStatus) onStatus('Loading Java 21 runtime...');
     await init();
   }
 
-  return new Promise(async (resolve) => {
-    currentResolve = resolve;
-    try {
-      // Determine class name; if user didn't provide a class, wrap into MainUser
-      let userSource = String(code || '');
-      let detected = null;
-      try {
-        const m = userSource.match(/public\s+class\s+([A-Za-z_][A-Za-z0-9_]*)/);
-        if (m) detected = ensureJavaLikeClassName(m[1]);
-      } catch {}
-      let className = detected || 'MainUser';
-      if (!detected) {
-        // Auto-wrap snippet into a minimal class with main()
-        userSource = `public class ${className} {\n  public static void main(String[] args) throws Exception {\n    ${userSource}\n  }\n}`;
+  const runId = ++runCounter;
+  activeRunId = runId;
+  currentStdout = '';
+  currentStderr = '';
+  waitingForInput = false;
+
+  const userSource = String(code ?? '');
+  const prefilled = String(stdin ?? '');
+  const interactive = prefilled.length === 0;
+
+  let cacheKey = null;
+  let cached = null;
+  try {
+    cacheKey = await sha256(CACHE_KEY_PREFIX + userSource);
+    cached = await getCachedBytecode(cacheKey);
+  } catch {}
+
+  return new Promise((resolve) => {
+    const finish = (result) => {
+      if (currentMsgHandler && worker) {
+        try { worker.removeEventListener('message', currentMsgHandler); } catch {}
       }
-      
-      // Check cache
-      const cacheKey = await sha256(userSource);
-      const cached = await getCachedBytecode(cacheKey);
-      
-      const userFile = `/str/${className}.java`;
-      const runnerClass = 'Runner';
-      const runnerFile = `/str/${runnerClass}.java`;
-      const stdinFile = `/str/stdin.txt`;
-      const outDir = '/files/bin';
-      const stdoutFile = '/files/stdout.txt';
-      const stderrFile = '/files/stderr.txt';
-
-      const runnerSource = `import java.io.*;
-public class ${runnerClass} {
-  public static void main(String[] args) {
-    try {
-      PrintStream out = new PrintStream(new FileOutputStream("${stdoutFile}"));
-      PrintStream err = new PrintStream(new FileOutputStream("${stderrFile}"));
-      InputStream in = new FileInputStream("${stdinFile}");
-      PrintStream origOut = System.out;
-      PrintStream origErr = System.err;
-      InputStream origIn = System.in;
-      System.setOut(out);
-      System.setErr(err);
-      System.setIn(in);
-      try {
-        Class<?> cls = Class.forName("${className}");
-        java.lang.reflect.Method m = cls.getMethod("main", String[].class);
-        String[] a = new String[0];
-        m.invoke(null, (Object)a);
-      } catch (Throwable t) {
-        t.printStackTrace();
-      } finally {
-        System.out.flush();
-        System.err.flush();
-        System.setOut(origOut);
-        System.setErr(origErr);
-        System.setIn(origIn);
-        out.close();
-        err.close();
-        in.close();
+      if (activeRunId === runId) {
+        activeRunId = null;
+        currentMsgHandler = null;
+        currentResolve = null;
+        waitingForInput = false;
       }
-    } catch (Exception e) {
-      e.printStackTrace();
-    }
-  }
-}`;
+      resolve(result);
+    };
 
-      // Write sources into /str/ (read-only from Java; populated by JS)
-      // @ts-ignore
-      window.cheerpOSAddStringFile(userFile, userSource);
-      // @ts-ignore
-      window.cheerpOSAddStringFile(runnerFile, runnerSource);
-      // @ts-ignore
-      window.cheerpOSAddStringFile(stdinFile, stdin || "");
+    const handler = async (e) => {
+      const msg = e.data || {};
+      if (msg.id !== undefined && msg.id !== runId) return;
 
-      let compileExit = 0;
-      if (!cached) {
-        // Compile sources with javac (com.sun.tools.javac.Main) into /files/bin
-        // @ts-ignore
-        compileExit = await Promise.race([
-          // @ts-ignore
-          window.cheerpjRunMain(
-            'com.sun.tools.javac.Main',
-            '/app',
-            '-d', outDir,
-            runnerFile,
-            userFile
-          ),
-          new Promise((res) => setTimeout(() => res(124), 45000)),
-        ]);
-        if (cancelled) return resolve({ output: '', error: 'Execution stopped by user' });
-        if (compileExit !== 0) {
-          const errMsg = compileExit === 124 ? 'Java compilation timeout' : `Java compilation failed (exit code ${compileExit}).`;
-          return resolve({ output: '', error: errMsg });
+      if (msg.type === 'STATUS') {
+        if (onStatus && msg.stage) onStatus(msg.stage);
+        return;
+      }
+
+      if (msg.type === 'STDOUT') {
+        const chunk = String(msg.chunk ?? '');
+        if (chunk) {
+          currentStdout += chunk;
+          if (onStdout) onStdout(chunk);
         }
-        // Cache compiled bytecode (simplified: just cache success)
-        await cacheBytecode(cacheKey, { compiled: true, timestamp: Date.now() });
+        return;
       }
 
-      // Run the compiled Runner class from /files/bin with timeout
-      const execPromise = (async () => {
-        // @ts-ignore
-        const exitCode = await window.cheerpjRunMain(runnerClass, outDir);
-        return exitCode;
-      })();
-      const runExit = await Promise.race([
-        execPromise,
-        new Promise((res) => setTimeout(() => res(124), 45000)),
-      ]);
-      if (cancelled) return resolve({ output: '', error: 'Execution stopped by user' });
-      
-      // Read stdout/stderr files back
-      // @ts-ignore
-      const outBlob = await window.cjFileBlob(stdoutFile).catch(() => null);
-      // @ts-ignore
-      const errBlob = await window.cjFileBlob(stderrFile).catch(() => null);
-      const output = outBlob ? await outBlob.text() : '';
-      let error = errBlob ? await errBlob.text() : '';
-      
-      if (!error && runExit !== 0) {
-        error = runExit === 124 ? 'Java execution timeout' : `Program exited with code ${runExit}`;
+      if (msg.type === 'STDERR') {
+        const chunk = String(msg.chunk ?? '');
+        if (chunk) {
+          currentStderr += chunk;
+          if (onStderr) onStderr(chunk);
+        }
+        return;
       }
-      return resolve({ output, error });
-    } catch (e) {
-      return resolve({ output: '', error: String(e && e.message || e) });
-    } finally {
-      currentResolve = null;
-    }
+
+      if (msg.type === 'REQUEST_INPUT') {
+        waitingForInput = true;
+        if (onStatus) onStatus('Waiting for input...');
+
+        let line = null;
+        try {
+          if (typeof onInputRequest === 'function') {
+            const val = await onInputRequest('');
+            line = val === null || val === undefined ? null : String(val);
+          } else {
+            const val = typeof window !== 'undefined' ? window.prompt('Program input:') : null;
+            line = val === null ? null : String(val);
+          }
+        } catch {
+          line = null;
+        }
+
+        // Ignore if run was cancelled while awaiting input
+        if (activeRunId !== runId || !worker) return;
+        waitingForInput = false;
+        if (onStatus) onStatus('Running...');
+
+        if (line === null) {
+          worker.postMessage({ type: 'STDIN_EOF' });
+        } else {
+          worker.postMessage({ type: 'STDIN_INPUT', line });
+        }
+        return;
+      }
+
+      if (msg.type === 'EXECUTION_RESULT') {
+        if (!msg.fromCache && msg.compiledMainClass && msg.compiledClasses && cacheKey) {
+          cacheBytecode(cacheKey, {
+            mainClass: msg.compiledMainClass,
+            classes: msg.compiledClasses,
+            timestamp: Date.now(),
+          });
+        }
+        finish({
+          output: currentStdout,
+          error: currentStderr,
+          exitCode: typeof msg.exitCode === 'number' ? msg.exitCode : (msg.ok ? 0 : 1),
+          compileError: Boolean(msg.compileError),
+          fromCache: Boolean(msg.fromCache),
+          streamed: Boolean(onStdout || onStderr),
+        });
+      }
+    };
+
+    currentMsgHandler = handler;
+    currentResolve = finish;
+    worker.addEventListener('message', handler);
+
+    worker.postMessage({
+      type: 'EXECUTE',
+      id: runId,
+      code: userSource,
+      stdin: prefilled,
+      interactive,
+      cachedMainClass: cached ? cached.mainClass : null,
+      cachedClasses: cached ? cached.classes : null,
+      preloadResources: PRELOAD_RESOURCES,
+    });
   });
 }
 
@@ -264,19 +390,62 @@ export function isReady() {
   return isInitialized;
 }
 
+export function isWaitingForInput() {
+  return waitingForInput;
+}
+
 export function getInfo() {
   return {
     name: 'Java Executor',
-    runtime: 'CheerpJ (OpenJDK in WASM/JS)',
-    version: '4.2 loader',
+    runtime: 'CheerpJ 5.0 (OpenJDK 21 in Web Worker)',
+    version: '5.0',
     ready: isInitialized,
   };
 }
 
+export async function getRuntimeResources() {
+  if (!worker || !isInitialized) return null;
+  const id = ++runCounter;
+  return new Promise((resolve) => {
+    const handler = (e) => {
+      const msg = e.data || {};
+      if (msg.type === 'RESOURCES' && msg.id === id) {
+        worker?.removeEventListener('message', handler);
+        resolve(msg.resources || null);
+      }
+    };
+    worker.addEventListener('message', handler);
+    worker.postMessage({ type: 'GET_RESOURCES', id });
+  });
+}
+
 export async function cancel() {
-  cancelled = true;
-  if (currentResolve) {
-    currentResolve({ output: '', error: 'Execution stopped by user' });
+  const resolvePending = currentResolve;
+  const out = currentStdout;
+  const err = currentStderr;
+
+  if (worker) {
+    if (currentMsgHandler) {
+      try { worker.removeEventListener('message', currentMsgHandler); } catch {}
+    }
+    try { worker.terminate(); } catch {}
   }
+
+  worker = null;
+  isInitialized = false;
+  initPromise = null;
+  activeRunId = null;
+  currentMsgHandler = null;
   currentResolve = null;
+  waitingForInput = false;
+
+  if (resolvePending) {
+    resolvePending({
+      output: out,
+      error: err,
+      exitCode: 130,
+      cancelled: true,
+      streamed: true,
+    });
+  }
 }
