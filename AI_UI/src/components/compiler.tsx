@@ -409,8 +409,9 @@ export function Compiler() {
 
         const exitCode = typeof result?.exitCode === 'number' ? result.exitCode : (result?.error ? 1 : 0);
         setConsoleOutput((prev) => {
+          const last = prev[prev.length - 1];
           const withBreak =
-            prev.length > 0 && prev[prev.length - 1].kind === 'text' && prev[prev.length - 1].segments.length > 0
+            last && last.kind === 'text' && last.segments.length > 0
               ? appendStreamChunk(prev, 'system', '\n')
               : prev;
           return [
@@ -470,8 +471,8 @@ export function Compiler() {
     } catch (error) {
       setConsoleOutput((prev) => [...prev, makeTextLine('error', `Error: ${String(error)}`)]);
     } finally {
-      if (pendingInputResolveRef.current) {
-        const pending = pendingInputResolveRef.current;
+      const pending = pendingInputResolveRef.current as ((value: string | null) => void) | null;
+      if (pending) {
         pendingInputResolveRef.current = null;
         pending(null);
       }
@@ -504,8 +505,9 @@ export function Compiler() {
       setIsCompiling(false);
       setRunStatus('');
       setConsoleOutput((prev) => {
+        const last = prev[prev.length - 1];
         const withBreak =
-          prev.length > 0 && prev[prev.length - 1].kind === 'text' && prev[prev.length - 1].segments.length > 0
+          last && last.kind === 'text' && last.segments.length > 0
             ? appendStreamChunk(prev, 'system', '\n')
             : prev;
         return [...withBreak, makeTextLine('system', 'Program stopped by user')];
