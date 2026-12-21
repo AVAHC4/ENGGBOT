@@ -41,7 +41,7 @@ function notifyProgress(stage, progress) {
   if (typeof onProgressCallback === 'function') {
     try {
       onProgressCallback(stage, progress);
-    } catch {}
+    } catch { }
   }
 }
 
@@ -131,7 +131,7 @@ async function cacheBytecode(key, entry) {
         };
       }
     };
-  } catch {}
+  } catch { }
 }
 
 async function sha256(text) {
@@ -164,8 +164,8 @@ export async function init() {
         initTimeout = null;
       }
       if (worker) {
-        try { worker.removeEventListener('message', onMessage); } catch {}
-        try { worker.removeEventListener('error', onError); } catch {}
+        try { worker.removeEventListener('message', onMessage); } catch { }
+        try { worker.removeEventListener('error', onError); } catch { }
       }
     };
 
@@ -197,7 +197,7 @@ export async function init() {
         if (settled) return;
         settled = true;
         cleanupListeners(onMessage, onError);
-        try { worker.terminate(); } catch {}
+        try { worker.terminate(); } catch { }
         worker = null;
         isInitialized = false;
         initPromise = null;
@@ -209,7 +209,7 @@ export async function init() {
       if (settled) return;
       settled = true;
       cleanupListeners(onMessage, onError);
-      try { worker.terminate(); } catch {}
+      try { worker.terminate(); } catch { }
       worker = null;
       isInitialized = false;
       initPromise = null;
@@ -223,7 +223,7 @@ export async function init() {
       if (settled) return;
       settled = true;
       cleanupListeners(onMessage, onError);
-      try { worker.terminate(); } catch {}
+      try { worker.terminate(); } catch { }
       worker = null;
       isInitialized = false;
       initPromise = null;
@@ -277,12 +277,12 @@ export async function execute(code, stdin = '', onInputRequest, _langId = 'java'
   try {
     cacheKey = await sha256(CACHE_KEY_PREFIX + userSource);
     cached = await getCachedBytecode(cacheKey);
-  } catch {}
+  } catch { }
 
   return new Promise((resolve) => {
     const finish = (result) => {
       if (currentMsgHandler && worker) {
-        try { worker.removeEventListener('message', currentMsgHandler); } catch {}
+        try { worker.removeEventListener('message', currentMsgHandler); } catch { }
       }
       if (activeRunId === runId) {
         activeRunId = null;
@@ -368,7 +368,6 @@ export async function execute(code, stdin = '', onInputRequest, _langId = 'java'
         });
       }
     };
-
     currentMsgHandler = handler;
     currentResolve = finish;
     worker.addEventListener('message', handler);
@@ -426,9 +425,9 @@ export async function cancel() {
 
   if (worker) {
     if (currentMsgHandler) {
-      try { worker.removeEventListener('message', currentMsgHandler); } catch {}
+      try { worker.removeEventListener('message', currentMsgHandler); } catch { }
     }
-    try { worker.terminate(); } catch {}
+    try { worker.terminate(); } catch { }
   }
 
   worker = null;

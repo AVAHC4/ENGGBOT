@@ -171,33 +171,21 @@ export function Compiler() {
       try {
         if (initialLanguage.id === 'python') {
           setPythonBooting(true);
-
           pythonExecutor.setProgressCallback((stage: string, progress: number) => {
-            setPythonLoadingProgress({ stage, progress });
+            if (isMounted.current) setPythonLoadingProgress({ stage, progress });
           });
-          await pythonExecutor.init();
-          setPythonBooting(false);
+          try { await pythonExecutor.init(); } catch (e) { console.warn('[Compiler] Python init failed:', e); }
+          finally { if (isMounted.current) setPythonBooting(false); }
         } else if (initialLanguage.id === 'c' || initialLanguage.id === 'cpp') {
           try { await cExecutor.init(); } catch (e) { console.warn('[Compiler] C/C++ init failed:', e); }
         } else if (initialLanguage.id === 'java') {
           setJavaBooting(true);
           javaExecutor.setProgressCallback((stage: string, progress: number) => {
-            setJavaLoadingProgress({ stage, progress });
+            if (isMounted.current) setJavaLoadingProgress({ stage, progress });
           });
           try { await javaExecutor.init(); } catch (e) { console.warn('[Compiler] Java init failed:', e); }
-          finally { setJavaBooting(false); }
+          finally { if (isMounted.current) setJavaBooting(false); }
         }
-
-
-
-        setTimeout(() => {
-          if (initialLanguage.id !== 'python') {
-            pythonExecutor.setProgressCallback((stage: string, progress: number) => {
-              setPythonLoadingProgress({ stage, progress });
-            });
-            pythonExecutor.preload();
-          }
-        }, 2000);
 
 
 
@@ -282,6 +270,21 @@ export function Compiler() {
       bundlerRef.current.setFiles({
         [`/main${selectedLanguage.extension}`]: selectedLanguage.defaultCode
       });
+    }
+
+    if (selectedLanguage.id === 'python' && !pythonExecutor.isReady()) {
+      setPythonBooting(true);
+      pythonExecutor.setProgressCallback((stage: string, progress: number) => {
+        if (isMounted.current) {
+          setPythonLoadingProgress({ stage, progress });
+          if (progress >= 100) setPythonBooting(false);
+        }
+      });
+      pythonExecutor.init()
+        .catch((e) => console.warn('[Compiler] Python init failed:', e))
+        .finally(() => {
+          if (isMounted.current) setPythonBooting(false);
+        });
     }
 
     if (selectedLanguage.id === 'java' && !javaExecutor.isReady()) {
@@ -376,19 +379,29 @@ export function Compiler() {
         return;
       }
 
-      if (selectedLanguage.id === 'java') {
-        javaExecutor.setProgressCallback((stage: string, progress: number) => {
-          if (isMounted.current) {
-            setJavaLoadingProgress({ stage, progress });
-            if (!javaExecutor.isReady()) setRunStatus(stage);
-          }
-        });
+      if (selectedLanguage.id === 'java' || selectedLanguage.id === 'python') {
+        const isJava = selectedLanguage.id === 'java';
+        if (isJava) {
+          javaExecutor.setProgressCallback((stage: string, progress: number) => {
+            if (isMounted.current) {
+              setJavaLoadingProgress({ stage, progress });
+              if (!javaExecutor.isReady()) setRunStatus(stage);
+            }
+          });
+        } else {
+          pythonExecutor.setProgressCallback((stage: string, progress: number) => {
+            if (isMounted.current) {
+              setPythonLoadingProgress({ stage, progress });
+              if (!pythonExecutor.isReady()) setRunStatus(stage);
+            }
+          });
+        }
 
-        const result = await javaExecutor.execute(
+        const result = await executor.execute(
           code,
           stdInput,
           requestInteractiveInput,
-          'java',
+          selectedLanguage.id,
           {
             onStdout: (chunk: string) => {
               setConsoleOutput((prev) => appendStreamChunk(prev, 'stdout', chunk));
@@ -398,13 +411,23 @@ export function Compiler() {
             },
             onStatus: (stage: string) => {
               setRunStatus(stage);
-              setIsCompiling(stage.toLowerCase().includes('compil'));
+              setIsCompiling(isJava && stage.toLowerCase().includes('compil'));
             },
           }
         );
 
         if (result?.cancelled) {
           return;
+        }
+
+        const media: ConsoleLine[] = [];
+        if (result?.plots && result.plots.length > 0) {
+          result.plots.forEach((p: string) =>
+            media.push({ kind: 'image', src: `data:image/png;base64,${p}` })
+          );
+        }
+        if (result?.plotly && result.plotly.length > 0) {
+          result.plotly.forEach((json: string) => media.push({ kind: 'plotly', data: json }));
         }
 
         const exitCode = typeof result?.exitCode === 'number' ? result.exitCode : (result?.error ? 1 : 0);
@@ -416,6 +439,7 @@ export function Compiler() {
               : prev;
           return [
             ...withBreak,
+            ...media,
             makeTextLine(
               exitCode === 0 ? 'exitOk' : 'exitFail',
               `...Program finished with exit code ${exitCode}`
@@ -433,7 +457,7 @@ export function Compiler() {
       const result = await executor.execute(
         code,
         stdInput,
-        selectedLanguage.id === 'python' ? requestInteractiveInput : undefined,
+        undefined,
         selectedLanguage.id
       );
 
@@ -556,14 +580,9 @@ export function Compiler() {
           <button
             className="px-4 py-2 text-sm font-medium text-white bg-green-600 rounded hover:bg-green-700 disabled:opacity-50 flex items-center"
             onClick={runCode}
-            disabled={isRunning || pythonBooting}
+            disabled={isRunning}
           >
-            {pythonBooting ? (
-              <span className="flex items-center gap-2">
-                <Loader2 className="w-4 h-4 animate-spin" />
-                {pythonLoadingProgress.stage || 'Loading Python...'}
-              </span>
-            ) : isRunning ? (
+            {isRunning ? (
               <span className="flex items-center gap-2">
                 <Loader2 className="w-4 h-4 animate-spin" />
                 {runStatus || (isCompiling ? 'Compiling...' : 'Running...')}
@@ -767,6 +786,18 @@ export function Compiler() {
                 </>
               ) : javaExecutor.isReady() ? (
                 'OpenJDK 21 Ready (Local)'
+              ) : null}
+            </span>
+          )}
+          {selectedLanguage.id === 'python' && (
+            <span className="opacity-90 flex items-center gap-1.5">
+              {pythonBooting ? (
+                <>
+                  <Loader2 className="w-3 h-3 animate-spin" />
+                  {pythonLoadingProgress.stage || 'Loading Python...'}
+                </>
+              ) : pythonExecutor.isReady() ? (
+                'Python 3 Ready (Local)'
               ) : null}
             </span>
           )}
