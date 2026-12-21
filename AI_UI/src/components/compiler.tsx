@@ -47,12 +47,70 @@ export function Compiler() {
   const initialLanguageRef = useRef(LANGUAGES[2]);
   const [code, setCode] = useState(LANGUAGES[2].defaultCode);
 
-  type ConsoleLine = string | { type: 'plotly', data: string };
+  type ConsoleSegmentKind = 'stdout' | 'stderr' | 'stdin' | 'system' | 'error' | 'exitOk' | 'exitFail';
+  type ConsoleSegment = { kind: ConsoleSegmentKind; text: string };
+  type ConsoleLine =
+    | { kind: 'text'; segments: ConsoleSegment[] }
+    | { kind: 'image'; src: string }
+    | { kind: 'plotly'; data: string };
+
+  const appendStreamChunk = (
+    prev: ConsoleLine[],
+    kind: ConsoleSegmentKind,
+    rawChunk: string
+  ): ConsoleLine[] => {
+    const chunk = String(rawChunk ?? '').replace(/\r\n/g, '\n');
+    if (!chunk) return prev;
+
+    const next = prev.slice();
+    const ensureTrailingTextLine = (): { kind: 'text'; segments: ConsoleSegment[] } => {
+      const last = next[next.length - 1];
+      if (last && last.kind === 'text') {
+        const cloned: { kind: 'text'; segments: ConsoleSegment[] } = {
+          kind: 'text',
+          segments: last.segments.slice(),
+        };
+        next[next.length - 1] = cloned;
+        return cloned;
+      }
+      const created: { kind: 'text'; segments: ConsoleSegment[] } = { kind: 'text', segments: [] };
+      next.push(created);
+      return created;
+    };
+
+    const parts = chunk.split('\n');
+    for (let i = 0; i < parts.length; i++) {
+      if (i > 0) {
+        next.push({ kind: 'text', segments: [] });
+      }
+      const text = parts[i];
+      if (text.length === 0) continue;
+      const line = ensureTrailingTextLine();
+      const lastSeg = line.segments[line.segments.length - 1];
+      if (lastSeg && lastSeg.kind === kind) {
+        line.segments[line.segments.length - 1] = { kind, text: lastSeg.text + text };
+      } else {
+        line.segments.push({ kind, text });
+      }
+    }
+    return next;
+  };
+
+  const makeTextLine = (kind: ConsoleSegmentKind, text: string): ConsoleLine => ({
+    kind: 'text',
+    segments: text ? [{ kind, text }] : [],
+  });
+
   const [consoleOutput, setConsoleOutput] = useState<ConsoleLine[]>([]);
 
   const [userInput, setUserInput] = useState('');
   const [isRunning, setIsRunning] = useState(false);
   const [isCompiling, setIsCompiling] = useState(false);
+  const [runStatus, setRunStatus] = useState('');
+  const [isWaitingForInput, setIsWaitingForInput] = useState(false);
+  const [liveInputValue, setLiveInputValue] = useState('');
+  const liveInputRef = useRef<HTMLInputElement>(null);
+  const pendingInputResolveRef = useRef<((value: string | null) => void) | null>(null);
   const [cursorPosition, setCursorPosition] = useState({ line: 1, column: 1 });
   const [stdInput, setStdInput] = useState('');
   const [activeTab, setActiveTab] = useState<'console' | 'input'>('console');
@@ -60,6 +118,8 @@ export function Compiler() {
   const bundlerRef = useRef<Bundler | null>(null);
   const [pythonBooting, setPythonBooting] = useState(false);
   const [pythonLoadingProgress, setPythonLoadingProgress] = useState({ stage: '', progress: 0 });
+  const [javaBooting, setJavaBooting] = useState(false);
+  const [javaLoadingProgress, setJavaLoadingProgress] = useState({ stage: '', progress: 0 });
 
   const searchParams = useSearchParams();
   const { resolvedTheme } = useTheme();
@@ -120,7 +180,12 @@ export function Compiler() {
         } else if (initialLanguage.id === 'c' || initialLanguage.id === 'cpp') {
           try { await cExecutor.init(); } catch (e) { console.warn('[Compiler] C/C++ init failed:', e); }
         } else if (initialLanguage.id === 'java') {
+          setJavaBooting(true);
+          javaExecutor.setProgressCallback((stage: string, progress: number) => {
+            setJavaLoadingProgress({ stage, progress });
+          });
           try { await javaExecutor.init(); } catch (e) { console.warn('[Compiler] Java init failed:', e); }
+          finally { setJavaBooting(false); }
         }
 
 
@@ -219,38 +284,155 @@ export function Compiler() {
       });
     }
 
+    if (selectedLanguage.id === 'java' && !javaExecutor.isReady()) {
+      setJavaBooting(true);
+      javaExecutor.setProgressCallback((stage: string, progress: number) => {
+        if (isMounted.current) {
+          setJavaLoadingProgress({ stage, progress });
+          if (progress >= 100) setJavaBooting(false);
+        }
+      });
+      javaExecutor.init()
+        .catch((e) => console.warn('[Compiler] Java init failed:', e))
+        .finally(() => {
+          if (isMounted.current) setJavaBooting(false);
+        });
+    }
+
   }, [selectedLanguage]);
+
+  useEffect(() => {
+    if (consoleRef.current) {
+      consoleRef.current.scrollTop = consoleRef.current.scrollHeight;
+    }
+  }, [consoleOutput, isWaitingForInput]);
+
+  useEffect(() => {
+    if (isWaitingForInput && activeTab === 'console') {
+      requestAnimationFrame(() => liveInputRef.current?.focus());
+    }
+  }, [isWaitingForInput, activeTab]);
+
+  const requestInteractiveInput = (promptText = ''): Promise<string | null> => {
+    if (promptText) {
+      setConsoleOutput((prev) => appendStreamChunk(prev, 'stdout', promptText));
+    }
+    setActiveTab('console');
+    setLiveInputValue('');
+    setIsWaitingForInput(true);
+    return new Promise((resolve) => {
+      pendingInputResolveRef.current = resolve;
+    });
+  };
+
+  const submitLiveInput = (eof = false) => {
+    const resolve = pendingInputResolveRef.current;
+    if (!resolve) return;
+    pendingInputResolveRef.current = null;
+    const value = liveInputValue;
+    setLiveInputValue('');
+    setIsWaitingForInput(false);
+    if (eof) {
+      setConsoleOutput((prev) => appendStreamChunk(prev, 'system', '^D\n'));
+      resolve(null);
+    } else {
+      setConsoleOutput((prev) => appendStreamChunk(prev, 'stdin', `${value}\n`));
+      resolve(value);
+    }
+  };
+
+  const handleLiveInputKeyDown = (e: React.KeyboardEvent<HTMLInputElement>) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      submitLiveInput(false);
+    } else if (e.ctrlKey && e.key.toLowerCase() === 'd') {
+      e.preventDefault();
+      submitLiveInput(true);
+    }
+  };
 
 
   const runCode = async () => {
     if (!bundlerRef.current) return;
 
+    if (pendingInputResolveRef.current) {
+      const stale = pendingInputResolveRef.current;
+      pendingInputResolveRef.current = null;
+      stale(null);
+    }
+    setIsWaitingForInput(false);
+    setLiveInputValue('');
     setIsRunning(true);
-    setIsCompiling(true);
+    setIsCompiling(selectedLanguage.id === 'java' || selectedLanguage.id === 'c' || selectedLanguage.id === 'cpp');
+    setRunStatus('');
     setConsoleOutput([]);
 
-
-
     try {
-      setIsCompiling(false);
       setActiveTab('console'); // switch to console when running
 
       const executor = EXECUTORS[selectedLanguage.id];
       if (!executor || typeof executor.execute !== 'function') {
-        setConsoleOutput(prev => [...prev, `Error: No executor available for ${selectedLanguage.name}`]);
+        setConsoleOutput([makeTextLine('error', `Error: No executor available for ${selectedLanguage.name}`)]);
         return;
       }
 
+      if (selectedLanguage.id === 'java') {
+        javaExecutor.setProgressCallback((stage: string, progress: number) => {
+          if (isMounted.current) {
+            setJavaLoadingProgress({ stage, progress });
+            if (!javaExecutor.isReady()) setRunStatus(stage);
+          }
+        });
+
+        const result = await javaExecutor.execute(
+          code,
+          stdInput,
+          requestInteractiveInput,
+          'java',
+          {
+            onStdout: (chunk: string) => {
+              setConsoleOutput((prev) => appendStreamChunk(prev, 'stdout', chunk));
+            },
+            onStderr: (chunk: string) => {
+              setConsoleOutput((prev) => appendStreamChunk(prev, 'stderr', chunk));
+            },
+            onStatus: (stage: string) => {
+              setRunStatus(stage);
+              setIsCompiling(stage.toLowerCase().includes('compil'));
+            },
+          }
+        );
+
+        if (result?.cancelled) {
+          return;
+        }
+
+        const exitCode = typeof result?.exitCode === 'number' ? result.exitCode : (result?.error ? 1 : 0);
+        setConsoleOutput((prev) => {
+          const withBreak =
+            prev.length > 0 && prev[prev.length - 1].kind === 'text' && prev[prev.length - 1].segments.length > 0
+              ? appendStreamChunk(prev, 'system', '\n')
+              : prev;
+          return [
+            ...withBreak,
+            makeTextLine(
+              exitCode === 0 ? 'exitOk' : 'exitFail',
+              `...Program finished with exit code ${exitCode}`
+            ),
+          ];
+        });
+        return;
+      }
+
+      setIsCompiling(false);
       if (selectedLanguage.id === 'c' || selectedLanguage.id === 'cpp') {
-        setConsoleOutput(prev => [...prev, '[C/C++] Compiling and executing...']);
-      } else if (selectedLanguage.id === 'java') {
-        setConsoleOutput(prev => [...prev, '[Java] Compiling and executing...']);
+        setConsoleOutput([makeTextLine('system', '[C/C++] Compiling and executing...')]);
       }
 
       const result = await executor.execute(
         code,
         stdInput,
-        undefined,
+        selectedLanguage.id === 'python' ? requestInteractiveInput : undefined,
         selectedLanguage.id
       );
 
@@ -258,52 +440,59 @@ export function Compiler() {
       const err = (result.error ?? '').toString();
 
       if (err.trim().length > 0) {
-
         const errLines = err.split('\n').filter((l: string) => l !== '');
-        setConsoleOutput(prev => [...prev, ...errLines.map((l: string) => `Error: ${l}`)]);
-        setConsoleOutput(prev => [...prev, `Program exited with code 1`]);
+        setConsoleOutput((prev) => [
+          ...prev,
+          ...errLines.map((l: string) => makeTextLine('error', `Error: ${l}`)),
+          makeTextLine('exitFail', 'Program exited with code 1'),
+        ]);
       } else {
+        const additions: ConsoleLine[] = [];
         if (out.trim().length > 0) {
-          let lines = out.split('\n');
-          setConsoleOutput(prev => [...prev, ...lines]);
-        } else {
-          if (!result.plots || result.plots.length === 0) {
-            setConsoleOutput(prev => [...prev, `[No output]`]);
-          }
+          out.split('\n').forEach((l: string) => additions.push(makeTextLine('stdout', l)));
+        } else if (!result.plots || result.plots.length === 0) {
+          additions.push(makeTextLine('system', '[No output]'));
         }
-
 
         if (result.plots && result.plots.length > 0) {
-          const plotImages = result.plots.map((p: string) => `data:image/png;base64,${p}`);
-          setConsoleOutput(prev => [...prev, ...plotImages]);
+          result.plots.forEach((p: string) =>
+            additions.push({ kind: 'image', src: `data:image/png;base64,${p}` })
+          );
         }
-
 
         if (result.plotly && result.plotly.length > 0) {
-          setConsoleOutput(prev => [...prev, ...result.plotly.map((json: string) => ({ type: 'plotly', data: json }))]);
+          result.plotly.forEach((json: string) => additions.push({ kind: 'plotly', data: json }));
         }
 
-        setConsoleOutput(prev => [...prev, `Program exited with code 0`]);
+        additions.push(makeTextLine('exitOk', 'Program exited with code 0'));
+        setConsoleOutput((prev) => [...prev, ...additions]);
       }
     } catch (error) {
-      setConsoleOutput(prev => [...prev, `Error: ${String(error)}`]);
+      setConsoleOutput((prev) => [...prev, makeTextLine('error', `Error: ${String(error)}`)]);
     } finally {
-      setIsRunning(false);
-
-      if (consoleRef.current) {
-        consoleRef.current.scrollTop = consoleRef.current.scrollHeight;
+      if (pendingInputResolveRef.current) {
+        const pending = pendingInputResolveRef.current;
+        pendingInputResolveRef.current = null;
+        pending(null);
       }
-    }
-
-
-    if (consoleRef.current) {
-      consoleRef.current.scrollTop = consoleRef.current.scrollHeight;
+      setIsWaitingForInput(false);
+      setLiveInputValue('');
+      setIsCompiling(false);
+      setRunStatus('');
+      setIsRunning(false);
     }
   };
 
 
   const stopExecution = async () => {
     try {
+      if (pendingInputResolveRef.current) {
+        const pending = pendingInputResolveRef.current;
+        pendingInputResolveRef.current = null;
+        pending(null);
+      }
+      setIsWaitingForInput(false);
+      setLiveInputValue('');
       const ex = EXECUTORS[selectedLanguage.id];
       if (ex && typeof ex.cancel === 'function') {
         await ex.cancel();
@@ -312,7 +501,15 @@ export function Compiler() {
 
     } finally {
       setIsRunning(false);
-      setConsoleOutput(prev => [...prev, 'Program stopped by user']);
+      setIsCompiling(false);
+      setRunStatus('');
+      setConsoleOutput((prev) => {
+        const withBreak =
+          prev.length > 0 && prev[prev.length - 1].kind === 'text' && prev[prev.length - 1].segments.length > 0
+            ? appendStreamChunk(prev, 'system', '\n')
+            : prev;
+        return [...withBreak, makeTextLine('system', 'Program stopped by user')];
+      });
     }
   };
 
@@ -364,7 +561,12 @@ export function Compiler() {
                 <Loader2 className="w-4 h-4 animate-spin" />
                 {pythonLoadingProgress.stage || 'Loading Python...'}
               </span>
-            ) : isRunning ? (isCompiling ? 'Compiling...' : 'Running...') : 'Run'}
+            ) : isRunning ? (
+              <span className="flex items-center gap-2">
+                <Loader2 className="w-4 h-4 animate-spin" />
+                {runStatus || (isCompiling ? 'Compiling...' : 'Running...')}
+              </span>
+            ) : 'Run'}
           </button>
           <button
             className="px-3 py-2 text-sm font-medium text-white bg-red-600 rounded hover:bg-red-700 disabled:opacity-50"
@@ -407,7 +609,12 @@ export function Compiler() {
                 Custom Input
               </button>
             </div>
-            <div className="px-4">
+            <div className="px-4 flex items-center gap-3">
+              {isWaitingForInput && activeTab === 'console' && (
+                <span className="text-xs text-cyan-400">
+                  Waiting for input — press Enter (Ctrl+D for EOF)
+                </span>
+              )}
               <button
                 className={cn("text-xs hover:opacity-80", isLightMode ? "text-gray-600 hover:text-black" : "text-gray-400 hover:text-white")}
                 onClick={() => activeTab === 'console' ? setConsoleOutput([]) : setStdInput('')}
@@ -420,59 +627,115 @@ export function Compiler() {
           {activeTab === 'console' ? (
             <div
               ref={consoleRef}
-              className="flex-1 overflow-auto p-2 font-mono text-sm outline-none"
+              className="flex-1 overflow-auto p-2 font-mono text-sm outline-none whitespace-pre-wrap break-words"
               tabIndex={0}
+              onClick={() => {
+                if (isWaitingForInput) {
+                  liveInputRef.current?.focus();
+                }
+              }}
             >
-              {consoleOutput.length > 0 ? (
-                consoleOutput.map((line, i) => {
-                  if (typeof line === 'string') {
-                    const cls = line.startsWith('Error') ? 'text-red-500' :
-                      (line.trim() === 'Program exited with code 0' ? 'text-green-500' : (isLightMode ? 'text-black' : 'text-white'));
-
-                    if (line.startsWith('data:image/png;base64,')) {
+              {consoleOutput.length > 0 || isWaitingForInput ? (
+                <>
+                  {consoleOutput.map((line, i) => {
+                    const isLastLine = i === consoleOutput.length - 1;
+                    if (line.kind === 'image') {
                       return (
                         <div key={i} className="py-2">
-                          <img src={line} alt="Plot" className="max-w-full h-auto rounded border border-gray-700" />
+                          <img src={line.src} alt="Plot" className="max-w-full h-auto rounded border border-gray-700" />
                         </div>
                       );
                     }
 
+                    if (line.kind === 'plotly') {
+                      try {
+                        const plotData = JSON.parse(line.data);
+                        return (
+                          <div key={i} className="py-2 w-full h-[400px] bg-white rounded border border-gray-700 overflow-hidden">
+                            <Plot
+                              data={plotData.data}
+                              layout={{
+                                ...plotData.layout,
+                                autosize: true,
+                                margin: { t: 30, r: 20, l: 40, b: 40 },
+                                paper_bgcolor: 'rgba(0,0,0,0)',
+                                plot_bgcolor: 'rgba(0,0,0,0)',
+                                font: { color: '#fff' }
+                              }}
+                              config={{ responsive: true }}
+                              style={{ width: '100%', height: '100%' }}
+                              useResizeHandler={true}
+                            />
+                          </div>
+                        );
+                      } catch (e) {
+                        return <div key={i} className="text-red-400">Error rendering plot</div>;
+                      }
+                    }
+
+                    const showInlineInput = isLastLine && isWaitingForInput;
                     return (
-                      <div key={i} className={cls}>
-                        {line}
-                        {!line && '\u00A0'}
+                      <div key={i} className="min-h-[1.25rem]">
+                        {line.segments.map((seg, j) => {
+                          const segClass =
+                            seg.kind === 'stderr' || seg.kind === 'error' || seg.kind === 'exitFail'
+                              ? 'text-red-500'
+                              : seg.kind === 'exitOk'
+                              ? 'text-green-500'
+                              : seg.kind === 'stdin'
+                              ? (isLightMode ? 'text-blue-700' : 'text-cyan-300')
+                              : seg.kind === 'system'
+                              ? 'text-gray-400'
+                              : (isLightMode ? 'text-black' : 'text-white');
+                          return (
+                            <span key={j} className={segClass}>
+                              {seg.text}
+                            </span>
+                          );
+                        })}
+                        {showInlineInput && (
+                          <input
+                            ref={liveInputRef}
+                            type="text"
+                            value={liveInputValue}
+                            onChange={(e) => setLiveInputValue(e.target.value)}
+                            onKeyDown={handleLiveInputKeyDown}
+                            aria-label="Program standard input"
+                            spellCheck={false}
+                            autoComplete="off"
+                            className={cn(
+                              "bg-transparent outline-none border-none p-0 m-0 font-mono text-sm min-w-[4ch] w-auto caret-current inline",
+                              isLightMode ? "text-blue-700" : "text-cyan-300"
+                            )}
+                            style={{ width: `${Math.max(liveInputValue.length + 1, 8)}ch` }}
+                          />
+                        )}
+                        {line.segments.length === 0 && !showInlineInput && '\u00A0'}
                       </div>
                     );
-                  }
-
-                  if (typeof line === 'object' && line.type === 'plotly') {
-                    try {
-                      const plotData = JSON.parse(line.data);
-                      return (
-                        <div key={i} className="py-2 w-full h-[400px] bg-white rounded border border-gray-700 overflow-hidden">
-                          <Plot
-                            data={plotData.data}
-                            layout={{
-                              ...plotData.layout,
-                              autosize: true,
-                              margin: { t: 30, r: 20, l: 40, b: 40 },
-                              paper_bgcolor: 'rgba(0,0,0,0)',
-                              plot_bgcolor: 'rgba(0,0,0,0)',
-                              font: { color: '#fff' }
-                            }}
-                            config={{ responsive: true }}
-                            style={{ width: '100%', height: '100%' }}
-                            useResizeHandler={true}
-                          />
-                        </div>
-                      );
-                    } catch (e) {
-                      return <div key={i} className="text-red-400">Error rendering plot</div>;
-                    }
-                  }
-
-                  return null;
-                })
+                  })}
+                  {isWaitingForInput &&
+                    (consoleOutput.length === 0 ||
+                      consoleOutput[consoleOutput.length - 1].kind !== 'text') && (
+                      <div className="min-h-[1.25rem]">
+                        <input
+                          ref={liveInputRef}
+                          type="text"
+                          value={liveInputValue}
+                          onChange={(e) => setLiveInputValue(e.target.value)}
+                          onKeyDown={handleLiveInputKeyDown}
+                          aria-label="Program standard input"
+                          spellCheck={false}
+                          autoComplete="off"
+                          className={cn(
+                            "bg-transparent outline-none border-none p-0 m-0 font-mono text-sm caret-current inline",
+                            isLightMode ? "text-blue-700" : "text-cyan-300"
+                          )}
+                          style={{ width: `${Math.max(liveInputValue.length + 1, 8)}ch` }}
+                        />
+                      </div>
+                    )}
+                </>
               ) : (
                 <div className="text-gray-500 italic">Run your code to see output here</div>
               )}
@@ -493,6 +756,18 @@ export function Compiler() {
         <div className="flex items-center space-x-4">
           <span>{selectedLanguage.name}</span>
           <span>UTF-8</span>
+          {selectedLanguage.id === 'java' && (
+            <span className="opacity-90 flex items-center gap-1.5">
+              {javaBooting ? (
+                <>
+                  <Loader2 className="w-3 h-3 animate-spin" />
+                  {javaLoadingProgress.stage || 'Loading Java 21...'}
+                </>
+              ) : javaExecutor.isReady() ? (
+                'OpenJDK 21 Ready (Local)'
+              ) : null}
+            </span>
+          )}
         </div>
         <div className="flex items-center space-x-4">
           <span>Ln {cursorPosition.line}, Col {cursorPosition.column}</span>

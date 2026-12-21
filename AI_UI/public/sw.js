@@ -1,13 +1,12 @@
- 
-const CACHE_NAME = 'cheerpj-cache-v1';
+const CACHE_NAME = 'cheerpj-cache-v2';
 const CHEERPJ_ASSETS = [
-  'https://cjrtnc.leaningtech.com/4.2/loader.js',
+  'https://cjrtnc.leaningtech.com/5.0/loader.js',
 ];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(CHEERPJ_ASSETS).catch(err => {
+      return cache.addAll(CHEERPJ_ASSETS).catch((err) => {
         console.warn('[SW] Failed to cache some assets:', err);
       });
     })
@@ -16,26 +15,36 @@ self.addEventListener('install', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
-  const url = event.request.url;
-  
-   
+  const req = event.request;
+  const url = req.url;
+
+  if (req.method !== 'GET') return;
+
   if (url.includes('cjrtnc.leaningtech.com')) {
+    // CheerpJ uses HTTP Range requests (206 Partial Content) for runtime JAR
+    // slices. The Cache API rejects 206 responses and does not slice cached
+    // bodies, so let the browser's native HTTP cache handle Range requests.
+    if (req.headers.has('range')) {
+      return;
+    }
+
     event.respondWith(
       caches.open(CACHE_NAME).then((cache) => {
-        return cache.match(event.request).then((response) => {
-          if (response) {
-             
-            fetch(event.request).then(freshResponse => {
-              if (freshResponse && freshResponse.ok) {
-                cache.put(event.request, freshResponse.clone());
-              }
-            }).catch(() => {});
-            return response;
+        return cache.match(req).then((cached) => {
+          if (cached) {
+            fetch(req)
+              .then((fresh) => {
+                if (fresh && fresh.status === 200) {
+                  cache.put(req, fresh.clone()).catch(() => {});
+                }
+              })
+              .catch(() => {});
+            return cached;
           }
-           
-          return fetch(event.request).then((response) => {
-            if (response && response.ok) {
-              cache.put(event.request, response.clone());
+
+          return fetch(req).then((response) => {
+            if (response && response.status === 200) {
+              cache.put(req, response.clone()).catch(() => {});
             }
             return response;
           });
