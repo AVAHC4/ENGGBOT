@@ -81,7 +81,7 @@ function processOpenRouterStream(
           }
         }
 
-        // Only send [DONE] if it wasn't already sent from the upstream data
+
         if (!doneSent) {
           safeEnqueue(encoder.encode(`data: [DONE]\n\n`));
         }
