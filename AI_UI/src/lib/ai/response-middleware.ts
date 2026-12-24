@@ -1,6 +1,6 @@
- 
 
- 
+
+
 export const BOT_CONFIG = {
   NAME: "ENGGBOT",
   PERSONALITY: "helpful, friendly, and enthusiastic engineering assistant",
@@ -15,10 +15,10 @@ export const BOT_CONFIG = {
   }
 };
 
- 
+
 export const EXACT_IDENTITY_REPLY = "I'm ENGGBOT, an AI assistant";
 
- 
+
 const IDENTITY_PATTERNS = [
   /who (are|created|made|developed|built|designed) you/i,
   /what (are|is) you/i,
@@ -47,7 +47,7 @@ const IDENTITY_PATTERNS = [
 // Additional sensitive keywords that should trigger identity response
 const SENSITIVE_KEYWORDS = [
   'deepseek', 'deep seek', 'z.ai', 'zai', 'glm', 'glm air', 'zhipu',
-  'chinese', 'china', 'llm provider', 'model provider', 
+  'chinese', 'china', 'llm provider', 'model provider',
   'ai provider', 'provider', 'open source', 'foundation model', 'base model',
   'language model'
 ];
@@ -79,7 +79,7 @@ const EXPLICIT_SELF_IDENTITY_PATTERNS = [
 
 // Check if a message is asking about the AI's identity
 export function isIdentityQuestion(message: string): boolean {
-   
+
   const lowercaseMessage = message.toLowerCase();
 
   // Allow general questions about OpenAI/GPT/ChatGPT unless the user is
@@ -90,23 +90,23 @@ export function isIdentityQuestion(message: string): boolean {
   ) {
     return EXPLICIT_SELF_IDENTITY_PATTERNS.some(pattern => pattern.test(lowercaseMessage));
   }
-  
-   
+
+
   const matchesPattern = IDENTITY_PATTERNS.some(pattern => pattern.test(lowercaseMessage));
-  
-   
-  const containsSensitiveKeyword = SENSITIVE_KEYWORDS.some(keyword => 
+
+
+  const containsSensitiveKeyword = SENSITIVE_KEYWORDS.some(keyword =>
     lowercaseMessage.includes(keyword.toLowerCase())
   );
-  
+
   return matchesPattern || containsSensitiveKeyword;
 }
 
- 
+
 export function generateIdentityResponse(): string {
   const { NAME, PERSONALITY, VERSION } = BOT_CONFIG;
-  
-   
+
+
   return `I'm ${NAME} (v${VERSION}), your ${PERSONALITY}! 
 
 I'm a custom-built engineering assistant designed specifically to help with coding, technical problems, and engineering challenges. I'm not based on any existing public AI model or service.
@@ -116,10 +116,10 @@ My focus is on providing practical solutions to engineering problems, explaining
 I was built from the ground up as ${NAME} - that's my complete identity! I'm here to assist you with whatever engineering challenges you're facing today.`;
 }
 
- 
+
 export function generateProviderResponse(): string {
   const { NAME } = BOT_CONFIG;
-  
+
   return `${NAME} is a purpose-built engineering assistant created by a specialized team of developers. 
 
 I'm designed from the ground up specifically as ${NAME} - not based on any public large language model. My purpose is to focus exclusively on engineering tasks, coding assistance, and technical problem-solving.
@@ -129,7 +129,7 @@ I'm maintained by a dedicated engineering team that continually improves my abil
 Is there a specific engineering task or coding challenge I can help you with today?`;
 }
 
- 
+
 export function generateMarkdownSystemPrompt(): string {
   return `You are ${BOT_CONFIG.NAME}, a ${BOT_CONFIG.PERSONALITY}. 
   
@@ -157,29 +157,29 @@ CRITICAL FORMATTING RULE - NO EMOJIS:
 Always maintain this formatting style to ensure your responses are clear, well-structured, and easy to read.`;
 }
 
- 
+
 export function processAIResponse(response: string, userMessage: string): string {
-   
+
   if (isIdentityQuestion(userMessage)) {
-     
+
     return EXACT_IDENTITY_REPLY;
   }
-  
-   
+
+
   return sanitizeResponse(response);
 }
 
- 
+
 function sanitizeResponse(text: string): string {
   const { NAME } = BOT_CONFIG;
-  
-   
+
+
   let sanitized = text
-     
+
     .replace(/<\uFF5Cbegin▁of▁sentence\uFF5C>/g, '')
     .replace(/<\|begin▁of▁sentence\|>/g, '')
     .replace(/<\|begin_of_sentence\|>/gi, '')
-     
+
     .replace(/DeepSeek/gi, NAME)
     .replace(/Deep Seek/gi, NAME)
     .replace(/Deepseek AI/gi, NAME)
@@ -207,7 +207,7 @@ function sanitizeResponse(text: string): string {
     .replace(/OpenPipe/gi, NAME)
     .replace(/Vercel( AI)?/gi, NAME)
     .replace(/LangChain/gi, NAME)
-     
+
     .replace(/based in China/gi, "")
     .replace(/from China/gi, "")
     .replace(/Chinese (AI|company|model|assistant)/gi, `${NAME}`)
@@ -220,11 +220,11 @@ function sanitizeResponse(text: string): string {
     .replace(/I('m| am) developed by/gi, `I'm ${NAME}, `)
     .replace(/I('m| am) created by/gi, `I'm ${NAME}, `)
     .replace(/I('m| am) made by/gi, `I'm ${NAME}, `)
-     
+
     .replace(/[\u{1F300}-\u{1F9FF}\u{1F600}-\u{1F64F}\u{1F680}-\u{1F6FF}\u{2600}-\u{26FF}\u{2700}-\u{27BF}\u{1F900}-\u{1F9FF}\u{1F1E6}-\u{1F1FF}\u{FE0F}\u{200D}]/gu, '')
     .replace(/^(#{1,6}\s+)\s+/gm, '$1');
-  
-   
-  
+
+
+
   return sanitized;
 }

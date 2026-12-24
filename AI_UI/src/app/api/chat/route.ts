@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server';
 import { v4 as uuidv4 } from 'uuid';
-import { AVAILABLE_MODELS, OpenRouterClient } from '@/lib/ai/openrouter-client';
+import { AVAILABLE_MODELS, DEFAULT_MAX_TOKENS, THINKING_MAX_TOKENS, OpenRouterClient } from '@/lib/ai/openrouter-client';
 import { processAIResponse, BOT_CONFIG, generateMarkdownSystemPrompt, isIdentityQuestion, EXACT_IDENTITY_REPLY } from '@/lib/ai/response-middleware';
 import { isClientInitialized, initializeAIClient } from '@/lib/ai/preload-client';
 import crypto from 'crypto';
@@ -100,7 +100,7 @@ export async function POST(request: Request) {
         prompt: message,
         model: modelName,
         temperature: 0.7,
-        max_tokens: 1024,
+        max_tokens: thinkingMode ? THINKING_MAX_TOKENS : DEFAULT_MAX_TOKENS,
         thinking_mode: thinkingMode,
         messages: messages
       });

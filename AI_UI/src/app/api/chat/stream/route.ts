@@ -1,18 +1,53 @@
 import { NextResponse } from 'next/server';
-import { AVAILABLE_MODELS, OpenRouterClient } from '@/lib/ai/openrouter-client';
+import {
+  AVAILABLE_MODELS,
+  CONTINUATION_MAX_TOKENS,
+  DEFAULT_MAX_TOKENS,
+  MAX_CONTINUATIONS,
+  THINKING_MAX_TOKENS,
+  OpenRouterClient
+} from '@/lib/ai/openrouter-client';
 import { processAIResponse, BOT_CONFIG, generateMarkdownSystemPrompt, isIdentityQuestion, EXACT_IDENTITY_REPLY } from '@/lib/ai/response-middleware';
 import { ENGINEERING_SYSTEM_PROMPT } from '@/lib/prompts/engineering-prompt';
 import { getPredefinedAnswer } from '@/lib/ai/predefined-answers';
 
 export const runtime = 'nodejs';
 
+const CONTINUATION_INSTRUCTION =
+  'Continue exactly from where your previous message stopped. Do not repeat any text already written, and finish all remaining sections with a complete, clear ending.';
+
+interface StreamPassResult {
+  content: string;
+  finishReason: string | null;
+  error: string | null;
+}
+
+function extractStreamError(error: unknown): string {
+  if (typeof error === 'string') return error;
+  if (error && typeof error === 'object') {
+    const maybeMessage = (error as { message?: unknown }).message;
+    if (typeof maybeMessage === 'string' && maybeMessage.trim()) {
+      return maybeMessage;
+    }
+    return JSON.stringify(error);
+  }
+  return 'Upstream streaming error';
+}
+
 function processOpenRouterStream(
-  stream: ReadableStream,
+  initialStream: ReadableStream,
   userMessage: string,
-  encoder = new TextEncoder(),
-  decoder = new TextDecoder()
+  options: {
+    openRouterClient: OpenRouterClient;
+    modelName: string;
+    messages: Array<{ role: string; content: string }>;
+    thinkingMode: boolean;
+    abortController: AbortController;
+  },
+  encoder = new TextEncoder()
 ): ReadableStream {
-  const reader = stream.getReader();
+  let activeReader: ReadableStreamDefaultReader<Uint8Array> | null = null;
+  let isCanceled = false;
 
   return new ReadableStream({
     async start(controller) {
@@ -20,7 +55,7 @@ function processOpenRouterStream(
 
       const safeEnqueue = (chunk: Uint8Array) => {
         try {
-          if (!isClosed) {
+          if (!isClosed && !isCanceled) {
             controller.enqueue(chunk);
           }
         } catch {
@@ -39,55 +74,168 @@ function processOpenRouterStream(
         }
       };
 
-      try {
+      const consumePass = async (stream: ReadableStream): Promise<StreamPassResult> => {
+        const reader = stream.getReader();
+        activeReader = reader;
+        const decoder = new TextDecoder();
         let buffer = '';
-        let doneSent = false;
+        let passContent = '';
+        let finishReason: string | null = null;
+        let error: string | null = null;
 
-        while (true) {
-          const { done, value } = await reader.read();
-          if (done) {
-            break;
+        const handleLine = (rawLine: string) => {
+          const line = rawLine.trim();
+          if (!line || !line.startsWith('data:')) return;
+
+          const jsonData = line.slice(5).trim();
+          if (!jsonData || jsonData === '[DONE]') return;
+
+          try {
+            const data = JSON.parse(jsonData);
+
+            if (data.error) {
+              error = extractStreamError(data.error);
+              return;
+            }
+
+            const choice = data.choices?.[0];
+            if (!choice) return;
+
+            const content = choice.delta?.content;
+            if (typeof content === 'string' && content.length > 0) {
+              passContent += content;
+              const processedContent = processAIResponse(content, userMessage);
+              safeEnqueue(encoder.encode(`data: ${JSON.stringify({ text: processedContent })}\n\n`));
+            }
+
+            if (typeof choice.finish_reason === 'string' && choice.finish_reason.length > 0) {
+              finishReason = choice.finish_reason;
+            }
+          } catch (e) {
+            console.error('Error processing stream line:', e, 'Line:', line);
           }
-          buffer += decoder.decode(value, { stream: true });
+        };
 
-          const lines = buffer.split('\n');
-          buffer = lines.pop() || '';
+        try {
+          while (!isCanceled) {
+            const { done, value } = await reader.read();
+            if (done) break;
 
-          for (const line of lines) {
-            if (line.trim() === '') continue;
-            if (!line.startsWith('data:')) continue;
+            buffer += decoder.decode(value, { stream: true });
+            const lines = buffer.split('\n');
+            buffer = lines.pop() || '';
 
-            try {
-              const jsonData = line.slice(5).trim();
-              if (!jsonData) continue;
+            for (const line of lines) {
+              handleLine(line);
+            }
+          }
 
-              if (jsonData === "[DONE]") {
-                safeEnqueue(encoder.encode(`data: [DONE]\n\n`));
-                doneSent = true;
-                continue;
+          if (!isCanceled) {
+            buffer += decoder.decode();
+            if (buffer.trim()) {
+              for (const line of buffer.split('\n')) {
+                handleLine(line);
               }
-              const data = JSON.parse(jsonData);
+            }
+          }
+        } finally {
+          if (activeReader === reader) {
+            activeReader = null;
+          }
+          try {
+            reader.releaseLock();
+          } catch {
+            // Reader may already be canceled or released
+          }
+        }
 
-              if (data.choices && data.choices[0]?.delta?.content) {
-                const content = data.choices[0].delta.content;
-                const processedContent = processAIResponse(content, userMessage);
-                const event = `data: ${JSON.stringify({ text: processedContent })}\n\n`;
-                safeEnqueue(encoder.encode(event));
-              }
-            } catch (e) {
-              console.error("Error processing stream line:", e, "Line:", line);
-              continue;
+        return { content: passContent, finishReason, error };
+      };
+
+      try {
+        let result = await consumePass(initialStream);
+        let totalContent = result.content;
+
+        // If thinking tokens consumed the entire budget with no visible text, retry once without thinking prompt
+        if (
+          !isCanceled &&
+          !result.error &&
+          result.finishReason === 'length' &&
+          totalContent.trim().length === 0 &&
+          options.thinkingMode
+        ) {
+          console.warn('Thinking mode exhausted output budget before emitting content; retrying without thinking prompt.');
+          try {
+            const retryStream = await options.openRouterClient.generateStream({
+              prompt: '',
+              model: options.modelName,
+              messages: options.messages,
+              temperature: 0.7,
+              max_tokens: THINKING_MAX_TOKENS,
+              thinking_mode: false,
+              stream: true,
+              signal: options.abortController.signal
+            });
+            result = await consumePass(retryStream);
+            totalContent += result.content;
+          } catch (retryError) {
+            console.error('Retry after empty thinking exhaustion failed:', retryError);
+            if (!result.error) {
+              result.error = retryError instanceof Error ? retryError.message : String(retryError);
             }
           }
         }
 
-        // Only send [DONE] if it wasn't already sent from the upstream data
-        if (!doneSent) {
+        // Automatically continue when the upstream model stops due to finish_reason === "length"
+        let continuations = 0;
+        while (
+          !isCanceled &&
+          !result.error &&
+          result.finishReason === 'length' &&
+          totalContent.trim().length > 0 &&
+          continuations < MAX_CONTINUATIONS
+        ) {
+          continuations++;
+          console.info(`Response hit length limit; starting continuation ${continuations}/${MAX_CONTINUATIONS}.`);
+
+          const continuationMessages = [
+            ...options.messages,
+            { role: 'assistant', content: totalContent },
+            { role: 'user', content: CONTINUATION_INSTRUCTION }
+          ];
+
+          try {
+            const nextStream = await options.openRouterClient.generateStream({
+              prompt: '',
+              model: options.modelName,
+              messages: continuationMessages,
+              temperature: 0.7,
+              max_tokens: CONTINUATION_MAX_TOKENS,
+              thinking_mode: false,
+              stream: true,
+              signal: options.abortController.signal
+            });
+            result = await consumePass(nextStream);
+            if (!result.content) {
+              break;
+            }
+            totalContent += result.content;
+          } catch (contError) {
+            console.warn(`Continuation ${continuations} failed; ending cleanly with generated output:`, contError);
+            break;
+          }
+        }
+
+        if (!isCanceled && result.error && totalContent.trim().length === 0) {
+          safeEnqueue(encoder.encode(`data: ${JSON.stringify({ error: result.error })}\n\n`));
+        }
+
+        if (!isCanceled) {
           safeEnqueue(encoder.encode(`data: [DONE]\n\n`));
         }
       } catch (error) {
-        console.error("Stream processing error:", error);
-        if (!isClosed) {
+        if (!isCanceled) {
+          console.error('Stream processing error:', error);
           isClosed = true;
           controller.error(error);
         }
@@ -97,7 +245,11 @@ function processOpenRouterStream(
     },
 
     async cancel() {
-      await reader.cancel();
+      isCanceled = true;
+      options.abortController.abort();
+      if (activeReader) {
+        await activeReader.cancel().catch(() => {});
+      }
     }
   });
 }
@@ -229,18 +381,26 @@ export async function POST(request: Request) {
     });
 
     try {
+      const abortController = new AbortController();
 
       const stream = await openRouterClient.generateStream({
         prompt: "",
         model: modelName,
         messages: messages,
         temperature: 0.7,
-        max_tokens: 1024,
+        max_tokens: thinkingMode ? THINKING_MAX_TOKENS : DEFAULT_MAX_TOKENS,
         thinking_mode: thinkingMode,
-        stream: true
+        stream: true,
+        signal: abortController.signal
       });
 
-      const processedStream = processOpenRouterStream(stream, identityProbeText);
+      const processedStream = processOpenRouterStream(stream, identityProbeText, {
+        openRouterClient,
+        modelName,
+        messages,
+        thinkingMode,
+        abortController
+      });
 
       return new Response(processedStream, {
         headers: {

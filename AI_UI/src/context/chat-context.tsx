@@ -402,6 +402,60 @@ export function ChatProvider({ children }: { children: ReactNode }) {
         const decoder = new TextDecoder();
         let buffer = "";
 
+        const handleSSELine = (line: string) => {
+          if (line.trim() === '') return;
+          if (!line.startsWith('data:')) return;
+
+          try {
+            const eventData = line.slice(5).trim();
+
+            if (eventData === "[DONE]") {
+              return;
+            }
+
+            try {
+              const data = JSON.parse(eventData);
+
+
+              if (data.error) {
+                console.error("Error from server:", data.error);
+                setMessages(prev => {
+                  const updatedMessages = prev.map(m =>
+                    m.id === aiMessageId
+                      ? { ...m, content: `Error: ${data.error}`, isStreaming: false }
+                      : m
+                  );
+
+
+                  if (typeof window !== 'undefined' && !isPrivateMode) {
+                    saveConversation(conversationId, updatedMessages);
+                  }
+
+                  return updatedMessages;
+                });
+
+
+                setIsLoading(false);
+                setIsGenerating(false);
+                return;
+              }
+
+
+              if (data.text) {
+                setMessages(prev => prev.map(m =>
+                  m.id === aiMessageId
+                    ? { ...m, content: m.content + data.text }
+                    : m
+                ));
+              }
+            } catch (parseError) {
+              console.error("Error parsing JSON data:", parseError);
+            }
+          } catch (error) {
+            console.error("Error processing stream line:", error);
+          }
+        };
+
 
         while (true) {
 
@@ -413,6 +467,12 @@ export function ChatProvider({ children }: { children: ReactNode }) {
           const { done, value } = await reader.read();
 
           if (done) {
+            buffer += decoder.decode();
+            if (buffer.trim()) {
+              for (const line of buffer.split('\n')) {
+                handleSSELine(line);
+              }
+            }
 
             setMessages(prev => {
               const finalMessages = prev.map(m =>
@@ -441,58 +501,7 @@ export function ChatProvider({ children }: { children: ReactNode }) {
           buffer = lines.pop() || '';
 
           for (const line of lines) {
-            if (line.trim() === '') continue;
-            if (!line.startsWith('data:')) continue;
-
-            try {
-              const eventData = line.slice(5).trim();
-
-              if (eventData === "[DONE]") {
-
-                continue;
-              }
-
-              try {
-                const data = JSON.parse(eventData);
-
-
-                if (data.error) {
-                  console.error("Error from server:", data.error);
-                  setMessages(prev => {
-                    const updatedMessages = prev.map(m =>
-                      m.id === aiMessageId
-                        ? { ...m, content: `Error: ${data.error}`, isStreaming: false }
-                        : m
-                    );
-
-
-                    if (typeof window !== 'undefined' && !isPrivateMode) {
-                      saveConversation(conversationId, updatedMessages);
-                    }
-
-                    return updatedMessages;
-                  });
-
-
-                  setIsLoading(false);
-                  setIsGenerating(false);
-                  continue;
-                }
-
-
-                if (data.text) {
-                  setMessages(prev => prev.map(m =>
-                    m.id === aiMessageId
-                      ? { ...m, content: m.content + data.text }
-                      : m
-                  ));
-                }
-              } catch (parseError) {
-                console.error("Error parsing JSON data:", parseError);
-              }
-            } catch (error) {
-              console.error("Error processing stream line:", error);
-            }
+            handleSSELine(line);
           }
         }
       } catch (error) {
@@ -687,6 +696,50 @@ export function ChatProvider({ children }: { children: ReactNode }) {
       const decoder = new TextDecoder();
       let buffer = "";
 
+      const handleSSELine = (line: string) => {
+        if (line.trim() === '') return;
+        if (!line.startsWith('data:')) return;
+
+        try {
+          const eventData = line.slice(5).trim();
+
+          if (eventData === "[DONE]") {
+            return;
+          }
+
+          try {
+            const data = JSON.parse(eventData);
+
+
+            if (data.text) {
+              setMessages(prev => {
+
+                const messageIndex = prev.findIndex(m => m.id === aiMessageId);
+                if (messageIndex === -1) return prev;
+
+
+                const updated = [...prev];
+                updated[messageIndex] = {
+                  ...updated[messageIndex],
+                  content: updated[messageIndex].content + data.text
+                };
+
+
+                if (typeof window !== 'undefined' && !isPrivateMode) {
+                  saveConversation(conversationId, updated);
+                }
+
+                return updated;
+              });
+            }
+          } catch (parseError) {
+            console.error("Error parsing JSON data:", parseError);
+          }
+        } catch (error) {
+          console.error("Error processing stream line:", error);
+        }
+      };
+
 
       while (true) {
 
@@ -698,6 +751,12 @@ export function ChatProvider({ children }: { children: ReactNode }) {
         const { done, value } = await reader.read();
 
         if (done) {
+          buffer += decoder.decode();
+          if (buffer.trim()) {
+            for (const line of buffer.split('\n')) {
+              handleSSELine(line);
+            }
+          }
 
           setMessages(prev => {
             const updated = prev.map(m =>
@@ -726,48 +785,7 @@ export function ChatProvider({ children }: { children: ReactNode }) {
         buffer = lines.pop() || '';
 
         for (const line of lines) {
-          if (line.trim() === '') continue;
-          if (!line.startsWith('data:')) continue;
-
-          try {
-            const eventData = line.slice(5).trim();
-
-            if (eventData === "[DONE]") {
-
-              continue;
-            }
-
-            try {
-              const data = JSON.parse(eventData);
-
-
-              if (data.text) {
-                setMessages(prev => {
-
-                  const messageIndex = prev.findIndex(m => m.id === aiMessageId);
-                  if (messageIndex === -1) return prev;
-
-
-                  const updated = [...prev];
-                  updated[messageIndex] = {
-                    ...updated[messageIndex],
-                    content: updated[messageIndex].content + data.text
-                  };
-
-
-                  if (typeof window !== 'undefined' && !isPrivateMode) {
-                    saveConversation(conversationId, updated);
-                  }
-
-                  return updated;
-                });
-              }
-            } catch (parseError) {
-              console.error("Error parsing JSON data:", parseError);
-            }
-          } catch (error) {
-            console.error("Error processing stream line:", error);
-          }
+          handleSSELine(line);
         }
       }
     } catch (error) {
