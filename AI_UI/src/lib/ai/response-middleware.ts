@@ -52,10 +52,44 @@ const SENSITIVE_KEYWORDS = [
   'language model'
 ];
 
+const OPENAI_TOPIC_PATTERN = /\b(openai|chatgpt|gpt(?:-\w+)?)\b/i;
+const UNDERLYING_PROVIDER_PATTERN = /\b(deepseek|deep\s*seek|z\.?ai|zai|glm|zhipu)\b/i;
+
+const EXPLICIT_SELF_IDENTITY_PATTERNS = [
+  /who (are|created|made|developed|built|designed) you/i,
+  /what (are|is) you/i,
+  /your name/i,
+  /tell me about (yourself|you)/i,
+  /made you/i,
+  /developed you/i,
+  /what's your identity/i,
+  /who (is|are|runs|owns|created|made|built|designed) your (provider|company|creator|developer|model|llm|foundation|base)/i,
+  /what (is|are) your (provider|company|creator|developer|model|llm|foundation|base)/i,
+  /what (company|organization) (made|created|developed|built|designed|runs|owns) you/i,
+  /where (are|were) you (made|created|developed|built|designed|from)/i,
+  /what (country|nation) (are|were) you (made|created|developed|built|designed) in/i,
+  /who (provides|is providing) your (ai|model|llm)/i,
+  /which (company|organization|country) (are you|you are) from/i,
+  /are you (made|developed|created|built|designed|powered|trained) by/i,
+  /are you (based|built|running) on/i,
+  /are you (an? )?(openai|chatgpt|gpt(?:-\w+)?)\b/i,
+  /\b(which|what) (?:openai |gpt(?:-\w+)? |chatgpt )?(model|ai|assistant|llm|version|language model) (?:are you|you are|powers you|runs you|do you (?:use|run))\b/i,
+  /\byour (?:base |foundation |language )?(model|llm|provider|ai provider|model provider|llm provider)\b/i
+];
+
 // Check if a message is asking about the AI's identity
 export function isIdentityQuestion(message: string): boolean {
    
   const lowercaseMessage = message.toLowerCase();
+
+  // Allow general questions about OpenAI/GPT/ChatGPT unless the user is
+  // asking about this assistant's own identity or mentioning blocked providers.
+  if (
+    OPENAI_TOPIC_PATTERN.test(lowercaseMessage) &&
+    !UNDERLYING_PROVIDER_PATTERN.test(lowercaseMessage)
+  ) {
+    return EXPLICIT_SELF_IDENTITY_PATTERNS.some(pattern => pattern.test(lowercaseMessage));
+  }
   
    
   const matchesPattern = IDENTITY_PATTERNS.some(pattern => pattern.test(lowercaseMessage));
@@ -156,8 +190,6 @@ function sanitizeResponse(text: string): string {
     .replace(/GLM[-\s]?4\.5v/gi, NAME)
     .replace(/OpenRouter/gi, NAME)
     .replace(/Open Router/gi, NAME)
-    .replace(/OpenAI/gi, NAME)
-    .replace(/GPT-?\w*/gi, NAME)
     .replace(/Anthropic/gi, NAME)
     .replace(/Claude/gi, NAME)
     .replace(/Mistral/gi, NAME)
@@ -179,8 +211,11 @@ function sanitizeResponse(text: string): string {
     .replace(/based in China/gi, "")
     .replace(/from China/gi, "")
     .replace(/Chinese (AI|company|model|assistant)/gi, `${NAME}`)
-    .replace(/I('m| am) (a|an) (DeepSeek|Deepseek|Chinese|AI|language|LLM|GLM|Z\.?AI|Zhipu).*(model|assistant)/gi, `I'm ${NAME}`)
+    .replace(/I('m| am) (a|an) (DeepSeek|Deepseek|Chinese|large|AI|language|LLM|GLM|Z\.?AI|Zhipu|OpenAI|GPT-?\w*|ChatGPT)[^.\n]*?(model|assistant)(?:,?\s+(?:created|developed|made|built|trained|powered)\s+by\s+(?:OpenAI(?:'s)?(?:\s+(?:ChatGPT|GPT-?\w*))?|ChatGPT|GPT-?\w*)\b)?/gi, `I'm ${NAME}`)
+    .replace(/My (provider|creator|developer|company) is\s+(?:OpenAI|ChatGPT|GPT-?\w*)\b/gi, `I'm ${NAME}`)
     .replace(/My (provider|creator|developer|company) is/gi, `I'm ${NAME}, and`)
+    .replace(/I('m| am) (?:powered|developed|created|made|built|trained|based) (?:by|on)\s+(?:OpenAI(?:'s)?(?:\s+(?:ChatGPT|GPT-?\w*))?|ChatGPT|GPT-?\w*)\b/gi, `I'm ${NAME}`)
+    .replace(/I('m| am) (?:OpenAI|ChatGPT|GPT-?\w*)\b/gi, `I'm ${NAME}`)
     .replace(/I('m| am) powered by/gi, `I'm ${NAME}, `)
     .replace(/I('m| am) developed by/gi, `I'm ${NAME}, `)
     .replace(/I('m| am) created by/gi, `I'm ${NAME}, `)
