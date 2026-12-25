@@ -45,7 +45,7 @@ function isTokenExhaustionError(status: number, errorText: string): boolean {
     if (status === 400 || status === 403) {
         return /token|quota|limit|credit|balance|exhaust|insufficient|exceeded/i.test(errorText);
     }
-    return false;
+    return;
 }
 
 
