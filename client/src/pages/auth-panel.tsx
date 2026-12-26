@@ -1,5 +1,5 @@
 import { useId } from "react";
-import logo from "@/assets/auth/shadcn-space.svg";
+import { Logo } from "@/components/logo";
 
 const traces = [
   { path: "M0 160 H220 V80 H520 V0", end: [520, 0], corners: [[220, 160], [220, 80], [520, 80]] },
@@ -58,19 +58,20 @@ export function AuthPanel({ signUp }: { signUp: boolean }) {
     <aside className="auth-panel relative order-2 flex flex-col overflow-hidden border-t lg:order-1 lg:col-span-5 lg:border-r lg:border-t-0 xl:col-span-4">
       <CircuitLines />
       <header className="relative px-6 py-6 sm:px-10">
-        <a href="/" className="block w-fit" aria-label="Shadcn Space">
-          <img className="auth-logo" src={logo} alt="" width="147" height="40" />
+        <a href="/" className="flex w-fit items-center gap-2" aria-label="ENGGBOT">
+          <Logo className="size-8" />
+          <span className="text-xl font-bold tracking-tight">ENGGBOT</span>
         </a>
       </header>
       <div className="auth-headline relative flex flex-1 flex-col items-start justify-center gap-6 px-6 pt-6 pb-10 sm:px-10 lg:pt-10 lg:pb-12">
-        <p className="auth-caption">{signUp ? "Welcome" : "Welcome back"}</p>
+        <p className="auth-caption">{signUp ? "Join ENGGBOT" : "Your AI study companion"}</p>
         <h1 className="text-5xl font-semibold tracking-tight sm:text-6xl xl:text-7xl 2xl:text-8xl">
-          Your next build starts here.
+          Your smartest study session starts here.
         </h1>
         <p className="auth-description max-w-md text-lg">
           {signUp
-            ? "Sign up to save your blocks, themes and projects in one place."
-            : "Sign in to open your saved blocks, themes and projects exactly as you left them."}
+            ? "Create an account to ask questions from your course notes, textbooks, and slides."
+            : "Sign in to pick up your study chats, course notes, and answers right where you left off."}
         </p>
       </div>
       <div className="relative flex flex-col gap-4 py-8">
