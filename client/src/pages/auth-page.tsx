@@ -1,11 +1,9 @@
 import { useEffect, useState, type FormEvent } from "react";
-import { Eye, EyeOff } from "lucide-react";
+import { Eye, EyeOff, KeyRound } from "lucide-react";
 import { Link } from "wouter";
 import { InputOTP, InputOTPGroup, InputOTPSlot } from "@/components/ui/input-otp";
 import { setRedirectToChat, type UserData } from "@/lib/auth-storage";
 import google from "@/assets/auth/icon-google.svg";
-import github from "@/assets/auth/icon-github.svg";
-import githubWhite from "@/assets/auth/icon-github-white.svg";
 import { AuthPanel } from "./auth-panel";
 import "./auth-page.css";
 
@@ -80,7 +78,7 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
   const [email, setEmail] = useState("");
   const [remember, setRemember] = useState(false);
   const [emailCode, setEmailCode] = useState(false);
-  const [registration, setRegistration] = useState<{ firstname: string; lastname: string; password: string }>();
+  const [registration, setRegistration] = useState<{ firstname: string; lastname: string; password?: string }>();
   const [verifying, setVerifying] = useState(false);
   const [otp, setOtp] = useState("");
   const [busy, setBusy] = useState(false);
@@ -123,7 +121,7 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
       if (verifying) {
         finishSignIn(await postAuth("otp/verify", { email, token: otp, ...registration, remember }));
       } else if (signUp || emailCode) {
-        if (signUp && password !== fields.get("confirmPassword")) {
+        if (signUp && !emailCode && password !== fields.get("confirmPassword")) {
           setError("Passwords do not match.");
           return;
         }
@@ -136,7 +134,7 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
           return;
         }
         await postAuth("otp/send", { email, ...names, type: signUp ? "signup" : "login" });
-        if (names) setRegistration({ ...names, password });
+        if (names) setRegistration(emailCode ? names : { ...names, password });
         setVerifying(true);
       } else {
         finishSignIn(await postAuth("login-password", { email, password, remember }));
@@ -174,10 +172,11 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
                   <img width="16" height="16" src={google} alt="" /> Google
                 </button>
                 <button className="auth-button" type="button" disabled={busy || googlePending}
-                  onClick={() => setError("GitHub sign-in is unavailable. Use Google or email instead.")}>
-                  <img className="dark:hidden" width="16" height="16" src={github} alt="" />
-                  <img className="hidden dark:block" width="16" height="16" src={githubWhite} alt="" />
-                  GitHub
+                  onClick={() => {
+                    setError("");
+                    setEmailCode(true);
+                  }}>
+                  <KeyRound size={16} aria-hidden="true" /> Via OTP
                 </button>
               </div>
               <div className="auth-muted flex items-center gap-4 text-sm">
@@ -225,7 +224,7 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
                       setEmailCode(true);
                     }} />
                   )}
-                  {signUp && <PasswordField signUp confirm />}
+                  {signUp && !emailCode && <PasswordField signUp confirm />}
                   {!signUp && (
                     <label className="auth-muted flex cursor-pointer items-center gap-3 text-sm">
                       <input type="checkbox" className="auth-remember" checked={remember}

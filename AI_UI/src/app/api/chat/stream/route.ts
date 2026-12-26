@@ -248,7 +248,7 @@ function processOpenRouterStream(
       isCanceled = true;
       options.abortController.abort();
       if (activeReader) {
-        await activeReader.cancel().catch(() => {});
+        await activeReader.cancel().catch(() => { });
       }
     }
   });
