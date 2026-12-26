@@ -36,7 +36,11 @@
 }
 
 .dark .auth-logo {
-  filter: brightness(0) invert(1);
+  color-scheme: dark;
+}
+
+.auth-logo {
+  color-scheme: light;
 }
 
 .auth-caption {
@@ -75,9 +79,12 @@
   color: var(--auth-border);
 }
 
-.auth-light,
 .auth-pulse {
   opacity: 0;
+}
+
+.auth-light {
+  opacity: 0.6;
 }
 
 .auth-brands {
@@ -131,7 +138,7 @@
 
 .auth-submit,
 .dark .auth-submit {
-  border-color: transparent;
+  border-color: var(--auth-background);
   background: var(--auth-foreground);
   color: var(--auth-button-text);
 }
@@ -243,10 +250,6 @@
   .auth-circuit {
     opacity: 1;
   }
-  .auth-page {
-    min-height: max(100vh, 100%);
-
-  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -274,18 +277,12 @@
     animation-play-state: paused;
   }
 
-  @media (min-width: 1024px) {
-    .auth-light {
-      opacity: 0.6;
-    }
+  .auth-sweep {
+    animation: auth-sweep 8s linear infinite;
+  }
 
-    .auth-sweep {
-      animation: auth-sweep 8s linear infinite;
-    }
-
-    .auth-pulse {
-      animation: auth-pulse 4s ease-out infinite;
-    }
+  .auth-pulse {
+    animation: auth-pulse 4s ease-out infinite;
   }
 }
 
