@@ -181,6 +181,9 @@ export const initEmailAuth = (app: any) => {
                         return res.status(500).json({ error: "Failed to create session" });
                     }
 
+                    if (req.body.remember === true) {
+                        req.session.cookie.maxAge = 30 * 24 * 60 * 60 * 1000;
+                    }
                     console.log("Session created for user:", publicUser.id);
                     return res.status(200).json({
                         success: true,

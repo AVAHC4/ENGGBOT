@@ -129,7 +129,7 @@ function App() {
 
   return (
     <div className="min-h-screen bg-background transition-colors duration-300">
-      <ThemeToggle />
+      {location !== "/login" && location !== "/sign-up" && <ThemeToggle />}
       <QueryClientProvider client={queryClient}>
         <Router />
         <Toaster />
