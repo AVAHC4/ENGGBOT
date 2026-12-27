@@ -14,6 +14,7 @@ interface AuthResponse {
   redirectUrl?: string;
   error?: string;
   message?: string;
+  verified?: boolean;
 }
 
 async function postAuth(path: string, body: object): Promise<AuthResponse> {
@@ -136,7 +137,10 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
         setNotice(data.message || "Password updated. Sign in with your new password.");
       } else if (verifying) {
         if (forgotPassword) {
-          await postAuth("otp/verify", { email, token: otp, purpose: "reset" });
+          const data = await postAuth("otp/verify", { email, token: otp, purpose: "reset" });
+          if (!data.verified) {
+            throw new Error("Password reset is temporarily unavailable. Please try again.");
+          }
           setOtp("");
           setVerifying(false);
           setResettingPassword(true);

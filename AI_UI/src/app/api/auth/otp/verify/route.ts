@@ -1,20 +1,28 @@
+export const runtime = 'nodejs';
+
 import { NextResponse } from 'next/server';
 import { supabase } from '@/lib/supabase';  
 import { supabaseAdmin } from '@/lib/supabase-admin';  
 import bcrypt from 'bcryptjs';
+import {
+    PASSWORD_RESET_COOKIE,
+    PASSWORD_RESET_TTL_SECONDS,
+    createPasswordResetToken,
+} from '@/lib/password-reset-token';
 
 export async function POST(request: Request) {
     try {
         const body = await request.json();
-        const { email, token, firstname, lastname, password } = body;
+        const { email, token, firstname, lastname, password, purpose } = body;
 
         if (!email || !token) {
             return NextResponse.json({ error: "Email and code are required" }, { status: 400 });
         }
 
-         
+        const normalizedEmail = email.toLowerCase();
+
         const { data: authData, error: authError } = await supabase.auth.verifyOtp({
-            email: email.toLowerCase(),
+            email: normalizedEmail,
             token,
             type: 'email',
         });
@@ -24,9 +32,46 @@ export async function POST(request: Request) {
             return NextResponse.json({ error: "Invalid code or expired" }, { status: 401 });
         }
 
+        if (purpose === 'reset') {
+            const { data: existingUser, error: selectError } = await supabaseAdmin
+                .from('users')
+                .select('id, email, password_hash')
+                .eq('email', normalizedEmail)
+                .maybeSingle();
+
+            if (selectError) {
+                console.error("Database lookup error during password reset:", selectError);
+                return NextResponse.json({ error: "Database error during verification." }, { status: 500 });
+            }
+
+            if (!existingUser) {
+                return NextResponse.json({ error: "No account found for this email." }, { status: 404 });
+            }
+
+            const resetToken = createPasswordResetToken({
+                userId: existingUser.id,
+                email: normalizedEmail,
+                passwordHash: existingUser.password_hash,
+            });
+
+            const response = NextResponse.json({
+                success: true,
+                verified: true,
+                message: "Code verified. Enter your new password.",
+            });
+            response.cookies.set(PASSWORD_RESET_COOKIE, resetToken, {
+                httpOnly: true,
+                sameSite: 'lax',
+                secure: process.env.NODE_ENV === 'production',
+                path: '/',
+                maxAge: PASSWORD_RESET_TTL_SECONDS,
+            });
+            return response;
+        }
+
          
         const updates: any = {
-            email: email.toLowerCase(),
+            email: normalizedEmail,
             updated_at: new Date().toISOString(),
         };
         if (firstname) updates.firstname = firstname;
