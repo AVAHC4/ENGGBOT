@@ -209,5 +209,60 @@ export const initPasswordAuth = (app: any) => {
         }
     });
 
+    // Reset password endpoint (requires verified OTP reset grant in session)
+    app.post("/api/auth/reset-password", async (req: Request, res: Response) => {
+        try {
+            const { password } = req.body as { password?: string };
+            const reset = req.session?.passwordReset;
+
+            if (!reset || reset.expiresAt < Date.now()) {
+                if (req.session?.passwordReset) delete req.session.passwordReset;
+                return res.status(401).json({
+                    error: "Verification expired. Please request a new code."
+                });
+            }
+
+            if (typeof password !== 'string' || password.length < MIN_PASSWORD_LENGTH) {
+                return res.status(400).json({
+                    error: `Password must be at least ${MIN_PASSWORD_LENGTH} characters`
+                });
+            }
+
+            const passwordHash = await bcrypt.hash(password, 10);
+
+            const { error: updateError } = await supabase
+                .from('users')
+                .update({ password_hash: passwordHash })
+                .eq('id', reset.userId);
+
+            if (updateError) {
+                console.error("Error resetting password:", updateError);
+                if (updateError.code === '42703') {
+                    return res.status(500).json({
+                        error: "Database needs migration. Please run the email_auth_migration.sql script in Supabase."
+                    });
+                }
+                return res.status(500).json({ error: "Failed to update password" });
+            }
+
+            delete req.session.passwordReset;
+            return req.session.save((saveErr) => {
+                if (saveErr) {
+                    console.error("Session save error after password reset:", saveErr);
+                }
+                console.log("Password reset successfully for user:", reset.userId);
+                return res.status(200).json({
+                    success: true,
+                    message: "Password updated. Sign in with your new password."
+                });
+            });
+        } catch (error: any) {
+            console.error("Reset password error:", error);
+            return res.status(500).json({
+                error: `Password reset failed: ${error.message || String(error)}`
+            });
+        }
+    });
+
     console.log("Password Auth routes initialized");
 };

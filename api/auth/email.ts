@@ -27,7 +27,20 @@ interface OtpVerifyBody {
     firstname?: string;
     lastname?: string;
     password?: string;
+    purpose?: 'reset';
 }
+
+declare module 'express-session' {
+    interface SessionData {
+        passwordReset?: {
+            email: string;
+            userId: string | number;
+            expiresAt: number;
+        };
+    }
+}
+
+const PASSWORD_RESET_TTL_MS = 10 * 60 * 1000;
 
 export const initEmailAuth = (app: any) => {
     console.log("Initializing Email OTP Auth routes");
@@ -86,7 +99,7 @@ export const initEmailAuth = (app: any) => {
     // Verify OTP endpoint
     app.post("/api/auth/otp/verify", async (req: Request, res: Response) => {
         try {
-            const { email, token, firstname, lastname, password } = req.body as OtpVerifyBody;
+            const { email, token, firstname, lastname, password, purpose } = req.body as OtpVerifyBody;
 
             console.log(`OTP verify request for email: ${email}`);
 
@@ -140,6 +153,30 @@ export const initEmailAuth = (app: any) => {
                 console.log("Checking for existing user:", email.toLowerCase());
                 console.log("existingUser:", existingUser);
                 console.log("selectError:", selectError);
+
+                if (purpose === 'reset') {
+                    if (selectError) throw selectError;
+                    if (!existingUser) {
+                        return res.status(404).json({ error: "No account found for this email." });
+                    }
+                    req.session.passwordReset = {
+                        email: email.toLowerCase(),
+                        userId: existingUser.id,
+                        expiresAt: Date.now() + PASSWORD_RESET_TTL_MS,
+                    };
+                    return req.session.save((saveErr) => {
+                        if (saveErr) {
+                            console.error("Session save error:", saveErr);
+                            return res.status(500).json({ error: "Failed to verify reset session" });
+                        }
+                        console.log("OTP verified for password reset:", existingUser.id);
+                        return res.status(200).json({
+                            success: true,
+                            verified: true,
+                            message: "Code verified. Enter your new password."
+                        });
+                    });
+                }
 
                 let publicUser;
 

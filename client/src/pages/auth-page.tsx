@@ -13,6 +13,7 @@ interface AuthResponse {
   user?: UserData;
   redirectUrl?: string;
   error?: string;
+  message?: string;
 }
 
 async function postAuth(path: string, body: object): Promise<AuthResponse> {
@@ -42,19 +43,21 @@ function finishSignIn({ user, redirectUrl }: AuthResponse) {
   window.location.replace(destination.href);
 }
 
-function PasswordField({ confirm = false, signUp, onForgot }: {
+function PasswordField({ confirm = false, signUp, onForgot, label, placeholder }: {
   confirm?: boolean;
   signUp: boolean;
   onForgot?: () => void;
+  label?: string;
+  placeholder?: string;
 }) {
   const [visible, setVisible] = useState(false);
   const id = confirm ? "confirmPassword" : "password";
-  const label = confirm ? "Confirm password" : "Password";
+  const fieldLabel = label || (confirm ? "Confirm password" : "Password");
   const Icon = visible ? EyeOff : Eye;
   return (
     <div className="auth-field">
       <div className="flex items-center justify-between">
-        <label htmlFor={id}>{label}</label>
+        <label htmlFor={id}>{fieldLabel}</label>
         {onForgot && (
           <button className="auth-link text-xs" type="button" onClick={onForgot}>
             Forgot password?
@@ -64,9 +67,9 @@ function PasswordField({ confirm = false, signUp, onForgot }: {
       <div className="auth-input">
         <input id={id} name={id} type={visible ? "text" : "password"} required
           minLength={signUp ? 6 : undefined} autoComplete={signUp ? "new-password" : "current-password"}
-          placeholder={confirm ? "Confirm your password" : "Enter your password"} />
+          placeholder={placeholder || (confirm ? "Confirm your password" : "Enter your password")} />
         <button className="auth-eye" type="button" onClick={() => setVisible(!visible)}
-          aria-label={`${visible ? "Hide" : "Show"} ${label.toLowerCase()}`}>
+          aria-label={`${visible ? "Hide" : "Show"} ${fieldLabel.toLowerCase()}`}>
           <Icon size={14} />
         </button>
       </div>
@@ -78,12 +81,15 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
   const [email, setEmail] = useState("");
   const [remember, setRemember] = useState(false);
   const [emailCode, setEmailCode] = useState(false);
+  const [forgotPassword, setForgotPassword] = useState(false);
+  const [resettingPassword, setResettingPassword] = useState(false);
   const [registration, setRegistration] = useState<{ firstname: string; lastname: string; password?: string }>();
   const [verifying, setVerifying] = useState(false);
   const [otp, setOtp] = useState("");
   const [busy, setBusy] = useState(false);
   const [googlePending, setGooglePending] = useState(false);
   const [error, setError] = useState(() => new URLSearchParams(window.location.search).get("error") || "");
+  const [notice, setNotice] = useState("");
 
   useEffect(() => {
     if (document.cookie.includes("auth_attempt=") && !document.cookie.includes("auth_success=true")) {
@@ -102,6 +108,7 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
 
   function connectGoogle() {
     setError("");
+    setNotice("");
     setGooglePending(true);
     document.cookie = "auth_attempt=true; max-age=300; path=/";
     setRedirectToChat();
@@ -114,13 +121,29 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
     event.preventDefault();
     if (busy || googlePending) return;
     setError("");
+    setNotice("");
     setBusy(true);
     const fields = new FormData(event.currentTarget);
     const password = String(fields.get("password") || "");
     try {
-      if (verifying) {
-        finishSignIn(await postAuth("otp/verify", { email, token: otp, ...registration, remember }));
-      } else if (signUp || emailCode) {
+      if (resettingPassword) {
+        if (password !== fields.get("confirmPassword")) {
+          setError("Passwords do not match.");
+          return;
+        }
+        const data = await postAuth("reset-password", { password });
+        resetForm();
+        setNotice(data.message || "Password updated. Sign in with your new password.");
+      } else if (verifying) {
+        if (forgotPassword) {
+          await postAuth("otp/verify", { email, token: otp, purpose: "reset" });
+          setOtp("");
+          setVerifying(false);
+          setResettingPassword(true);
+        } else {
+          finishSignIn(await postAuth("otp/verify", { email, token: otp, ...registration, remember }));
+        }
+      } else if (signUp || emailCode || forgotPassword) {
         if (signUp && !emailCode && password !== fields.get("confirmPassword")) {
           setError("Passwords do not match.");
           return;
@@ -141,7 +164,8 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
       }
     } catch (err) {
       setError(err instanceof Error && !(err instanceof SyntaxError)
-        ? err.message : "Unable to sign in. Please try again.");
+        ? err.message
+        : resettingPassword ? "Unable to reset password. Please try again." : "Unable to sign in. Please try again.");
     } finally {
       setBusy(false);
     }
@@ -149,23 +173,40 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
 
   function resetForm() {
     setError("");
+    setNotice("");
     setOtp("");
     setVerifying(false);
     setRegistration(undefined);
     setEmailCode(false);
+    setForgotPassword(false);
+    setResettingPassword(false);
   }
 
   const action = signUp ? "Sign up" : "Sign in";
-  const submitText = verifying ? "Verify code" : emailCode ? "Send code" : action;
+  const submitText = resettingPassword ? "Reset password" : verifying ? "Verify code" : (emailCode || forgotPassword) ? "Send code" : action;
+  const heading = resettingPassword
+    ? "Set a new password"
+    : verifying
+      ? "Verify your email"
+      : forgotPassword
+        ? "Reset your password"
+        : signUp
+          ? "Create your account"
+          : "Sign in to your account";
+  const backText = (forgotPassword || resettingPassword)
+    ? "Back to sign in"
+    : verifying
+      ? "Use a different email"
+      : "Use password instead";
   return (
     <main className="auth-page grid min-h-screen w-full overflow-hidden lg:h-dvh lg:grid-cols-12">
       <AuthPanel signUp={signUp} />
       <div className="order-1 flex items-center justify-center px-4 py-10 lg:order-2 lg:col-span-7 lg:px-8 xl:col-span-8">
         <section className="auth-card flex w-full max-w-md flex-col gap-6 rounded-xl border p-6 sm:p-8">
           <h2 className="text-center text-2xl font-medium">
-            {verifying ? "Verify your email" : signUp ? "Create your account" : "Sign in to your account"}
+            {heading}
           </h2>
-          {!verifying && !emailCode && (
+          {!verifying && !emailCode && !forgotPassword && !resettingPassword && (
             <>
               <div className="grid grid-cols-2 gap-3">
                 <button className="auth-button" type="button" disabled={busy || googlePending} onClick={connectGoogle}>
@@ -174,6 +215,7 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
                 <button className="auth-button" type="button" disabled={busy || googlePending}
                   onClick={() => {
                     setError("");
+                    setNotice("");
                     setEmailCode(true);
                   }}>
                   <KeyRound size={16} aria-hidden="true" /> Via OTP
@@ -186,7 +228,13 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
           )}
           <form className="flex flex-col gap-6" onSubmit={submit}>
             <div className="flex flex-col gap-4">
-              {verifying ? (
+              {resettingPassword ? (
+                <>
+                  <p className="auth-muted break-all text-center text-sm">Choose a new password for {email}</p>
+                  <PasswordField key="reset-new" signUp label="New password" placeholder="Enter your new password" />
+                  <PasswordField key="reset-confirm" signUp confirm label="Confirm new password" placeholder="Confirm your new password" />
+                </>
+              ) : verifying ? (
                 <div className="flex flex-col items-center gap-4">
                   <p className="auth-muted break-all text-center text-sm">Enter the code sent to {email}</p>
                   <InputOTP maxLength={6} value={otp} onChange={setOtp} autoFocus
@@ -218,14 +266,15 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
                         placeholder="you@company.com" value={email} onChange={event => setEmail(event.target.value)} />
                     </div>
                   </div>
-                  {!emailCode && (
+                  {!emailCode && !forgotPassword && (
                     <PasswordField signUp={signUp} onForgot={signUp ? undefined : () => {
                       setError("");
-                      setEmailCode(true);
+                      setNotice("");
+                      setForgotPassword(true);
                     }} />
                   )}
                   {signUp && !emailCode && <PasswordField signUp confirm />}
-                  {!signUp && (
+                  {!signUp && !forgotPassword && (
                     <label className="auth-muted flex cursor-pointer items-center gap-3 text-sm">
                       <input type="checkbox" className="auth-remember" checked={remember}
                         onChange={event => setRemember(event.target.checked)} />
@@ -237,14 +286,17 @@ export function AuthPage({ signUp = false }: { signUp?: boolean }) {
               {(error || googlePending) && (
                 <p role="status" className="text-sm text-red-500">{googlePending ? "Connecting to Google…" : error}</p>
               )}
+              {notice && !error && !googlePending && (
+                <p role="status" className="text-sm text-emerald-600 dark:text-emerald-400">{notice}</p>
+              )}
             </div>
             <button type="submit" className="auth-button auth-submit"
               disabled={busy || googlePending || (verifying && otp.length !== 6)}>
               {busy ? "Please wait…" : submitText}
             </button>
-            {(verifying || emailCode) && (
+            {(verifying || emailCode || forgotPassword || resettingPassword) && (
               <button className="auth-link self-center text-sm" type="button" disabled={busy} onClick={resetForm}>
-                {verifying ? "Use a different email" : "Use password instead"}
+                {backText}
               </button>
             )}
           </form>
