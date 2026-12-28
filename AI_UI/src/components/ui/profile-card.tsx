@@ -1,8 +1,93 @@
-import React from 'react';
+"use client";
+
+import React, { useEffect, useState } from 'react';
 import Image from 'next/image';
 import { User } from 'lucide-react';
 
-export const ProfileCard = ({ showAddMember = true, imageSrc }: { showAddMember?: boolean; imageSrc?: string }) => {
+function readAccountIdentity(nameProp?: string, handleProp?: string): { name: string; handle: string; email: string } {
+  if (typeof window === 'undefined') {
+    const fallbackName = nameProp?.trim() || 'User';
+    const fallbackHandle = (handleProp || fallbackName).trim().toLowerCase().replace(/^@+/, '').replace(/\s+/g, '') || 'user';
+    return { name: fallbackName, handle: fallbackHandle, email: '' };
+  }
+
+  let parsed: { username?: string; name?: string; email?: string } = {};
+  try {
+    const raw = localStorage.getItem('user_data');
+    if (raw) parsed = JSON.parse(raw) || {};
+  } catch { }
+
+  const storedName = localStorage.getItem('user_name') || '';
+  const email = parsed.email || localStorage.getItem('user_email') || '';
+  const emailPrefix = email ? email.split('@')[0] : '';
+
+  const resolvedName = (nameProp || parsed.username || parsed.name || storedName || emailPrefix || 'User').trim() || 'User';
+  const resolvedHandle =
+    (handleProp || parsed.username || resolvedName)
+      .trim()
+      .toLowerCase()
+      .replace(/^@+/, '')
+      .replace(/\s+/g, '') || 'user';
+
+  return { name: resolvedName, handle: resolvedHandle, email };
+}
+
+export const ProfileCard = ({
+  showAddMember = true,
+  imageSrc,
+  name,
+  handle,
+}: {
+  showAddMember?: boolean;
+  imageSrc?: string;
+  name?: string;
+  handle?: string;
+}) => {
+  const [identity, setIdentity] = useState<{ name: string; handle: string }>(() => {
+    const fallbackName = name?.trim() || 'User';
+    const fallbackHandle = (handle || fallbackName).trim().toLowerCase().replace(/^@+/, '').replace(/\s+/g, '') || 'user';
+    return { name: fallbackName, handle: fallbackHandle };
+  });
+
+  useEffect(() => {
+    let cancelled = false;
+
+    const syncFromStorage = () => {
+      const next = readAccountIdentity(name, handle);
+      if (!cancelled) {
+        setIdentity({ name: next.name, handle: next.handle });
+      }
+      return next.email;
+    };
+
+    const email = syncFromStorage();
+
+    if (email && !name) {
+      fetch(`/api/settings?email=${encodeURIComponent(email)}`)
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data) => {
+          if (cancelled || !data?.settings?.username) return;
+          const username = String(data.settings.username).trim();
+          if (!username) return;
+          const nextHandle = (handle || username).trim().toLowerCase().replace(/^@+/, '').replace(/\s+/g, '') || 'user';
+          setIdentity({ name: username, handle: nextHandle });
+        })
+        .catch(() => { });
+    }
+
+    const onStorage = (event: StorageEvent) => {
+      if (!event.key || event.key === 'user_data' || event.key === 'user_name' || event.key === 'user_email') {
+        syncFromStorage();
+      }
+    };
+
+    window.addEventListener('storage', onStorage);
+    return () => {
+      cancelled = true;
+      window.removeEventListener('storage', onStorage);
+    };
+  }, [name, handle]);
+
   return (
     <>
       <style>
@@ -68,7 +153,7 @@ export const ProfileCard = ({ showAddMember = true, imageSrc }: { showAddMember?
               )}
               <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-black/30 dark:from-black/60 to-transparent pointer-events-none"></div>
               <div className="absolute top-6 left-6">
-                <h2 className={imageSrc ? "text-2xl font-medium text-white drop-shadow-lg" : "text-2xl font-medium text-gray-900 dark:text-white"}>John Doe</h2>
+                <h2 className={imageSrc ? "text-2xl font-medium text-white drop-shadow-lg" : "text-2xl font-medium text-gray-900 dark:text-white"}>{identity.name}</h2>
               </div>
             </div>
 
@@ -89,7 +174,7 @@ export const ProfileCard = ({ showAddMember = true, imageSrc }: { showAddMember?
                   )}
                 </div>
                 <div className="hover-translate">
-                  <div className="text-sm text-gray-700 dark:text-zinc-200">@johndoe</div>
+                  <div className="text-sm text-gray-700 dark:text-zinc-200">@{identity.handle}</div>
                   <div className="text-xs text-gray-500 dark:text-zinc-500">12m ago</div>
                 </div>
               </div>

@@ -19,7 +19,7 @@ interface UserProfileProps {
 }
 
 const defaultProfile = {
-  name: "John Doe",
+  name: "User",
   role: "User",
   avatar: "https://ferf1mheo22r9ira.public.blob.vercel-storage.com/avatar-02-albo9B0tWOSLXCVZh9rX9KFxXIVWMr.png",
   subscription: "Free Trial",
