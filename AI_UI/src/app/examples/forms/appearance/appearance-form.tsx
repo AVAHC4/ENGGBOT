@@ -61,7 +61,13 @@ const appearanceFormSchema = z.object({
 type AppearanceFormValues = z.infer<typeof appearanceFormSchema>
 
 export function AppearanceForm() {
-  const { theme, setTheme } = useTheme()
+  const { theme, resolvedTheme, setTheme } = useTheme()
+  const activeTheme: "light" | "dark" =
+    resolvedTheme === "light" || resolvedTheme === "dark"
+      ? resolvedTheme
+      : theme === "light" || theme === "dark"
+        ? theme
+        : "dark"
   const { toast } = useToast()
   const [isMounted, setIsMounted] = React.useState(false);
   const { background, setBackground, options } = useBackground()
@@ -83,8 +89,10 @@ export function AppearanceForm() {
 
   React.useEffect(() => {
     const loadData = async () => {
-      if (theme) {
-        form.setValue("theme", theme as "light" | "dark");
+      if (resolvedTheme === "light" || resolvedTheme === "dark") {
+        form.setValue("theme", resolvedTheme);
+      } else if (theme === "light" || theme === "dark") {
+        form.setValue("theme", theme);
       }
       if (background) {
         form.setValue("background", background as AppearanceFormValues["background"])
@@ -104,7 +112,6 @@ export function AppearanceForm() {
           if (response.ok) {
             const { settings } = await response.json()
             if (settings) {
-              if (settings.theme) form.setValue("theme", settings.theme)
               if (settings.font) form.setValue("font", settings.font)
               if (settings.background) form.setValue("background", settings.background)
             }
@@ -122,7 +129,7 @@ export function AppearanceForm() {
     }
 
     loadData()
-  }, [theme, background, form]);
+  }, [theme, resolvedTheme, background, form]);
 
 
   const autoSave = React.useCallback(async (data: AppearanceFormValues) => {
@@ -136,7 +143,7 @@ export function AppearanceForm() {
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             email,
-            theme: data.theme,
+            theme: resolvedTheme === "light" || resolvedTheme === "dark" ? resolvedTheme : data.theme,
             font: data.font,
             background: data.background,
           }),
@@ -154,7 +161,7 @@ export function AppearanceForm() {
       title: "Preferences saved!",
       description: "Your changes have been auto-saved.",
     })
-  }, [toast])
+  }, [toast, resolvedTheme])
 
 
   React.useEffect(() => {
@@ -300,7 +307,7 @@ export function AppearanceForm() {
                     switchTheme()
                   }
                 }}
-                defaultValue={field.value}
+                value={activeTheme}
                 className="grid max-w-md grid-cols-2 gap-8 pt-2"
               >
                 <FormItem className="w-full">
@@ -376,7 +383,7 @@ export function AppearanceForm() {
                   field.onChange(value)
                   setBackground(value as typeof field.value)
                 }}
-                defaultValue={field.value}
+                value={field.value}
                 className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-2"
               >
                 { }
