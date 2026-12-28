@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect, useCallback } from "react";
 import { Button } from "@/components/ui/button";
-import { Send, Mic, Paperclip, X, Lightbulb, Square, CornerUpLeft, Globe, Wrench, Loader2 } from "lucide-react";
+import { Send, Mic, Paperclip, X, Lightbulb, Square, CornerUpLeft, Globe, Wrench, Loader2, EyeOff } from "lucide-react";
 import { VoiceInputModal } from "@/components/ui/voice-input-modal";
 import { cn } from "@/lib/utils";
 
@@ -78,6 +78,8 @@ export function ChatInput({
   onStopGeneration,
   webSearchMode = false,
   onToggleWebSearch,
+  isPrivateMode = false,
+  togglePrivateMode,
   engineeringMode = false,
   onToggleEngineering,
 
@@ -347,15 +349,66 @@ export function ChatInput({
     if (!textarea) return;
 
     textarea.style.height = "auto";
-    textarea.style.height = `${Math.min(textarea.scrollHeight, 150)}px`;
+    const maxHeight = 160;
+    const nextHeight = Math.min(textarea.scrollHeight, maxHeight);
+    textarea.style.height = `${nextHeight}px`;
+    textarea.style.overflowY = textarea.scrollHeight > maxHeight ? "auto" : "hidden";
   }, [message]);
+
+  const canSend = (message.trim().length > 0 || attachments.length > 0) && !disabled && !awaitingResponse && !isTranscribing;
+
+  const activeModes = [
+    thinkingMode && onToggleThinking
+      ? {
+          key: "thinking",
+          label: "Thinking",
+          icon: Lightbulb,
+          onRemove: onToggleThinking,
+          className: "bg-blue-500/10 text-blue-600 border-blue-500/20 dark:bg-blue-500/15 dark:text-blue-400 dark:border-blue-400/25",
+        }
+      : null,
+    webSearchMode && onToggleWebSearch
+      ? {
+          key: "web-search",
+          label: "Web search",
+          icon: Globe,
+          onRemove: onToggleWebSearch,
+          className: "bg-emerald-500/10 text-emerald-600 border-emerald-500/20 dark:bg-emerald-500/15 dark:text-emerald-400 dark:border-emerald-400/25",
+        }
+      : null,
+    engineeringMode && onToggleEngineering
+      ? {
+          key: "engineering",
+          label: "Engineering",
+          icon: Wrench,
+          onRemove: onToggleEngineering,
+          className: "bg-orange-500/10 text-orange-600 border-orange-500/20 dark:bg-orange-500/15 dark:text-orange-400 dark:border-orange-400/25",
+        }
+      : null,
+    isPrivateMode && togglePrivateMode
+      ? {
+          key: "private",
+          label: "Private",
+          icon: EyeOff,
+          onRemove: togglePrivateMode,
+          className: "bg-red-500/10 text-red-600 border-red-500/20 dark:bg-red-500/15 dark:text-red-400 dark:border-red-400/25",
+        }
+      : null,
+  ].filter(Boolean) as Array<{
+    key: string;
+    label: string;
+    icon: React.ComponentType<{ className?: string }>;
+    onRemove: () => void;
+    className: string;
+  }>;
+
+  const hasToggleButtons = Boolean(onToggleWebSearch || onToggleThinking || onToggleEngineering);
 
   return (
     <>
       <div className="flex flex-col w-full max-w-3xl mx-auto px-2 py-1">
-        { }
         {replyToMessage && (
-          <div className="flex items-center justify-between mb-2 px-3 py-2 rounded-full bg-muted/50 dark:bg-gray-800/50">
+          <div className="flex items-center justify-between mb-2 px-3 py-2 rounded-xl border border-border/60 bg-muted/50 dark:border-white/10 dark:bg-gray-900/60">
             <div className="flex items-start gap-2">
               <CornerUpLeft className="h-4 w-4 mt-0.5 shrink-0" />
               <div>
@@ -370,7 +423,7 @@ export function ChatInput({
             <Button
               variant="ghost"
               size="icon"
-              className="h-6 w-6"
+              className="h-6 w-6 rounded-full"
               onClick={cancelReply}
             >
               <X className="h-3 w-3" />
@@ -378,17 +431,20 @@ export function ChatInput({
           </div>
         )}
 
-        { }
         {attachments.length > 0 && (
           <div className="flex flex-wrap gap-2 mb-2">
             {attachments.map((file, index) => (
-              <div key={index} className="flex items-center bg-muted rounded-full pl-3 pr-1 py-1 text-xs dark:bg-gray-800">
-                <span className="max-w-[140px] truncate">{file.name}</span>
+              <div
+                key={index}
+                className="flex items-center rounded-full border border-border/60 bg-muted/80 pl-3 pr-1 py-1 text-xs dark:border-white/10 dark:bg-gray-900/70"
+              >
+                <span className="max-w-[160px] truncate">{file.name}</span>
                 <Button
                   variant="ghost"
                   size="icon"
-                  className="h-6 w-6 ml-1"
+                  className="h-5 w-5 ml-1 rounded-full"
                   onClick={() => removeAttachment(index)}
+                  aria-label={`Remove ${file.name}`}
                 >
                   <X className="h-3 w-3" />
                 </Button>
@@ -397,156 +453,46 @@ export function ChatInput({
           </div>
         )}
 
-        <div className="flex items-end gap-1.5 md:gap-2 bg-background dark:bg-gray-800/30 rounded-full px-1.5 md:px-2 py-1">
-          { }
-          <input
-            ref={fileInputRef}
-            type="file"
-            multiple
-            className="sr-only"
-            onChange={handleFileChange}
-            disabled={disabled || awaitingResponse}
-          />
-          <Button
-            variant="ghost"
-            size="icon"
-            className="h-8 w-8 md:h-9 md:w-9 shrink-0 rounded-full"
-            onClick={() => {
-              if (disabled || awaitingResponse) return;
-              fileInputRef.current?.click();
-            }}
-            disabled={disabled || awaitingResponse}
-          >
-            <Paperclip className="h-5 w-5" />
-          </Button>
-
-          { }
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <Button
-                variant={isRecording ? "default" : "ghost"}
-                size="icon"
-                className={cn(
-                  "h-8 w-8 md:h-9 md:w-9 shrink-0 rounded-full",
-                  isRecording && "bg-red-500 hover:bg-red-600 text-white"
-                )}
-                onClick={toggleRecording}
-                disabled={disabled || awaitingResponse || isLoadingModel || isTranscribing}
-                aria-label={isLoadingModel ? "Loading speech model..." : isRecording ? "Stop recording" : "Start voice input"}
-              >
-                {isLoadingModel ? (
-                  <Loader2 className="h-5 w-5 animate-spin" />
-                ) : isTranscribing ? (
-                  <Loader2 className="h-5 w-5 animate-spin" />
-                ) : isRecording ? (
-                  <Square className="h-5 w-5" />
-                ) : (
-                  <Mic className="h-5 w-5" />
-                )}
-              </Button>
-            </TooltipTrigger>
-            <TooltipContent side="top">
-              <p className="text-xs">
-                {isLoadingModel
-                  ? "Loading speech model... (first time takes ~30s)"
-                  : isTranscribing
-                    ? "Transcribing..."
-                    : isRecording
-                      ? "Stop recording"
-                      : useWhisper
-                        ? "Start voice input (offline)"
-                        : "Start voice input"}
-              </p>
-            </TooltipContent>
-          </Tooltip>
-
-          { }
-          {onToggleWebSearch && (
-            <Tooltip>
-              <TooltipTrigger asChild>
-                <Button
-                  variant="ghost"
-                  size="icon"
-                  className={cn(
-                    "h-8 w-8 md:h-9 md:w-9 rounded-full dark:hover:bg-gray-800",
-                    webSearchMode && "text-green-500 dark:text-green-400"
-                  )}
-                  onClick={onToggleWebSearch}
-                  disabled={awaitingResponse}
-                >
-                  <Globe className="h-5 w-5" />
-                </Button>
-              </TooltipTrigger>
-              <TooltipContent side="top">
-                <p className="text-xs">
-                  {webSearchMode ? "Web search enabled" : "Enable web search"}
-                </p>
-              </TooltipContent>
-            </Tooltip>
+        <div
+          className={cn(
+            "relative flex flex-col rounded-2xl border bg-background/95 shadow-sm backdrop-blur-md transition-colors",
+            "border-border/80 dark:border-white/10 dark:bg-[#0d1117]/90",
+            "focus-within:border-foreground/25 focus-within:ring-1 focus-within:ring-foreground/10",
+            "dark:focus-within:border-white/25 dark:focus-within:ring-white/10"
           )}
-
-          { }
-          {onToggleThinking && (
-            <Tooltip>
-              <TooltipTrigger asChild>
-                <Button
+        >
+          {activeModes.length > 0 && (
+            <div className="flex flex-wrap items-center gap-1.5 px-3 pt-2.5">
+              {activeModes.map(({ key, label, icon: Icon, onRemove, className }) => (
+                <button
+                  key={key}
                   type="button"
-                  variant="ghost"
-                  size="icon"
+                  onClick={onRemove}
+                  disabled={awaitingResponse && key !== "private"}
                   className={cn(
-                    "h-8 w-8 md:h-9 md:w-9 rounded-full dark:hover:bg-gray-800",
-                    thinkingMode && "text-blue-500 dark:text-blue-400"
+                    "inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium transition-opacity hover:opacity-80 disabled:cursor-not-allowed disabled:opacity-50",
+                    className
                   )}
-                  onClick={onToggleThinking}
-                  disabled={awaitingResponse}
+                  aria-label={`Disable ${label.toLowerCase()} mode`}
                 >
-                  <Lightbulb className="h-5 w-5" />
-                </Button>
-              </TooltipTrigger>
-              <TooltipContent side="top">
-                <p className="text-xs">
-                  {thinkingMode ? "Deep Think enabled" : "Enable Deep Think"}
-                </p>
-              </TooltipContent>
-            </Tooltip>
-          )}
-
-          { }
-          {onToggleEngineering && (
-            <Tooltip>
-              <TooltipTrigger asChild>
-                <Button
-                  type="button"
-                  variant="ghost"
-                  size="icon"
-                  className={cn(
-                    "h-8 w-8 md:h-9 md:w-9 rounded-full dark:hover:bg-gray-800",
-                    engineeringMode && "text-orange-500 dark:text-orange-400"
-                  )}
-                  onClick={onToggleEngineering}
-                  disabled={awaitingResponse}
-                >
-                  <Wrench className="h-5 w-5" />
-                </Button>
-              </TooltipTrigger>
-              <TooltipContent side="top">
-                <p className="text-xs">
-                  {engineeringMode ? "Engineering mode enabled" : "Enable engineering mode"}
-                </p>
-              </TooltipContent>
-            </Tooltip>
+                  <Icon className="h-3 w-3" />
+                  <span>{label}</span>
+                  <X className="h-3 w-3 opacity-70" />
+                </button>
+              ))}
+            </div>
           )}
 
           <textarea
             ref={textareaRef}
             placeholder={replyToMessage ? "Type your reply..." : placeholder}
             className={cn(
-              "flex-1 resize-none max-h-[150px] min-h-[40px] rounded-full border-0 bg-transparent px-2.5 py-1.5 md:px-3 md:py-2 text-sm",
-              "ring-offset-background placeholder:text-muted-foreground",
+              "chat-input-textarea w-full resize-none border-0 bg-transparent px-4 pb-2 text-sm leading-relaxed",
+              activeModes.length > 0 ? "pt-2 min-h-[42px]" : "pt-3 min-h-[48px]",
+              "max-h-[160px] overflow-y-hidden",
+              "placeholder:text-muted-foreground dark:placeholder:text-gray-500",
               "focus-visible:outline-none focus-visible:ring-0",
-              "disabled:cursor-not-allowed disabled:opacity-50",
-              "dark:bg-transparent dark:border-0 dark:focus-visible:ring-0",
-              "dark:placeholder:text-gray-500"
+              "disabled:cursor-not-allowed disabled:opacity-50"
             )}
             value={message}
             onChange={(e) => setMessage(e.target.value)}
@@ -555,36 +501,208 @@ export function ChatInput({
             rows={1}
           />
 
-          { }
-          {awaitingResponse ? (
-            <Button
-              onClick={handleStopGeneration}
-              size="icon"
-              variant="ghost"
-              className="rounded-full h-8 w-8 md:h-9 md:w-9 dark:hover:bg-gray-800/30"
-            >
-              <Square className="h-4 w-4" />
-            </Button>
-          ) : (
-            <Button
-              variant={message.trim() || attachments.length > 0 ? "default" : "ghost"}
-              size="icon"
-              className={cn(
-                "h-8 w-8 md:h-9 md:w-9 shrink-0 rounded-full",
-                message.trim() || attachments.length > 0
-                  ? "bg-primary hover:bg-primary/90 text-primary-foreground"
-                  : "text-muted-foreground"
+          <div className="flex items-center justify-between gap-2 px-2.5 pb-2.5 pt-0.5">
+            <div className="flex items-center gap-1">
+              <input
+                ref={fileInputRef}
+                type="file"
+                multiple
+                className="sr-only"
+                onChange={handleFileChange}
+                disabled={disabled || awaitingResponse}
+              />
+              <Tooltip>
+                <TooltipTrigger asChild>
+                  <Button
+                    type="button"
+                    variant="ghost"
+                    size="icon"
+                    className="h-8 w-8 shrink-0 rounded-full text-muted-foreground hover:bg-muted/80 hover:text-foreground dark:text-gray-400 dark:hover:bg-white/10 dark:hover:text-gray-200"
+                    onClick={() => {
+                      if (disabled || awaitingResponse) return;
+                      fileInputRef.current?.click();
+                    }}
+                    disabled={disabled || awaitingResponse}
+                    aria-label="Attach files"
+                  >
+                    <Paperclip className="h-4 w-4" />
+                  </Button>
+                </TooltipTrigger>
+                <TooltipContent side="top">
+                  <p className="text-xs">Attach files</p>
+                </TooltipContent>
+              </Tooltip>
+
+              <Tooltip>
+                <TooltipTrigger asChild>
+                  <Button
+                    type="button"
+                    variant={isRecording ? "default" : "ghost"}
+                    size="icon"
+                    className={cn(
+                      "h-8 w-8 shrink-0 rounded-full",
+                      isRecording
+                        ? "bg-red-500 hover:bg-red-600 text-white"
+                        : "text-muted-foreground hover:bg-muted/80 hover:text-foreground dark:text-gray-400 dark:hover:bg-white/10 dark:hover:text-gray-200"
+                    )}
+                    onClick={toggleRecording}
+                    disabled={disabled || awaitingResponse || isLoadingModel || isTranscribing}
+                    aria-label={isLoadingModel ? "Loading speech model..." : isRecording ? "Stop recording" : "Start voice input"}
+                  >
+                    {isLoadingModel || isTranscribing ? (
+                      <Loader2 className="h-4 w-4 animate-spin" />
+                    ) : isRecording ? (
+                      <Square className="h-3.5 w-3.5 fill-current" />
+                    ) : (
+                      <Mic className="h-4 w-4" />
+                    )}
+                  </Button>
+                </TooltipTrigger>
+                <TooltipContent side="top">
+                  <p className="text-xs">
+                    {isLoadingModel
+                      ? "Loading speech model... (first time takes ~30s)"
+                      : isTranscribing
+                        ? "Transcribing..."
+                        : isRecording
+                          ? "Stop recording"
+                          : useWhisper
+                            ? "Start voice input (offline)"
+                            : "Start voice input"}
+                  </p>
+                </TooltipContent>
+              </Tooltip>
+
+              {hasToggleButtons && (
+                <div className="mx-1 h-4 w-px bg-border dark:bg-white/10" aria-hidden="true" />
               )}
-              onClick={handleSend}
-              disabled={(!message.trim() && attachments.length === 0) || disabled || awaitingResponse || isTranscribing}
-            >
-              <Send className="h-5 w-5" />
-            </Button>
-          )}
+
+              {onToggleWebSearch && (
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <Button
+                      type="button"
+                      variant="ghost"
+                      size="icon"
+                      className={cn(
+                        "h-8 w-8 rounded-full border border-transparent transition-colors",
+                        webSearchMode
+                          ? "border-emerald-500/25 bg-emerald-500/15 text-emerald-600 hover:bg-emerald-500/20 dark:border-emerald-400/25 dark:bg-emerald-500/15 dark:text-emerald-400 dark:hover:bg-emerald-500/25"
+                          : "text-muted-foreground hover:bg-muted/80 hover:text-foreground dark:text-gray-400 dark:hover:bg-white/10 dark:hover:text-gray-200"
+                      )}
+                      onClick={onToggleWebSearch}
+                      disabled={awaitingResponse}
+                      aria-label={webSearchMode ? "Disable web search" : "Enable web search"}
+                      aria-pressed={webSearchMode}
+                    >
+                      <Globe className="h-4 w-4" />
+                    </Button>
+                  </TooltipTrigger>
+                  <TooltipContent side="top">
+                    <p className="text-xs">
+                      {webSearchMode ? "Web search enabled" : "Enable web search"}
+                    </p>
+                  </TooltipContent>
+                </Tooltip>
+              )}
+
+              {onToggleThinking && (
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <Button
+                      type="button"
+                      variant="ghost"
+                      size="icon"
+                      className={cn(
+                        "h-8 w-8 rounded-full border border-transparent transition-colors",
+                        thinkingMode
+                          ? "border-blue-500/25 bg-blue-500/15 text-blue-600 hover:bg-blue-500/20 dark:border-blue-400/25 dark:bg-blue-500/15 dark:text-blue-400 dark:hover:bg-blue-500/25"
+                          : "text-muted-foreground hover:bg-muted/80 hover:text-foreground dark:text-gray-400 dark:hover:bg-white/10 dark:hover:text-gray-200"
+                      )}
+                      onClick={onToggleThinking}
+                      disabled={awaitingResponse}
+                      aria-label={thinkingMode ? "Disable Deep Think" : "Enable Deep Think"}
+                      aria-pressed={thinkingMode}
+                    >
+                      <Lightbulb className="h-4 w-4" />
+                    </Button>
+                  </TooltipTrigger>
+                  <TooltipContent side="top">
+                    <p className="text-xs">
+                      {thinkingMode ? "Deep Think enabled" : "Enable Deep Think"}
+                    </p>
+                  </TooltipContent>
+                </Tooltip>
+              )}
+
+              {onToggleEngineering && (
+                <Tooltip>
+                  <TooltipTrigger asChild>
+                    <Button
+                      type="button"
+                      variant="ghost"
+                      size="icon"
+                      className={cn(
+                        "h-8 w-8 rounded-full border border-transparent transition-colors",
+                        engineeringMode
+                          ? "border-orange-500/25 bg-orange-500/15 text-orange-600 hover:bg-orange-500/20 dark:border-orange-400/25 dark:bg-orange-500/15 dark:text-orange-400 dark:hover:bg-orange-500/25"
+                          : "text-muted-foreground hover:bg-muted/80 hover:text-foreground dark:text-gray-400 dark:hover:bg-white/10 dark:hover:text-gray-200"
+                      )}
+                      onClick={onToggleEngineering}
+                      disabled={awaitingResponse}
+                      aria-label={engineeringMode ? "Disable engineering mode" : "Enable engineering mode"}
+                      aria-pressed={engineeringMode}
+                    >
+                      <Wrench className="h-4 w-4" />
+                    </Button>
+                  </TooltipTrigger>
+                  <TooltipContent side="top">
+                    <p className="text-xs">
+                      {engineeringMode ? "Engineering mode enabled" : "Enable engineering mode"}
+                    </p>
+                  </TooltipContent>
+                </Tooltip>
+              )}
+            </div>
+
+            {awaitingResponse ? (
+              <Tooltip>
+                <TooltipTrigger asChild>
+                  <Button
+                    type="button"
+                    onClick={handleStopGeneration}
+                    size="icon"
+                    className="h-8 w-8 shrink-0 rounded-full bg-foreground text-background hover:opacity-90 dark:bg-white dark:text-gray-950"
+                    aria-label="Stop generating"
+                  >
+                    <Square className="h-3.5 w-3.5 fill-current" />
+                  </Button>
+                </TooltipTrigger>
+                <TooltipContent side="top">
+                  <p className="text-xs">Stop generating</p>
+                </TooltipContent>
+              </Tooltip>
+            ) : (
+              <Button
+                type="button"
+                size="icon"
+                className={cn(
+                  "h-8 w-8 shrink-0 rounded-full transition-colors disabled:opacity-100",
+                  canSend
+                    ? "bg-foreground text-background hover:opacity-90 dark:bg-white dark:text-gray-950"
+                    : "bg-muted text-muted-foreground/60 dark:bg-white/10 dark:text-gray-500 cursor-not-allowed"
+                )}
+                onClick={handleSend}
+                disabled={!canSend}
+                aria-label="Send message"
+              >
+                <Send className="h-4 w-4" />
+              </Button>
+            )}
+          </div>
         </div>
       </div>
 
-      { }
       <VoiceInputModal
         isOpen={isVoiceModalOpen}
         onClose={() => setIsVoiceModalOpen(false)}
@@ -592,4 +710,4 @@ export function ChatInput({
       />
     </>
   );
-} 
+}

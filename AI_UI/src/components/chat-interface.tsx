@@ -323,7 +323,7 @@ export function ChatInterface({ className, customHeader }: ChatInterfaceProps) {
 
           <div className="chat-messages-container relative overflow-hidden min-h-0" style={{ background: 'transparent' }}>
             <ChatMessageListCompact
-              className="message-list relative z-10 pb-24 md:pb-28 lg:pb-32"
+              className="message-list relative z-10 pb-28 md:pb-32 lg:pb-36"
               smooth={false}
             >
               {messages.length === 0 ? (
@@ -362,21 +362,14 @@ export function ChatInterface({ className, customHeader }: ChatInterfaceProps) {
                 onToggleWebSearch={toggleWebSearchMode}
                 engineeringMode={engineeringMode}
                 onToggleEngineering={toggleEngineeringMode}
-                placeholder={`Message ${BOT_CONFIG.NAME}${thinkingMode ? ' (thinking mode enabled)' : ''}${webSearchMode ? ' (web search enabled)' : ''}${engineeringMode ? ' (engineering mode enabled)' : ''}${isPrivateMode ? ' (private mode enabled)' : ''}...`}
+                isPrivateMode={isPrivateMode}
+                togglePrivateMode={togglePrivateMode}
+                placeholder={`Message ${BOT_CONFIG.NAME}...`}
                 isAwaitingResponse={isLoading || isGenerating}
                 onStopGeneration={stopGeneration}
               />
             </div>
           </div>
-
-          { }
-
-          { }
-          {isPrivateMode && (
-            <div className="private-mode-indicator">
-              <span className="private-mode-text">Private Mode</span>
-            </div>
-          )}
         </div>
       </div>
     </div>

@@ -101,6 +101,28 @@
    margin: 0 auto;
  }
 
+ .chat-input-textarea {
+   scrollbar-width: thin;
+   scrollbar-color: rgba(156, 163, 175, 0.35) transparent;
+ }
+
+ .chat-input-textarea::-webkit-scrollbar {
+   width: 4px;
+ }
+
+ .chat-input-textarea::-webkit-scrollbar-track {
+   background: transparent;
+ }
+
+ .chat-input-textarea::-webkit-scrollbar-thumb {
+   background: rgba(156, 163, 175, 0.35);
+   border-radius: 9999px;
+ }
+
+ .chat-input-textarea::-webkit-scrollbar-thumb:hover {
+   background: rgba(156, 163, 175, 0.55);
+ }
+
 
  .message-container {
    width: 100%;
