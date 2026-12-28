@@ -2,7 +2,6 @@
 
 import * as React from "react"
 import {
-  ArrowUpCircle,
   BarChart,
   Camera,
   ChevronDown,
@@ -923,7 +922,21 @@ export function AppSidebar({ className, ...props }: React.ComponentPropsWithoutR
               <SidebarMenuItem>
                 <SidebarMenuButton asChild className="data-[slot=sidebar-menu-button]:!p-1.5">
                   <Link href="/AI_UI" className="focus:outline-none">
-                    <ArrowUpCircle className="h-5 w-5" />
+                    <svg
+                      className="!h-5 !w-7 shrink-0"
+                      viewBox="0 0 48 24"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M12 4L4 12L12 20M36 4L44 12L36 20"
+                        stroke="currentColor"
+                        strokeWidth="3"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                      />
+                    </svg>
                     <span className="text-base font-semibold">ENGGBOT</span>
                   </Link>
                 </SidebarMenuButton>
