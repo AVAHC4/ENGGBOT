@@ -1,10 +1,8 @@
 import React from 'react';
 import Image from 'next/image';
+import { User } from 'lucide-react';
 
 export const ProfileCard = ({ showAddMember = true, imageSrc }: { showAddMember?: boolean; imageSrc?: string }) => {
-  const defaultImage = "https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg";
-  const displayImage = imageSrc || defaultImage;
-
   return (
     <>
       <style>
@@ -54,31 +52,41 @@ export const ProfileCard = ({ showAddMember = true, imageSrc }: { showAddMember?
         <div className="w-full max-w-md">
           <div className="bg-white dark:bg-zinc-900 rounded-3xl shadow-lg dark:shadow-2xl dark:shadow-black/80 overflow-hidden hover-scale mx-4">
             <div className="relative overflow-hidden image-container">
-              <Image
-                src={displayImage}
-                alt="Profile"
-                width={800}
-                height={800}
-                unoptimized
-                className="w-full aspect-square object-cover image-scale"
-              />
+              {imageSrc ? (
+                <Image
+                  src={imageSrc}
+                  alt="Profile"
+                  width={800}
+                  height={800}
+                  unoptimized
+                  className="w-full aspect-square object-cover image-scale"
+                />
+              ) : (
+                <div className="w-full aspect-square bg-gray-100 dark:bg-zinc-800 flex items-center justify-center image-scale">
+                  <User className="w-24 h-24 text-gray-400 dark:text-zinc-500" aria-hidden="true" />
+                </div>
+              )}
               <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-black/30 dark:from-black/60 to-transparent pointer-events-none"></div>
               <div className="absolute top-6 left-6">
-                <h2 className="text-2xl font-medium text-white drop-shadow-lg">John Doe</h2>
+                <h2 className={imageSrc ? "text-2xl font-medium text-white drop-shadow-lg" : "text-2xl font-medium text-gray-900 dark:text-white"}>John Doe</h2>
               </div>
             </div>
 
             <div className="p-4 flex items-center justify-between">
               <div className="flex items-center gap-3">
-                <div className="w-8 h-8 rounded-full overflow-hidden hover-scale-sm ring-2 ring-gray-200 dark:ring-zinc-700">
-                  <Image
-                    src={displayImage}
-                    alt="Avatar"
-                    width={32}
-                    height={32}
-                    unoptimized
-                    className="w-full h-full object-cover"
-                  />
+                <div className="w-8 h-8 rounded-full overflow-hidden hover-scale-sm ring-2 ring-gray-200 dark:ring-zinc-700 bg-gray-100 dark:bg-zinc-800 flex items-center justify-center">
+                  {imageSrc ? (
+                    <Image
+                      src={imageSrc}
+                      alt="Avatar"
+                      width={32}
+                      height={32}
+                      unoptimized
+                      className="w-full h-full object-cover"
+                    />
+                  ) : (
+                    <User className="w-4 h-4 text-gray-400 dark:text-zinc-500" aria-hidden="true" />
+                  )}
                 </div>
                 <div className="hover-translate">
                   <div className="text-sm text-gray-700 dark:text-zinc-200">@johndoe</div>
