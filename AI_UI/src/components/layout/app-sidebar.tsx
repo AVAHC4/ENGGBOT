@@ -39,7 +39,7 @@ import {
   Share2,
   MoreVertical,
   Pin,
-  Code
+  Code2
 } from "lucide-react"
 import Link from "next/link"
 import { usePathname, useRouter } from "next/navigation"
@@ -167,7 +167,7 @@ const data = {
     {
       title: "Compiler",
       url: "/compiler",
-      icon: Code,
+      icon: Code2,
     },
     {
       title: "Teams",
