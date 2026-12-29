@@ -33,6 +33,13 @@ import { FontProvider } from "@/context/font-context";
 export const metadata: Metadata = {
   title: "AI Chat Interface",
   description: "Interactive AI chat assistant built with Next.js and shadcn UI",
+  icons: {
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/favicon.ico", sizes: "any" },
+    ],
+    shortcut: "/favicon.ico",
+  },
 };
 
 export default function RootLayout({
