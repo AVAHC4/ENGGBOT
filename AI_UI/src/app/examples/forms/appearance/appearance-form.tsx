@@ -77,6 +77,10 @@ export function AppearanceForm() {
   const saveTimeoutRef = React.useRef<NodeJS.Timeout | null>(null)
   const isInitialLoadRef = React.useRef(true)
   const hasLoadedRef = React.useRef(false)
+  const activeThemeRef = React.useRef(activeTheme)
+  const activeBackgroundRef = React.useRef(background)
+  activeThemeRef.current = activeTheme
+  activeBackgroundRef.current = background
 
   const form = useForm<AppearanceFormValues>({
     resolver: zodResolver(appearanceFormSchema),
@@ -146,9 +150,9 @@ export function AppearanceForm() {
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             email,
-            theme: resolvedTheme === "light" || resolvedTheme === "dark" ? resolvedTheme : data.theme,
+            theme: activeThemeRef.current,
             font: data.font,
-            background,
+            background: activeBackgroundRef.current,
           }),
         })
 
@@ -164,7 +168,7 @@ export function AppearanceForm() {
       title: "Preferences saved!",
       description: "Your changes have been auto-saved.",
     })
-  }, [toast, resolvedTheme, background])
+  }, [toast])
 
 
   React.useEffect(() => {
