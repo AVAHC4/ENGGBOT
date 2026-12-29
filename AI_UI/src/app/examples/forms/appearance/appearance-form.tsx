@@ -76,6 +76,7 @@ export function AppearanceForm() {
   const fileInputRef = React.useRef<HTMLInputElement>(null);
   const saveTimeoutRef = React.useRef<NodeJS.Timeout | null>(null)
   const isInitialLoadRef = React.useRef(true)
+  const hasLoadedRef = React.useRef(false)
 
   const form = useForm<AppearanceFormValues>({
     resolver: zodResolver(appearanceFormSchema),
@@ -88,6 +89,9 @@ export function AppearanceForm() {
 
 
   React.useEffect(() => {
+    if (hasLoadedRef.current) return
+    hasLoadedRef.current = true
+
     const loadData = async () => {
       if (resolvedTheme === "light" || resolvedTheme === "dark") {
         form.setValue("theme", resolvedTheme);
@@ -113,7 +117,6 @@ export function AppearanceForm() {
             const { settings } = await response.json()
             if (settings) {
               if (settings.font) form.setValue("font", settings.font)
-              if (settings.background) form.setValue("background", settings.background)
             }
           }
         } catch (e) {
@@ -129,7 +132,7 @@ export function AppearanceForm() {
     }
 
     loadData()
-  }, [theme, resolvedTheme, background, form]);
+  }, [theme, resolvedTheme, background, font, form]);
 
 
   const autoSave = React.useCallback(async (data: AppearanceFormValues) => {
@@ -145,7 +148,7 @@ export function AppearanceForm() {
             email,
             theme: resolvedTheme === "light" || resolvedTheme === "dark" ? resolvedTheme : data.theme,
             font: data.font,
-            background: data.background,
+            background,
           }),
         })
 
@@ -161,7 +164,7 @@ export function AppearanceForm() {
       title: "Preferences saved!",
       description: "Your changes have been auto-saved.",
     })
-  }, [toast, resolvedTheme])
+  }, [toast, resolvedTheme, background])
 
 
   React.useEffect(() => {
@@ -383,7 +386,7 @@ export function AppearanceForm() {
                   field.onChange(value)
                   setBackground(value as typeof field.value)
                 }}
-                value={field.value}
+                value={background}
                 className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 pt-2"
               >
                 { }
