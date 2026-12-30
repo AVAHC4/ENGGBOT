@@ -276,6 +276,11 @@ html.font-lora body {
     cursor: default;
   }
 
+  :is(button:not(:disabled), a, [role="button"]:not([aria-disabled="true"]), summary, .cursor-pointer)
+    :is(p, h1, h2, h3, h4, h5, h6, span, div, li) {
+    cursor: inherit;
+  }
+
 
   html::-webkit-scrollbar,
   body::-webkit-scrollbar {
