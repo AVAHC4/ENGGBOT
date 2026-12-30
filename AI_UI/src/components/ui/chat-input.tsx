@@ -360,39 +360,39 @@ export function ChatInput({
   const activeModes = [
     thinkingMode && onToggleThinking
       ? {
-          key: "thinking",
-          label: "Thinking",
-          icon: Lightbulb,
-          onRemove: onToggleThinking,
-          className: "bg-blue-500/10 text-blue-600 border-blue-500/20 dark:bg-blue-500/15 dark:text-blue-400 dark:border-blue-400/25",
-        }
+        key: "thinking",
+        label: "Thinking",
+        icon: Lightbulb,
+        onRemove: onToggleThinking,
+        className: "bg-blue-500/10 text-blue-600 border-blue-500/20 dark:bg-blue-500/15 dark:text-blue-400 dark:border-blue-400/25",
+      }
       : null,
     webSearchMode && onToggleWebSearch
       ? {
-          key: "web-search",
-          label: "Web search",
-          icon: Globe,
-          onRemove: onToggleWebSearch,
-          className: "bg-emerald-500/10 text-emerald-600 border-emerald-500/20 dark:bg-emerald-500/15 dark:text-emerald-400 dark:border-emerald-400/25",
-        }
+        key: "web-search",
+        label: "Web search",
+        icon: Globe,
+        onRemove: onToggleWebSearch,
+        className: "bg-emerald-500/10 text-emerald-600 border-emerald-500/20 dark:bg-emerald-500/15 dark:text-emerald-400 dark:border-emerald-400/25",
+      }
       : null,
     engineeringMode && onToggleEngineering
       ? {
-          key: "engineering",
-          label: "Engineering",
-          icon: Wrench,
-          onRemove: onToggleEngineering,
-          className: "bg-orange-500/10 text-orange-600 border-orange-500/20 dark:bg-orange-500/15 dark:text-orange-400 dark:border-orange-400/25",
-        }
+        key: "engineering",
+        label: "Engineering",
+        icon: Wrench,
+        onRemove: onToggleEngineering,
+        className: "bg-orange-500/10 text-orange-600 border-orange-500/20 dark:bg-orange-500/15 dark:text-orange-400 dark:border-orange-400/25",
+      }
       : null,
     isPrivateMode && togglePrivateMode
       ? {
-          key: "private",
-          label: "Private",
-          icon: EyeOff,
-          onRemove: togglePrivateMode,
-          className: "bg-red-500/10 text-red-600 border-red-500/20 dark:bg-red-500/15 dark:text-red-400 dark:border-red-400/25",
-        }
+        key: "private",
+        label: "Private",
+        icon: EyeOff,
+        onRemove: togglePrivateMode,
+        className: "bg-red-500/10 text-red-600 border-red-500/20 dark:bg-red-500/15 dark:text-red-400 dark:border-red-400/25",
+      }
       : null,
   ].filter(Boolean) as Array<{
     key: string;
