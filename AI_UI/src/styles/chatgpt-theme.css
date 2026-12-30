@@ -87,18 +87,23 @@
  }
 
  .chatgpt-input-container {
-   padding: 1rem;
+   padding: 0.5rem 1rem calc(1rem + env(safe-area-inset-bottom, 0px));
    position: sticky;
    bottom: 0;
-   padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
    background-color: transparent;
    z-index: 10;
  }
 
-
  .chatgpt-input-wrapper {
-   max-width: 90rem;
+   width: 100%;
+   max-width: 48rem;
    margin: 0 auto;
+ }
+
+ @media (min-width: 768px) {
+   .chatgpt-input-container {
+     padding: 1rem 1.5rem calc(1rem + env(safe-area-inset-bottom, 0px));
+   }
  }
 
  .chat-input-textarea {
@@ -791,8 +796,17 @@
 
 
  .message-list {
+   padding-left: 1rem;
+   padding-right: 1rem;
    overscroll-behavior-y: contain;
    -webkit-overflow-scrolling: touch;
+ }
+
+ @media (min-width: 768px) {
+   .message-list {
+     padding-left: 1.5rem;
+     padding-right: 1.5rem;
+   }
  }
 
 
