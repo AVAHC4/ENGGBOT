@@ -70,7 +70,7 @@ function ChatMessageListCompact({ className, children, smooth = false, ...props 
   return (
     <div className="relative w-full h-full">
       <div
-        className={`flex flex-col w-full h-full py-2 overflow-y-auto ${className}`}
+        className={`flex flex-col w-full h-full p-2 overflow-y-auto ${className}`}
         ref={scrollRef}
         onWheel={disableAutoScroll}
         onTouchMove={disableAutoScroll}
