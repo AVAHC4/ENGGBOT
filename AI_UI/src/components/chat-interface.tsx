@@ -351,7 +351,7 @@ export function ChatInterface({ className, customHeader }: ChatInterfaceProps) {
             </ChatMessageListCompact>
           </div>
 
-          <div className="chatgpt-input-container p-2 md:p-4 lg:p-6">
+          <div className="chatgpt-input-container px-2 py-2 md:py-4 lg:py-6">
             <div className="chatgpt-input-wrapper">
               <ChatInput
                 onSend={handleSendMessage}

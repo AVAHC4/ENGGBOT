@@ -406,7 +406,7 @@ export function ChatInput({
 
   return (
     <>
-      <div className="flex flex-col w-full max-w-3xl mx-auto px-2 py-1">
+      <div className="flex flex-col w-full max-w-[80ch] py-1">
         {replyToMessage && (
           <div className="flex items-center justify-between mb-2 px-3 py-2 rounded-xl border border-border/60 bg-muted/50 dark:border-white/10 dark:bg-gray-900/60">
             <div className="flex items-start gap-2">

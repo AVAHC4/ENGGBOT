@@ -99,6 +99,15 @@
  .chatgpt-input-wrapper {
    max-width: 90rem;
    margin: 0 auto;
+   padding: 0 1rem;
+   padding-left: calc(1rem + 30px + 1rem);
+ }
+
+ @media (min-width: 1024px) {
+   .chatgpt-input-wrapper {
+     padding: 0 3rem;
+     padding-left: calc(3rem + 30px + 1rem);
+   }
  }
 
  .chat-input-textarea {
