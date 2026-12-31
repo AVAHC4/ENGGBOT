@@ -1,56 +1,18 @@
 import React, { useState, useRef, useEffect, useCallback } from "react";
 import { Button } from "@/components/ui/button";
 import { Send, Mic, Paperclip, X, Lightbulb, Square, CornerUpLeft, Globe, Wrench, Loader2, EyeOff } from "lucide-react";
-import { VoiceInputModal } from "@/components/ui/voice-input-modal";
 import { cn } from "@/lib/utils";
-
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { useChat } from "@/context/chat-context";
-
-
-
-
-
-
-
-interface SpeechRecognitionEvent extends Event {
-  results: SpeechRecognitionResultList;
-  resultIndex: number;
-}
-interface SpeechRecognitionResultList {
-  length: number;
-  [index: number]: SpeechRecognitionResult;
-}
-interface SpeechRecognitionResult {
-  [index: number]: SpeechRecognitionAlternative;
-  isFinal: boolean;
-}
-interface SpeechRecognitionAlternative {
-  transcript: string;
-  confidence: number;
-}
-interface SpeechRecognition extends EventTarget {
-  continuous: boolean;
-  interimResults: boolean;
-  lang: string;
-  onresult: ((event: SpeechRecognitionEvent) => void) | null;
-  onerror: ((event: Event & { error: string }) => void) | null;
-  onend: (() => void) | null;
-  onstart: (() => void) | null;
-  start(): void;
-  stop(): void;
-  abort(): void;
-}
-declare global {
-  interface Window {
-    SpeechRecognition: new () => SpeechRecognition;
-    webkitSpeechRecognition: new () => SpeechRecognition;
-  }
-}
-
-
-const hasWebSpeechAPI = typeof window !== "undefined" &&
-  (window.SpeechRecognition || window.webkitSpeechRecognition);
+import { useLanguage } from "@/context/language-context";
+import {
+  formatTinyAsrWords,
+  isTinyAsrModelLoaded,
+  startTinyAsrRecording,
+  type TinyAsrActiveRecording,
+  type TinyAsrEvent,
+  type TinyAsrWord,
+} from "@/lib/tinyasr";
 
 interface ChatInputProps {
   onSend: (message: string, attachments?: File[], replyToId?: string) => void;
@@ -85,32 +47,31 @@ export function ChatInput({
 
 }: ChatInputProps) {
   const { replyToMessage, setReplyToMessage } = useChat();
+  const { language } = useLanguage();
   const [message, setMessage] = useState("");
-  const [isVoiceModalOpen, setIsVoiceModalOpen] = useState(false);
   const [attachments, setAttachments] = useState<File[]>([]);
   const [awaitingResponse, setAwaitingResponse] = useState(false);
   const textareaRef = useRef<HTMLTextAreaElement>(null);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
-
   const [isRecording, setIsRecording] = useState(false);
   const [isTranscribing, setIsTranscribing] = useState(false);
   const [isLoadingModel, setIsLoadingModel] = useState(false);
-  const [useWhisper, setUseWhisper] = useState(!hasWebSpeechAPI);
-  const [modelLoaded, setModelLoaded] = useState(false);
+  const [voiceStatus, setVoiceStatus] = useState<string | null>(null);
+  const [voiceProgress, setVoiceProgress] = useState<number | null>(null);
+  const [voiceError, setVoiceError] = useState<string | null>(null);
 
-
-  const webSpeechRef = useRef<SpeechRecognition | null>(null);
-
-
-  const mediaRecorderRef = useRef<MediaRecorder | null>(null);
-  const audioChunksRef = useRef<Blob[]>([]);
-  const mediaStreamRef = useRef<MediaStream | null>(null);
-
+  const tinyAsrRef = useRef<TinyAsrActiveRecording | null>(null);
+  const startAbortRef = useRef<AbortController | null>(null);
+  const baseMessageRef = useRef("");
+  const committedWordsRef = useRef<TinyAsrWord[]>([]);
+  const openWordsRef = useRef<TinyAsrWord[]>([]);
+  const tailWordsRef = useRef<TinyAsrWord[]>([]);
+  const messageRef = useRef(message);
 
   useEffect(() => {
-
-  }, []);
+    messageRef.current = message;
+  }, [message]);
 
 
   useEffect(() => {
@@ -125,7 +86,13 @@ export function ChatInput({
   }, [replyToMessage]);
 
   const handleSend = () => {
-    if ((message.trim() || attachments.length > 0) && !disabled) {
+    if (
+      (message.trim() || attachments.length > 0) &&
+      !disabled &&
+      !isRecording &&
+      !isLoadingModel &&
+      !isTranscribing
+    ) {
 
       setAwaitingResponse(true);
 
@@ -167,166 +134,174 @@ export function ChatInput({
   };
 
 
-  const startWebSpeechRecording = useCallback(() => {
-    try {
-      const SpeechRecognitionAPI = window.SpeechRecognition || window.webkitSpeechRecognition;
-      if (!SpeechRecognitionAPI) {
-        return false;
+  const applyTinyAsrEvents = useCallback((events: TinyAsrEvent[]) => {
+    let changed = false;
+    for (const event of events) {
+      if (event.type === "commit") {
+        committedWordsRef.current.push(...event.words);
+        openWordsRef.current = [];
+        tailWordsRef.current = [];
+        changed = true;
+      } else if (event.type === "replace") {
+        committedWordsRef.current = [...event.words];
+        openWordsRef.current = [];
+        tailWordsRef.current = [];
+        changed = true;
+      } else if (event.type === "partial") {
+        openWordsRef.current = event.open;
+        tailWordsRef.current = event.tail;
+        changed = true;
       }
-
-      const recognition = new SpeechRecognitionAPI();
-      webSpeechRef.current = recognition;
-
-      recognition.continuous = true;
-      recognition.interimResults = true;
-      recognition.lang = "en-US";
-
-      let finalTranscript = "";
-
-      recognition.onstart = () => {
-        setIsRecording(true);
-        setIsTranscribing(true);
-        console.log("Web Speech API recording started");
-      };
-
-      recognition.onresult = (event: SpeechRecognitionEvent) => {
-        let interimTranscript = "";
-
-        for (let i = event.resultIndex; i < event.results.length; i++) {
-          const result = event.results[i];
-          if (result.isFinal) {
-            finalTranscript += result[0].transcript + " ";
-          } else {
-            interimTranscript += result[0].transcript;
-          }
-        }
-
-        setMessage((prev) => {
-          const baseMessage = prev.replace(/\[.*?\]$/, "").trim();
-          const newText = finalTranscript + (interimTranscript ? `[${interimTranscript}]` : "");
-          return baseMessage ? `${baseMessage} ${newText}` : newText;
-        });
-      };
-
-      recognition.onerror = (event: Event & { error: string }) => {
-        console.error("Web Speech API error:", event.error);
-
-        if (event.error === "network") {
-
-          console.log("Web Speech API network error - switching to Whisper");
-          setUseWhisper(true);
-          webSpeechRef.current = null;
-          setIsRecording(false);
-          setIsTranscribing(false);
-
-          setTimeout(() => startWhisperRecording(), 100);
-          return;
-        } else if (event.error === "not-allowed") {
-          alert("Microphone permission denied. Please allow microphone access.");
-        } else if (event.error !== "aborted" && event.error !== "no-speech") {
-          alert(`Speech recognition error: ${event.error}`);
-        }
-        setIsRecording(false);
-        setIsTranscribing(false);
-      };
-
-      recognition.onend = () => {
-        setMessage((prev) => prev.replace(/\[.*?\]/g, "").trim());
-        setIsRecording(false);
-        setIsTranscribing(false);
-        setTimeout(() => textareaRef.current?.focus(), 50);
-        console.log("Web Speech API recording stopped");
-      };
-
-      recognition.start();
-      return true;
-    } catch (err) {
-      console.error("Failed to start Web Speech API:", err);
-      return false;
     }
 
-  }, []);
+    if (!changed) return;
 
-  const stopWebSpeechRecording = useCallback(() => {
-    try {
-      webSpeechRef.current?.stop();
-      webSpeechRef.current = null;
-    } catch (err) {
-      console.error("Error stopping Web Speech API:", err);
-    }
-  }, []);
-
-
-  const startWhisperRecording = useCallback(async () => {
-    console.log("Whisper recording temporarily disabled for debugging.");
-    alert("Whisper recording is temporarily unavailable.");
-  }, []);
-
-  const stopWhisperRecording = useCallback(async () => {
-    console.log("Whisper recording disabled.");
-    setIsRecording(false);
-  }, []);
-
-
-  const startRecording = useCallback(async () => {
-    if (useWhisper) {
-
-      await startWhisperRecording();
+    const spoken = formatTinyAsrWords([
+      ...committedWordsRef.current,
+      ...openWordsRef.current,
+      ...tailWordsRef.current,
+    ]);
+    const base = baseMessageRef.current;
+    if (!base) {
+      setMessage(spoken);
+    } else if (!spoken) {
+      setMessage(base);
     } else {
-
-      const started = startWebSpeechRecording();
-      if (!started) {
-
-        console.log("Web Speech API not available, falling back to Whisper");
-        setUseWhisper(true);
-        await startWhisperRecording();
-      }
+      const sep = /\s$/.test(base) || spoken.startsWith("\n") ? "" : " ";
+      setMessage(`${base}${sep}${spoken}`);
     }
-  }, [useWhisper, startWebSpeechRecording, startWhisperRecording]);
+  }, []);
 
   const stopRecording = useCallback(async () => {
-    if (webSpeechRef.current) {
-      stopWebSpeechRecording();
-    } else {
-      await stopWhisperRecording();
+    const active = tinyAsrRef.current;
+    if (!active) {
+      setIsRecording(false);
+      return;
     }
-  }, [stopWebSpeechRecording, stopWhisperRecording]);
+
+    tinyAsrRef.current = null;
+    setIsRecording(false);
+    setIsTranscribing(true);
+    setVoiceProgress(null);
+    setVoiceStatus("Finalizing transcript...");
+
+    try {
+      await active.stop();
+    } catch (err) {
+      console.error("TinyASR stop error:", err);
+      setVoiceError(err instanceof Error ? err.message : "Failed to finalize transcript.");
+    } finally {
+      setIsTranscribing(false);
+      setVoiceStatus(null);
+      setVoiceProgress(null);
+      setTimeout(() => textareaRef.current?.focus(), 50);
+    }
+  }, []);
+
+  const startRecording = useCallback(async () => {
+    if (tinyAsrRef.current || startAbortRef.current) return;
+
+    setVoiceError(null);
+    setVoiceProgress(null);
+    baseMessageRef.current = messageRef.current;
+    committedWordsRef.current = [];
+    openWordsRef.current = [];
+    tailWordsRef.current = [];
+
+    const controller = new AbortController();
+    startAbortRef.current = controller;
+    setIsLoadingModel(true);
+    setVoiceStatus(
+      isTinyAsrModelLoaded(language)
+        ? "Starting microphone..."
+        : "Preparing TinyASR..."
+    );
+
+    try {
+      const session = await startTinyAsrRecording(
+        language,
+        {
+          onStatus: (status) => {
+            if (controller.signal.aborted) return;
+            setVoiceStatus(status.message);
+            setVoiceProgress(typeof status.percent === "number" ? status.percent : null);
+          },
+          onEvents: applyTinyAsrEvents,
+          onWarning: (warning) => {
+            if (!controller.signal.aborted) {
+              setVoiceError(warning);
+            }
+          },
+          onError: (errorMsg) => {
+            if (!controller.signal.aborted) {
+              setVoiceError(errorMsg);
+            }
+          },
+        },
+        { signal: controller.signal }
+      );
+
+      if (controller.signal.aborted) {
+        session.abort();
+        return;
+      }
+
+      tinyAsrRef.current = session;
+      setIsRecording(true);
+      setVoiceProgress(null);
+      setVoiceStatus("Listening (TinyASR on-device)...");
+    } catch (err) {
+      if (err instanceof DOMException && err.name === "AbortError") {
+        setVoiceStatus(null);
+        setVoiceProgress(null);
+        return;
+      }
+
+      console.error("Failed to start TinyASR:", err);
+      const msg =
+        err instanceof DOMException && err.name === "NotAllowedError"
+          ? "Microphone permission denied. Please allow microphone access."
+          : err instanceof Error
+            ? err.message
+            : "Could not start TinyASR speech recognition.";
+      setVoiceError(msg);
+      setVoiceStatus(null);
+      setVoiceProgress(null);
+    } finally {
+      if (startAbortRef.current === controller) {
+        startAbortRef.current = null;
+      }
+      setIsLoadingModel(false);
+    }
+  }, [applyTinyAsrEvents, language]);
 
   const toggleRecording = useCallback(async () => {
+    if (isLoadingModel && startAbortRef.current) {
+      startAbortRef.current.abort();
+      startAbortRef.current = null;
+      setIsLoadingModel(false);
+      setVoiceStatus(null);
+      setVoiceProgress(null);
+      return;
+    }
+
     if (isRecording) {
       await stopRecording();
     } else {
       await startRecording();
     }
-  }, [isRecording, startRecording, stopRecording]);
-
+  }, [isLoadingModel, isRecording, startRecording, stopRecording]);
 
   useEffect(() => {
-    const mediaRecorder = mediaRecorderRef.current;
-    const mediaStream = mediaStreamRef.current;
     return () => {
-      stopWebSpeechRecording();
-      if (mediaRecorder && mediaRecorder.state !== "inactive") {
-        mediaRecorder.stop();
-      }
-      if (mediaStream) {
-        mediaStream.getTracks().forEach((t: MediaStreamTrack) => t.stop());
+      startAbortRef.current?.abort();
+      startAbortRef.current = null;
+      if (tinyAsrRef.current) {
+        tinyAsrRef.current.abort();
+        tinyAsrRef.current = null;
       }
     };
-  }, [stopWebSpeechRecording]);
-
-
-
-  const handleVoiceTranscription = (transcription: string) => {
-    setMessage(prev => prev + transcription);
-
-
-    setTimeout(() => {
-      if (textareaRef.current) {
-        textareaRef.current.focus();
-      }
-    }, 100);
-  };
+  }, []);
 
   const removeAttachment = (index: number) => {
     setAttachments(prev => prev.filter((_, i) => i !== index));
@@ -355,7 +330,13 @@ export function ChatInput({
     textarea.style.overflowY = textarea.scrollHeight > maxHeight ? "auto" : "hidden";
   }, [message]);
 
-  const canSend = (message.trim().length > 0 || attachments.length > 0) && !disabled && !awaitingResponse && !isTranscribing;
+  const canSend =
+    (message.trim().length > 0 || attachments.length > 0) &&
+    !disabled &&
+    !awaitingResponse &&
+    !isRecording &&
+    !isLoadingModel &&
+    !isTranscribing;
 
   const activeModes = [
     thinkingMode && onToggleThinking
@@ -498,8 +479,51 @@ export function ChatInput({
             onChange={(e) => setMessage(e.target.value)}
             onKeyDown={handleKeyDown}
             disabled={disabled || awaitingResponse || isTranscribing}
+            readOnly={isRecording}
             rows={1}
           />
+
+          {(voiceStatus || voiceError) && (
+            <div className="flex items-center justify-between gap-2 px-3 pb-1.5 text-[11px]">
+              <div className="flex min-w-0 flex-1 items-center gap-2">
+                {voiceError ? (
+                  <span className="truncate text-red-600 dark:text-red-400">{voiceError}</span>
+                ) : (
+                  <>
+                    <span
+                      className={cn(
+                        "h-1.5 w-1.5 shrink-0 rounded-full",
+                        isRecording
+                          ? "bg-red-500 animate-pulse"
+                          : "bg-foreground/50 animate-pulse"
+                      )}
+                    />
+                    <span className="truncate text-muted-foreground dark:text-gray-400">
+                      {voiceStatus}
+                    </span>
+                    {voiceProgress !== null && (
+                      <div className="h-1 w-20 shrink-0 overflow-hidden rounded-full bg-muted dark:bg-white/10">
+                        <div
+                          className="h-full bg-foreground/70 transition-all duration-150 dark:bg-white/80"
+                          style={{ width: `${Math.min(100, Math.max(0, voiceProgress))}%` }}
+                        />
+                      </div>
+                    )}
+                  </>
+                )}
+              </div>
+              {voiceError && (
+                <button
+                  type="button"
+                  onClick={() => setVoiceError(null)}
+                  className="shrink-0 rounded-full p-0.5 text-muted-foreground hover:text-foreground"
+                  aria-label="Dismiss voice error"
+                >
+                  <X className="h-3 w-3" />
+                </button>
+              )}
+            </div>
+          )}
 
           <div className="flex items-center justify-between gap-2 px-2.5 pb-2.5 pt-0.5">
             <div className="flex items-center gap-1">
@@ -546,8 +570,8 @@ export function ChatInput({
                         : "text-muted-foreground hover:bg-muted/80 hover:text-foreground dark:text-gray-400 dark:hover:bg-white/10 dark:hover:text-gray-200"
                     )}
                     onClick={toggleRecording}
-                    disabled={disabled || awaitingResponse || isLoadingModel || isTranscribing}
-                    aria-label={isLoadingModel ? "Loading speech model..." : isRecording ? "Stop recording" : "Start voice input"}
+                    disabled={disabled || awaitingResponse || isTranscribing}
+                    aria-label={isLoadingModel ? "Cancel loading speech model" : isRecording ? "Stop recording" : "Start voice input"}
                   >
                     {isLoadingModel || isTranscribing ? (
                       <Loader2 className="h-4 w-4 animate-spin" />
@@ -561,14 +585,12 @@ export function ChatInput({
                 <TooltipContent side="top">
                   <p className="text-xs">
                     {isLoadingModel
-                      ? "Loading speech model... (first time takes ~30s)"
+                      ? voiceStatus || "Loading TinyASR model... (click to cancel)"
                       : isTranscribing
-                        ? "Transcribing..."
+                        ? "Finalizing transcript..."
                         : isRecording
                           ? "Stop recording"
-                          : useWhisper
-                            ? "Start voice input (offline)"
-                            : "Start voice input"}
+                          : "Start voice input (TinyASR, on-device)"}
                   </p>
                 </TooltipContent>
               </Tooltip>
@@ -703,11 +725,6 @@ export function ChatInput({
         </div>
       </div>
 
-      <VoiceInputModal
-        isOpen={isVoiceModalOpen}
-        onClose={() => setIsVoiceModalOpen(false)}
-        onTranscription={handleVoiceTranscription}
-      />
     </>
   );
 }

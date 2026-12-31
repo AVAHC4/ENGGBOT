@@ -152,29 +152,6 @@ export function ChatInterface({ className, customHeader }: ChatInterfaceProps) {
   }, [isLoading]);
 
 
-
-  useEffect(() => {
-    if (typeof window === "undefined") return;
-
-    const hasWebSpeech = window.SpeechRecognition || (window as any).webkitSpeechRecognition;
-
-    if (hasWebSpeech) {
-      console.log("Web Speech API available - skipping Whisper preload");
-      return;
-    }
-
-
-    console.log("No Web Speech API - preloading Whisper for offline speech recognition");
-    const timer = setTimeout(() => {
-
-
-      console.log("Whisper preload disabled for debugging");
-    }, 3000);
-
-    return () => clearTimeout(timer);
-  }, []);
-
-
   const [isSidebarCollapsed, setIsSidebarCollapsed] = useState(false);
 
 
