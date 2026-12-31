@@ -23,7 +23,9 @@ function readCStr(ptr) {
   const bytes = mem();
   let end = ptr;
   while (bytes[end]) end++;
-  return decoder.decode(bytes.subarray(ptr, end));
+  // slice() copies out of SharedArrayBuffer when multi-threaded WASM is active;
+  // TextDecoder.decode() throws on views backed by a SharedArrayBuffer.
+  return decoder.decode(bytes.slice(ptr, end));
 }
 
 function parallelFor(n, task, ctx) {
