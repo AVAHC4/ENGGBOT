@@ -1,0 +1,10 @@
+const title = "Chat";
+let count = 1;
+const before = count;
+count = count + 1;
+const draft = { text: "Hi" };
+const alias = draft;
+alias.text = "Hello";
+console.log(title, before, count);
+console.log(draft.text, alias.text);
+console.log("1" + 1, 1 + 1);

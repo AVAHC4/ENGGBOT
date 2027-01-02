@@ -1,0 +1,295 @@
+[
+ {
+  "source": "MASTER_PROMPT.md#1520",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Opening ENGGBOT."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1521",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Loading the landing page."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1522",
+  "status": "drafted",
+  "verification": "source trace only",
+  "explanation": "execution-journeys/03-theme.md",
+  "name": "Changing the theme.",
+  "files": [
+   "client/src/App.tsx",
+   "client/src/components/ThemeToggle.tsx",
+   "client/src/lib/theme-animations.ts",
+   "client/src/index.css"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1523",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Signing up."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1524",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Logging in with email and password."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1525",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Logging in with Google."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1526",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "OTP verification."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1527",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Resetting a password."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1528",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Entering the AI workspace."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1529",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending a normal AI message."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1530",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending a thinking-mode message."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1531",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending an engineering-mode message."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1532",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Receiving a streaming response."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1533",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Switching AI providers on failure."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1534",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Automatically continuing a truncated response."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1535",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Uploading a PDF."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1536",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Uploading an image for OCR."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1537",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Saving a conversation."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1538",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Pinning a conversation."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1539",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Switching conversations."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1540",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Creating a project."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1541",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending a project-specific message."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1542",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Creating a team."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1543",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Inviting a member."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1544",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending a team message."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1545",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Receiving a real-time team message."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1546",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Changing profile settings."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1547",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Running Java code."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1548",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Running Python code."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1549",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Running C/C++ code."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1550",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Running JavaScript code."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1551",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Handling interactive compiler input."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1552",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Rendering a Python-generated plot."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1553",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Reusing cached Java bytecode."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1554",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Starting microphone recording."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1555",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Processing an audio frame."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1556",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Loading TinyASR language models."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1557",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Producing a live transcript."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1558",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending dictated text to the AI."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1559",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Building the application."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1560",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Serving a production request."
+ }
+]

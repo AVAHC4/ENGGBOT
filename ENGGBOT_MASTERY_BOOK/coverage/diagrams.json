@@ -1,0 +1,156 @@
+[
+ {
+  "source": "MASTER_PROMPT.md#1591",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Computer execution diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1592",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Memory diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1593",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Call stack diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1594",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Event loop diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1595",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Browser-server interaction diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1596",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "React component trees."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1597",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "State transition diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1598",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Architecture diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1599",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "API request-response diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1600",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Database ER diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1601",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "OAuth sequence diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1602",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "AI streaming diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1603",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "File processing pipelines."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1604",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Team chat event flows."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1605",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Java compilation pipelines."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1606",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Python execution pipelines."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1607",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Browser worker communication diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1608",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Shared memory diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1609",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "WebAssembly execution diagrams."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1610",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Digital audio sampling illustrations."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1611",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "TinyASR worker architecture."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1612",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Deployment diagrams."
+ }
+]

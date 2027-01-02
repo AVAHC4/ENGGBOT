@@ -1,0 +1,236 @@
+[
+ {
+  "source": "AI_UI/src/components/blocks/sidebar.tsx",
+  "line": 40,
+  "end": 47,
+  "name": "useSidebar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/form.tsx",
+  "line": 44,
+  "end": 65,
+  "name": "useFormField",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/context/avatar-context.tsx",
+  "line": 142,
+  "end": 146,
+  "name": "useAvatar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/context/background-context.tsx",
+  "line": 174,
+  "end": 178,
+  "name": "useBackground",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "line": 1003,
+  "end": 1009,
+  "name": "useChat",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/context/font-context.tsx",
+  "line": 165,
+  "end": 169,
+  "name": "useFont",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/context/language-context.tsx",
+  "line": 69,
+  "end": 75,
+  "name": "useLanguage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/hooks/use-auto-scroll.tsx",
+  "line": 14,
+  "end": 134,
+  "name": "useAutoScroll",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/hooks/use-mobile.tsx",
+  "line": 5,
+  "end": 19,
+  "name": "useIsMobile",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/hooks/use-toast.ts",
+  "line": 174,
+  "end": 192,
+  "name": "useToast",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/registry/new-york/hooks/use-toast.ts",
+  "line": 168,
+  "end": 186,
+  "name": "useToast",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/carousel.tsx",
+  "line": 35,
+  "end": 43,
+  "name": "useCarousel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/chart.tsx",
+  "line": 27,
+  "end": 35,
+  "name": "useChart",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/form.tsx",
+  "line": 45,
+  "end": 66,
+  "name": "useFormField",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 47,
+  "end": 54,
+  "name": "useSidebar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/use-mobile.tsx",
+  "line": 5,
+  "end": 19,
+  "name": "useIsMobile",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/use-toast.ts",
+  "line": 174,
+  "end": 192,
+  "name": "useToast",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/hooks/use-mobile.ts",
+  "line": 5,
+  "end": 19,
+  "name": "useIsMobile",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/hooks/use-toast.ts",
+  "line": 174,
+  "end": 192,
+  "name": "useToast",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/carousel.tsx",
+  "line": 33,
+  "end": 41,
+  "name": "useCarousel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/chart.tsx",
+  "line": 25,
+  "end": 33,
+  "name": "useChart",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/form.tsx",
+  "line": 42,
+  "end": 63,
+  "name": "useFormField",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/sidebar.tsx",
+  "line": 39,
+  "end": 46,
+  "name": "useSidebar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/contexts/ThemeProvider.tsx",
+  "line": 77,
+  "end": 83,
+  "name": "useTheme",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/hooks/use-mobile.tsx",
+  "line": 5,
+  "end": 19,
+  "name": "useIsMobile",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/hooks/use-toast.ts",
+  "line": 171,
+  "end": 189,
+  "name": "useToast",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ }
+]

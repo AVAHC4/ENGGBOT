@@ -1,0 +1,124 @@
+[
+  {
+    "file": "AI_UI/supabase/conversations_schema.sql",
+    "lines": 76,
+    "objects": [
+      "\"service",
+      "idx_conversation_messages_conv_id",
+      "idx_conversation_messages_timestamp",
+      "idx_conversations_pinned_updated",
+      "idx_conversations_project_id",
+      "idx_conversations_updated",
+      "idx_conversations_user_email",
+      "public.conversation_messages",
+      "public.conversations",
+      "update_conversation_timestamp",
+      "update_conversation_timestamp_trigger"
+    ],
+    "destructive_drops": 5
+  },
+  {
+    "file": "AI_UI/supabase/email_auth_migration.sql",
+    "lines": 16,
+    "objects": [
+      "idx_users_email",
+      "on"
+    ],
+    "destructive_drops": 0
+  },
+  {
+    "file": "AI_UI/supabase/migrations/20240101000000_create_profiles.sql",
+    "lines": 42,
+    "objects": [
+      "\"Public",
+      "\"Users",
+      "on_auth_user_created",
+      "profiles",
+      "public.handle_new_user"
+    ],
+    "destructive_drops": 0
+  },
+  {
+    "file": "AI_UI/supabase/migrations/20260725000000_add_conversation_pinning.sql",
+    "lines": 6,
+    "objects": [
+      "idx_conversations_pinned_updated"
+    ],
+    "destructive_drops": 0
+  },
+  {
+    "file": "AI_UI/supabase/projects_schema.sql",
+    "lines": 105,
+    "objects": [
+      "\"service",
+      "idx_project_conversation_messages_conv_id",
+      "idx_project_conversation_messages_timestamp",
+      "idx_project_conversations_project_id",
+      "idx_project_conversations_updated",
+      "idx_project_conversations_user_email",
+      "idx_projects_updated",
+      "idx_projects_user_email",
+      "public.project_conversation_messages",
+      "public.project_conversations",
+      "public.projects",
+      "update_project_conversation_timestamp",
+      "update_project_conversation_timestamp_trigger",
+      "update_project_timestamp",
+      "update_project_timestamp_trigger"
+    ],
+    "destructive_drops": 8
+  },
+  {
+    "file": "AI_UI/supabase/teams_schema.sql",
+    "lines": 182,
+    "objects": [
+      "\"service",
+      "IF",
+      "idx_messages_team_created",
+      "idx_team_invites_email",
+      "idx_team_invites_team",
+      "idx_team_members_email",
+      "public.messages",
+      "public.team_invites",
+      "public.team_members",
+      "public.teams"
+    ],
+    "destructive_drops": 5
+  },
+  {
+    "file": "AI_UI/supabase/user_settings_schema.sql",
+    "lines": 48,
+    "objects": [
+      "\"service",
+      "idx_user_settings_email",
+      "public.user_settings"
+    ],
+    "destructive_drops": 2
+  },
+  {
+    "file": "create-team-tables.sql",
+    "lines": 207,
+    "objects": [
+      "\"Team",
+      "\"Users",
+      "create_invitation_notification",
+      "create_invitation_notification_trigger",
+      "handle_invitation_response",
+      "handle_invitation_response_trigger",
+      "idx_team_invitations_invitee_email",
+      "idx_team_invitations_status",
+      "idx_team_invitations_team_id",
+      "idx_team_members_team_id",
+      "idx_team_members_user_id",
+      "idx_team_notifications_read",
+      "idx_team_notifications_user_id",
+      "team_invitations",
+      "team_members",
+      "team_notifications",
+      "teams",
+      "update_teams_updated_at",
+      "update_updated_at_column"
+    ],
+    "destructive_drops": 0
+  }
+]

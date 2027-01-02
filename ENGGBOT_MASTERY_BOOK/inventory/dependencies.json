@@ -1,0 +1,2839 @@
+[
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@hookform/resolvers",
+    "declared_version": "^3.9.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 5,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@jridgewell/trace-mapping",
+    "declared_version": "^0.3.25",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@neondatabase/serverless",
+    "declared_version": "^0.10.4",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-accordion",
+    "declared_version": "^1.2.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/accordion.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-alert-dialog",
+    "declared_version": "^1.1.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/alert-dialog.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-aspect-ratio",
+    "declared_version": "^1.1.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/aspect-ratio.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-avatar",
+    "declared_version": "^1.1.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/avatar.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-checkbox",
+    "declared_version": "^1.1.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/checkbox.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-collapsible",
+    "declared_version": "^1.1.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/collapsible.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-context-menu",
+    "declared_version": "^2.2.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/context-menu.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-dialog",
+    "declared_version": "^1.1.2",
+    "direct_import_count_in_scope": 3,
+    "direct_import_count_any_scope": 5,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/command.tsx",
+      "client/src/components/ui/dialog.tsx",
+      "client/src/components/ui/sheet.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-dropdown-menu",
+    "declared_version": "^2.1.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 3,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/dropdown-menu.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-hover-card",
+    "declared_version": "^1.1.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/hover-card.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-label",
+    "declared_version": "^2.1.0",
+    "direct_import_count_in_scope": 2,
+    "direct_import_count_any_scope": 4,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/form.tsx",
+      "client/src/components/ui/label.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-menubar",
+    "declared_version": "^1.1.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/menubar.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-navigation-menu",
+    "declared_version": "^1.2.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/navigation-menu.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-popover",
+    "declared_version": "^1.1.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/popover.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-progress",
+    "declared_version": "^1.1.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/progress.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-radio-group",
+    "declared_version": "^1.2.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/radio-group.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-scroll-area",
+    "declared_version": "^1.2.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/scroll-area.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-select",
+    "declared_version": "^2.1.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/select.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-separator",
+    "declared_version": "^1.1.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/separator.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-slider",
+    "declared_version": "^1.2.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/slider.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-slot",
+    "declared_version": "^1.1.0",
+    "direct_import_count_in_scope": 4,
+    "direct_import_count_any_scope": 7,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/breadcrumb.tsx",
+      "client/src/components/ui/button.tsx",
+      "client/src/components/ui/form.tsx",
+      "client/src/components/ui/sidebar.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-switch",
+    "declared_version": "^1.1.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/switch.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-tabs",
+    "declared_version": "^1.1.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/tabs.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-toast",
+    "declared_version": "^1.2.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/toast.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-toggle",
+    "declared_version": "^1.1.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/toggle.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-toggle-group",
+    "declared_version": "^1.1.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/toggle-group.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@radix-ui/react-tooltip",
+    "declared_version": "^1.1.3",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/tooltip.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@supabase/auth-helpers-nextjs",
+    "declared_version": "^0.10.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@supabase/supabase-js",
+    "declared_version": "^2.39.8",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 7,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "setup-team-db.js"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@tanstack/react-query",
+    "declared_version": "^5.60.5",
+    "direct_import_count_in_scope": 4,
+    "direct_import_count_any_scope": 4,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/App.tsx",
+      "client/src/components/UserProfile.tsx",
+      "client/src/lib/queryClient.ts",
+      "client/src/pages/chat-dashboard.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@types/cors",
+    "declared_version": "^2.8.17",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@types/file-saver",
+    "declared_version": "^2.0.7",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@types/multer",
+    "declared_version": "^1.4.12",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@types/passport-google-oauth20",
+    "declared_version": "^2.0.16",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@types/pdfmake",
+    "declared_version": "^0.2.11",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "@types/uuid",
+    "declared_version": "^10.0.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "axios",
+    "declared_version": "^1.9.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "server/routes.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "blob-stream",
+    "declared_version": "^0.1.3",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "shared/services/document-service.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "class-variance-authority",
+    "declared_version": "^0.7.0",
+    "direct_import_count_in_scope": 10,
+    "direct_import_count_any_scope": 15,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/alert.tsx",
+      "client/src/components/ui/badge.tsx",
+      "client/src/components/ui/button.tsx",
+      "client/src/components/ui/label.tsx",
+      "client/src/components/ui/navigation-menu.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "clsx",
+    "declared_version": "^2.1.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/lib/utils.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "cmdk",
+    "declared_version": "^1.0.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/command.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "connect-pg-simple",
+    "declared_version": "^10.0.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "cors",
+    "declared_version": "^2.8.5",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "date-fns",
+    "declared_version": "^3.6.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 4,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "docx",
+    "declared_version": "^9.5.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "shared/services/document-service.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "dotenv",
+    "declared_version": "^16.6.1",
+    "direct_import_count_in_scope": 3,
+    "direct_import_count_any_scope": 4,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "server/index.ts",
+      "server/routes.ts",
+      "test-riva.js"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "drizzle-orm",
+    "declared_version": "^0.39.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "shared/schema.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "drizzle-zod",
+    "declared_version": "^0.7.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "shared/schema.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "embla-carousel-react",
+    "declared_version": "^8.3.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/carousel.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "express",
+    "declared_version": "^4.21.2",
+    "direct_import_count_in_scope": 3,
+    "direct_import_count_any_scope": 10,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "server/index.ts",
+      "server/routes.ts",
+      "server/vite.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "express-session",
+    "declared_version": "^1.18.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "file-saver",
+    "declared_version": "^2.0.5",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "shared/services/document-service.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "firebase",
+    "declared_version": "^11.4.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "framer-motion",
+    "declared_version": "^11.18.2",
+    "direct_import_count_in_scope": 11,
+    "direct_import_count_any_scope": 15,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "background-paths.tsx",
+      "beams-background.tsx",
+      "client/src/components/background-paths.tsx",
+      "client/src/components/beams-background.tsx",
+      "client/src/components/content-section.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "input-otp",
+    "declared_version": "^1.4.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/input-otp.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "jspdf",
+    "declared_version": "^3.0.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "katex",
+    "declared_version": "^0.16.22",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "localforage",
+    "declared_version": "^1.10.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "lucide-react",
+    "declared_version": "^0.453.0",
+    "direct_import_count_in_scope": 34,
+    "direct_import_count_any_scope": 72,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "ai-chat.tsx",
+      "attached_assets/content-3.tsx",
+      "attached_assets/features-8.tsx",
+      "attached_assets/hero-section.tsx",
+      "attached_assets/hero5-header.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "match-sorter",
+    "declared_version": "^6.3.4",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "memorystore",
+    "declared_version": "^1.6.7",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "mic-recorder-to-mp3",
+    "declared_version": "^2.2.2",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "multer",
+    "declared_version": "^1.4.5-lts.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "server/routes.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "node-fetch",
+    "declared_version": "^3.3.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 3,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "create-function.js"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "passport",
+    "declared_version": "^0.7.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "passport-google-oauth20",
+    "declared_version": "^2.0.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "passport-local",
+    "declared_version": "^1.0.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "pdfkit",
+    "declared_version": "^0.17.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "shared/services/document-service.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "pdfmake",
+    "declared_version": "^0.2.20",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "react",
+    "declared_version": "^18.2.0",
+    "direct_import_count_in_scope": 75,
+    "direct_import_count_any_scope": 171,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "ai-chat.tsx",
+      "attached_assets/animated-group.tsx",
+      "attached_assets/hero5-header.tsx",
+      "attached_assets/text-effect.tsx",
+      "background-paths.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "react-day-picker",
+    "declared_version": "^8.10.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/calendar.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "react-dom",
+    "declared_version": "^18.2.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/main.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "react-google-button",
+    "declared_version": "^0.7.2",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "react-hook-form",
+    "declared_version": "^7.53.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 7,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/form.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "react-icons",
+    "declared_version": "^5.2.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "react-katex",
+    "declared_version": "^3.1.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "react-markdown",
+    "declared_version": "^10.1.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "ai-chat.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "react-query",
+    "declared_version": "^3.39.3",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "react-resizable-panels",
+    "declared_version": "^2.1.4",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/resizable.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "react-router-dom",
+    "declared_version": "^6.22.3",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "recharts",
+    "declared_version": "^2.13.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/chart.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "recorder-js",
+    "declared_version": "^1.0.7",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "rehype-katex",
+    "declared_version": "^7.0.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "remark-gfm",
+    "declared_version": "^4.0.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "ai-chat.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "remark-math",
+    "declared_version": "^6.0.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "sonner",
+    "declared_version": "^2.0.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "sort-by",
+    "declared_version": "^0.0.2",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "tailwind-merge",
+    "declared_version": "^2.5.4",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 3,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/lib/utils.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "tailwindcss-animate",
+    "declared_version": "^1.0.7",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "tailwind.config.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "uuid",
+    "declared_version": "^11.1.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "vaul",
+    "declared_version": "^1.1.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/components/ui/drawer.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "wouter",
+    "declared_version": "^3.3.5",
+    "direct_import_count_in_scope": 8,
+    "direct_import_count_any_scope": 8,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "client/src/App.tsx",
+      "client/src/components/UserProfile.tsx",
+      "client/src/components/footer.tsx",
+      "client/src/components/hero-section.tsx",
+      "client/src/components/hero5-header.tsx"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "ws",
+    "declared_version": "^8.18.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "zod",
+    "declared_version": "^3.23.8",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 6,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "shared/schema.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "zod-validation-error",
+    "declared_version": "^3.4.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "dependencies",
+    "name": "zustand",
+    "declared_version": "^4.5.2",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@tailwindcss/typography",
+    "declared_version": "^0.5.15",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "tailwind.config.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@types/connect-pg-simple",
+    "declared_version": "^7.0.3",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@types/dotenv",
+    "declared_version": "^6.1.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@types/express",
+    "declared_version": "4.17.21",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@types/express-session",
+    "declared_version": "^1.18.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@types/next",
+    "declared_version": "^8.0.7",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@types/node",
+    "declared_version": "20.16.11",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@types/passport",
+    "declared_version": "^1.0.17",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@types/passport-local",
+    "declared_version": "^1.0.38",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@types/pdf-parse",
+    "declared_version": "^1.1.5",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@types/react",
+    "declared_version": "^18.3.11",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@types/react-dom",
+    "declared_version": "^18.3.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@types/ws",
+    "declared_version": "^8.5.13",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "@vitejs/plugin-react",
+    "declared_version": "^4.3.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "vite.config.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "autoprefixer",
+    "declared_version": "^10.4.20",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "concurrently",
+    "declared_version": "^8.2.2",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "netlify-cli",
+    "declared_version": "^21.5.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "postcss",
+    "declared_version": "^8.4.47",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "tailwindcss",
+    "declared_version": "^3.4.14",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "tailwind.config.ts"
+    ]
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "ts-node",
+    "declared_version": "^10.9.2",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "tsx",
+    "declared_version": "^4.19.3",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "typescript",
+    "declared_version": "5.6.3",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "vercel",
+    "declared_version": "^42.1.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "package.json",
+    "scope": "root",
+    "section": "devDependencies",
+    "name": "vite",
+    "declared_version": "^5.4.14",
+    "direct_import_count_in_scope": 2,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "server/vite.ts",
+      "vite.config.ts"
+    ]
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "@supabase/supabase-js",
+    "declared_version": "^2.39.8",
+    "direct_import_count_in_scope": 3,
+    "direct_import_count_any_scope": 7,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "api/api-auth.js",
+      "api/api-main.js",
+      "api/lib/supabase.ts"
+    ]
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "@types/bcrypt",
+    "declared_version": "^6.0.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "@types/bcryptjs",
+    "declared_version": "^2.4.6",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "bcrypt",
+    "declared_version": "^6.0.0",
+    "direct_import_count_in_scope": 2,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "api/auth/email.ts",
+      "api/auth/password.ts"
+    ]
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "bcryptjs",
+    "declared_version": "^3.0.2",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 3,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "cors",
+    "declared_version": "^2.8.5",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "api/index.ts"
+    ]
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "dotenv",
+    "declared_version": "^16.4.7",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 4,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "api/index.ts"
+    ]
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "express",
+    "declared_version": "^4.18.3",
+    "direct_import_count_in_scope": 7,
+    "direct_import_count_any_scope": 10,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "api/auth/email.ts",
+      "api/auth/google.ts",
+      "api/auth/password.ts",
+      "api/auth/status.ts",
+      "api/auth/test.ts"
+    ]
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "express-session",
+    "declared_version": "^1.18.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "api/index.ts"
+    ]
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "multer",
+    "declared_version": "^1.4.5-lts.2",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "passport",
+    "declared_version": "^0.7.0",
+    "direct_import_count_in_scope": 2,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "api/auth/google.ts",
+      "api/index.ts"
+    ]
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "passport-google-oauth20",
+    "declared_version": "^2.0.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "api/auth/google.ts"
+    ]
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "dependencies",
+    "name": "pdf-parse",
+    "declared_version": "^1.1.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "devDependencies",
+    "name": "@types/cors",
+    "declared_version": "^2.8.17",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "devDependencies",
+    "name": "@types/dotenv",
+    "declared_version": "^6.1.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "devDependencies",
+    "name": "@types/express",
+    "declared_version": "^4.17.21",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "devDependencies",
+    "name": "@types/express-session",
+    "declared_version": "^1.17.10",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "devDependencies",
+    "name": "@types/multer",
+    "declared_version": "^1.4.12",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "devDependencies",
+    "name": "@types/node",
+    "declared_version": "^22.13.10",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "devDependencies",
+    "name": "@types/passport",
+    "declared_version": "^1.0.16",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "devDependencies",
+    "name": "@types/passport-google-oauth20",
+    "declared_version": "^2.0.15",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "devDependencies",
+    "name": "nodemon",
+    "declared_version": "^3.1.10",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "devDependencies",
+    "name": "ts-node",
+    "declared_version": "^10.9.2",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "api/package.json",
+    "scope": "api",
+    "section": "devDependencies",
+    "name": "typescript",
+    "declared_version": "^5.8.2",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@hookform/resolvers",
+    "declared_version": "^5.2.1",
+    "direct_import_count_in_scope": 5,
+    "direct_import_count_any_scope": 5,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/examples/forms/account/account-form.tsx",
+      "AI_UI/src/app/examples/forms/appearance/appearance-form.tsx",
+      "AI_UI/src/app/examples/forms/display/display-form.tsx",
+      "AI_UI/src/app/examples/forms/notifications/notifications-form.tsx",
+      "AI_UI/src/app/examples/forms/profile-form.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@langchain/core",
+    "declared_version": "^0.3.56",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@langchain/openai",
+    "declared_version": "^0.5.10",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@monaco-editor/react",
+    "declared_version": "^4.7.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/client-code-editor.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-alert-dialog",
+    "declared_version": "^1.1.13",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/alert-dialog.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-avatar",
+    "declared_version": "^1.1.7",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/avatar.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-checkbox",
+    "declared_version": "^1.2.3",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/checkbox.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-dialog",
+    "declared_version": "^1.1.13",
+    "direct_import_count_in_scope": 2,
+    "direct_import_count_any_scope": 5,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/dialog.tsx",
+      "AI_UI/src/components/ui/sheet.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-dropdown-menu",
+    "declared_version": "^2.1.12",
+    "direct_import_count_in_scope": 2,
+    "direct_import_count_any_scope": 3,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+      "AI_UI/src/components/ui/dropdown-menu.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-label",
+    "declared_version": "^2.1.7",
+    "direct_import_count_in_scope": 2,
+    "direct_import_count_any_scope": 4,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/form.tsx",
+      "AI_UI/src/components/ui/label.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-popover",
+    "declared_version": "^1.1.13",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/popover.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-radio-group",
+    "declared_version": "^1.3.4",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/radio-group.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-scroll-area",
+    "declared_version": "^1.2.6",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/scroll-area.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-select",
+    "declared_version": "^2.2.5",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/select.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-separator",
+    "declared_version": "^1.1.7",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/separator.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-slider",
+    "declared_version": "^1.2.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/slider.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-slot",
+    "declared_version": "^1.2.3",
+    "direct_import_count_in_scope": 3,
+    "direct_import_count_any_scope": 7,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/blocks/sidebar.tsx",
+      "AI_UI/src/components/ui/button.tsx",
+      "AI_UI/src/components/ui/form.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-switch",
+    "declared_version": "^1.2.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/switch.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-tabs",
+    "declared_version": "^1.1.11",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/tabs.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-toast",
+    "declared_version": "^1.2.4",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/toast.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@radix-ui/react-tooltip",
+    "declared_version": "^1.2.4",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/tooltip.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@supabase/auth-helpers-nextjs",
+    "declared_version": "^0.10.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@supabase/ssr",
+    "declared_version": "^0.6.1",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@supabase/supabase-js",
+    "declared_version": "^2.49.4",
+    "direct_import_count_in_scope": 3,
+    "direct_import_count_any_scope": 7,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/lib/supabase-admin.ts",
+      "AI_UI/src/lib/supabase-client.ts",
+      "AI_UI/src/lib/supabase.ts"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@types/prismjs",
+    "declared_version": "^1.26.5",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@types/react-katex",
+    "declared_version": "^3.0.4",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@types/react-syntax-highlighter",
+    "declared_version": "^15.5.13",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@vercel/analytics",
+    "declared_version": "^1.5.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/layout.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "@xenova/transformers",
+    "declared_version": "^2.17.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/lib/whisper-preloader.ts"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "ai",
+    "declared_version": "^4.3.15",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "bcryptjs",
+    "declared_version": "^3.0.3",
+    "direct_import_count_in_scope": 3,
+    "direct_import_count_any_scope": 3,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/api/auth/login-password/route.ts",
+      "AI_UI/src/app/api/auth/otp/verify/route.ts",
+      "AI_UI/src/app/api/auth/reset-password/route.ts"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "class-variance-authority",
+    "declared_version": "^0.7.1",
+    "direct_import_count_in_scope": 5,
+    "direct_import_count_any_scope": 15,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/blocks/sidebar.tsx",
+      "AI_UI/src/components/ui/badge.tsx",
+      "AI_UI/src/components/ui/button.tsx",
+      "AI_UI/src/components/ui/sheet.tsx",
+      "AI_UI/src/components/ui/toast.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "clsx",
+    "declared_version": "^2.1.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/lib/utils.ts"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "cmdk",
+    "declared_version": "^1.1.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/command.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "date-fns",
+    "declared_version": "^3.6.0",
+    "direct_import_count_in_scope": 4,
+    "direct_import_count_any_scope": 4,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/examples/forms/account/account-form.tsx",
+      "AI_UI/src/app/project/[projectId]/client-page.tsx",
+      "AI_UI/src/components/conversation-sidebar.tsx",
+      "AI_UI/src/components/layout/app-sidebar.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "framer-motion",
+    "declared_version": "^12.23.9",
+    "direct_import_count_in_scope": 4,
+    "direct_import_count_any_scope": 15,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/ai-text-loading.tsx",
+      "AI_UI/src/components/ui/avatar-group.tsx",
+      "AI_UI/src/components/ui/scroll-progress.tsx",
+      "AI_UI/src/components/ui/text-generate-effect.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "geist",
+    "declared_version": "^1.4.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/layout.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "katex",
+    "declared_version": "^0.16.22",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "lucide-react",
+    "declared_version": "^0.503.0",
+    "direct_import_count_in_scope": 38,
+    "direct_import_count_any_scope": 72,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/examples/forms/account/account-form.tsx",
+      "AI_UI/src/app/examples/forms/account/page.tsx",
+      "AI_UI/src/app/examples/forms/appearance/appearance-form.tsx",
+      "AI_UI/src/app/project/[projectId]/client-page.tsx",
+      "AI_UI/src/components/blocks/sidebar.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "mammoth",
+    "declared_version": "^1.10.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/api/files/process/route.ts"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "mic-recorder-to-mp3",
+    "declared_version": "^2.2.2",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "motion",
+    "declared_version": "^12.23.9",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "next",
+    "declared_version": "14.2.4",
+    "direct_import_count_in_scope": 56,
+    "direct_import_count_any_scope": 59,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/api/auth/google/callback/route.ts",
+      "AI_UI/src/app/api/auth/google/route.ts",
+      "AI_UI/src/app/api/auth/login-password/route.ts",
+      "AI_UI/src/app/api/auth/otp/send/route.ts",
+      "AI_UI/src/app/api/auth/otp/verify/route.ts"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "next-themes",
+    "declared_version": "^0.4.6",
+    "direct_import_count_in_scope": 6,
+    "direct_import_count_any_scope": 6,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/examples/forms/appearance/appearance-form.tsx",
+      "AI_UI/src/components/background/background-renderer.tsx",
+      "AI_UI/src/components/compiler.tsx",
+      "AI_UI/src/components/ui/theme-switch.tsx",
+      "AI_UI/src/components/ui/theme-toggle.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "pdf-parse",
+    "declared_version": "^1.1.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/api/files/process/route.ts"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "plotly.js-dist-min",
+    "declared_version": "^3.3.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "prismjs",
+    "declared_version": "^1.30.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/code-editor.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "react",
+    "declared_version": "^18",
+    "direct_import_count_in_scope": 96,
+    "direct_import_count_any_scope": 171,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/AI_UI/page.tsx",
+      "AI_UI/src/app/examples/forms/account/account-form.tsx",
+      "AI_UI/src/app/examples/forms/account/page.tsx",
+      "AI_UI/src/app/examples/forms/appearance/appearance-form.tsx",
+      "AI_UI/src/app/examples/forms/display/display-form.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "react-aria-components",
+    "declared_version": "^1.14.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/loader.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "react-day-picker",
+    "declared_version": "^9.1.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/calendar.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "react-dom",
+    "declared_version": "^18",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "react-hook-form",
+    "declared_version": "^7.61.1",
+    "direct_import_count_in_scope": 6,
+    "direct_import_count_any_scope": 7,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/examples/forms/account/account-form.tsx",
+      "AI_UI/src/app/examples/forms/appearance/appearance-form.tsx",
+      "AI_UI/src/app/examples/forms/display/display-form.tsx",
+      "AI_UI/src/app/examples/forms/notifications/notifications-form.tsx",
+      "AI_UI/src/app/examples/forms/profile-form.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "react-katex",
+    "declared_version": "^3.1.0",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "react-markdown",
+    "declared_version": "^10.1.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/chat-message.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "react-plotly.js",
+    "declared_version": "^2.6.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/compiler.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "react-syntax-highlighter",
+    "declared_version": "^15.6.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/chat-message.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "rehype-katex",
+    "declared_version": "^7.0.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/chat-message.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "remark-gfm",
+    "declared_version": "^4.0.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 2,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/chat-message.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "remark-math",
+    "declared_version": "^6.0.0",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/chat-message.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "shadcn-ui",
+    "declared_version": "^0.9.5",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "sonner",
+    "declared_version": "^2.0.6",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/toaster.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "tailwind-merge",
+    "declared_version": "^3.2.0",
+    "direct_import_count_in_scope": 2,
+    "direct_import_count_any_scope": 3,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/loader.tsx",
+      "AI_UI/src/lib/utils.ts"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "tailwind-variants",
+    "declared_version": "^3.2.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/ui/loader.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "tesseract.js",
+    "declared_version": "^6.0.1",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/api/files/process/route.ts"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "xlsx",
+    "declared_version": "^0.18.5",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/api/files/process/route.ts"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "dependencies",
+    "name": "zod",
+    "declared_version": "^3.25.76",
+    "direct_import_count_in_scope": 5,
+    "direct_import_count_any_scope": 6,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/app/examples/forms/account/account-form.tsx",
+      "AI_UI/src/app/examples/forms/appearance/appearance-form.tsx",
+      "AI_UI/src/app/examples/forms/display/display-form.tsx",
+      "AI_UI/src/app/examples/forms/notifications/notifications-form.tsx",
+      "AI_UI/src/app/examples/forms/profile-form.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "@eslint/eslintrc",
+    "declared_version": "^3",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/eslint.config.mjs"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "@tailwindcss/postcss",
+    "declared_version": "^4",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "@types/bcryptjs",
+    "declared_version": "^2.4.6",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "@types/blob-stream",
+    "declared_version": "^0.1.33",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "@types/node",
+    "declared_version": "^20",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "@types/react",
+    "declared_version": "^18",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "@types/react-dom",
+    "declared_version": "^18",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "type_definition",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "eslint",
+    "declared_version": "^8",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "eslint-config-next",
+    "declared_version": "14.2.4",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "ignore-loader",
+    "declared_version": "^0.1.2",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "monaco-editor",
+    "declared_version": "^0.52.2",
+    "direct_import_count_in_scope": 1,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_in_scope",
+    "sample_files": [
+      "AI_UI/src/components/client-code-editor.tsx"
+    ]
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "tailwindcss",
+    "declared_version": "^4",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 1,
+    "usage_hint": "imported_other_scope",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "tw-animate-css",
+    "declared_version": "^1.2.8",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  },
+  {
+    "manifest": "AI_UI/package.json",
+    "scope": "AI_UI",
+    "section": "devDependencies",
+    "name": "typescript",
+    "declared_version": "^5",
+    "direct_import_count_in_scope": 0,
+    "direct_import_count_any_scope": 0,
+    "usage_hint": "not_directly_imported_verify",
+    "sample_files": []
+  }
+]

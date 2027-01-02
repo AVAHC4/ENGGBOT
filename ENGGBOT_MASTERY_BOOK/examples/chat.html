@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Practice chat</title>
+  <style>
+    body { font: 1rem/1.5 system-ui, sans-serif; color: #18324a; }
+    main { max-width: 40rem; margin: 2rem auto; padding: 1rem; }
+    ol { padding-left: 1.5rem; overflow-wrap: anywhere; }
+    .actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    input { flex: 1; min-width: 8rem; }
+    button, input { font: inherit; padding: 0.5rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Practice chat</h1>
+    <p>Replies are simulated. Reloading clears this conversation.</p>
+    <ol id="history" aria-live="polite"></ol>
+    <form id="composer">
+      <label for="draft">Your question</label>
+      <div class="actions">
+        <input id="draft" required>
+        <button id="send" type="submit">Send</button>
+        <button id="stop" type="button" disabled>Stop</button>
+      </div>
+    </form>
+    <p id="status" role="status">Ready</p>
+  </main>
+  <script>
+    const form = document.getElementById("composer");
+    const draft = document.getElementById("draft");
+    const historyList = document.getElementById("history");
+    const send = document.getElementById("send");
+    const stop = document.getElementById("stop");
+    const status = document.getElementById("status");
+    let active = null;
+
+    function addLine(text) {
+      const item = document.createElement("li");
+      item.textContent = text;
+      historyList.appendChild(item);
+      return item;
+    }
+
+    function finish(message) {
+      active = null;
+      send.disabled = false;
+      stop.disabled = true;
+      status.textContent = message;
+      draft.focus();
+    }
+
+    form.addEventListener("submit", event => {
+      event.preventDefault();
+      const text = draft.value.trim();
+      if (!text || active !== null) return;
+      addLine("You: " + text);
+      draft.value = "";
+      const reply = addLine("Practice: ");
+      send.disabled = true;
+      stop.disabled = false;
+      status.textContent = "Replying";
+      const pieces = ["I read ", "your question."];
+      let index = 0;
+      function deliver() {
+        reply.textContent += pieces[index];
+        index++;
+        if (index < pieces.length) {
+          active = setTimeout(deliver, 700);
+        } else {
+          finish("Ready");
+        }
+      }
+      active = setTimeout(deliver, 700);
+    });
+
+    stop.addEventListener("click", () => {
+      if (active === null) return;
+      clearTimeout(active);
+      finish("Stopped");
+    });
+  </script>
+</body>
+</html>

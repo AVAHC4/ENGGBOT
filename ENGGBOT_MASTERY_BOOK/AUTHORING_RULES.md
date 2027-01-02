@@ -1,0 +1,3 @@
+# Writing contract
+
+Use MASTER_PROMPT.md §§5, 10–11 and 21.5–10 as checklists. Start with a problem the reader can predict on paper. Describe the everyday model and identify where it breaks. Introduce one operation at a time, then read the real excerpt aloud. Trace intermediate values, ownership and failure. Give a guided and independent problem with separate answers. Explain every new symbol or explicitly delimit a preview. Credit source evidence separately from inference, educational models and recommendations. Use only invented inputs. Save an outline before drafting and update progress after review.

@@ -1,0 +1,9917 @@
+[
+ {
+  "source": "MASTER_PROMPT.md#280",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.01.md",
+  "name": "What computers are",
+  "chapter": "00.01",
+  "requires": [],
+  "examples": [
+   [
+    "client/src/components/ThemeToggle.tsx",
+    48,
+    48
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#281",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.01.md",
+  "name": "Hardware versus software",
+  "chapter": "00.01",
+  "requires": [],
+  "examples": [
+   [
+    "client/src/components/ThemeToggle.tsx",
+    48,
+    48
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#282",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.01.md",
+  "name": "CPU, RAM, storage and memory",
+  "chapter": "00.01",
+  "requires": [],
+  "examples": [
+   [
+    "client/src/components/ThemeToggle.tsx",
+    48,
+    48
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#283",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.02.md",
+  "name": "Binary numbers, bits and bytes",
+  "chapter": "00.02",
+  "requires": [
+   "00.01"
+  ],
+  "examples": [
+   [
+    "client/src/components/ThemeToggle.tsx",
+    44,
+    44
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#284",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.03.md",
+  "name": "How text and data are represented",
+  "chapter": "00.03",
+  "requires": [
+   "00.02"
+  ],
+  "examples": [
+   [
+    "client/index.html",
+    5,
+    5
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    80,
+    81
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    124,
+    126
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#285",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.04.md",
+  "name": "Instructions and program execution",
+  "chapter": "00.04",
+  "requires": [
+   "00.03"
+  ],
+  "examples": [
+   [
+    "AI_UI/test.java",
+    1,
+    5
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#286",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.04.md",
+  "name": "Source code and machine code",
+  "chapter": "00.04",
+  "requires": [
+   "00.03"
+  ],
+  "examples": [
+   [
+    "AI_UI/test.java",
+    1,
+    5
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#287",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.04.md",
+  "name": "Compilers, interpreters and runtimes",
+  "chapter": "00.04",
+  "requires": [
+   "00.03"
+  ],
+  "examples": [
+   [
+    "AI_UI/test.java",
+    1,
+    5
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#288",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.05.md",
+  "name": "Operating systems",
+  "chapter": "00.05",
+  "requires": [
+   "00.04"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    42,
+    42
+   ],
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    408,
+    410
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#289",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.05.md",
+  "name": "Processes and threads",
+  "chapter": "00.05",
+  "requires": [
+   "00.04"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    42,
+    42
+   ],
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    408,
+    410
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#290",
+  "status": "verified",
+  "verification": "reviews/paths.md",
+  "explanation": "volumes/00-computer-foundations/00.06.md",
+  "name": "Files, folders and directories",
+  "chapter": "00.06",
+  "requires": [
+   "00.05"
+  ],
+  "examples": [
+   [
+    "client/index.html",
+    152,
+    152
+   ],
+   [
+    "vite.config.ts",
+    11,
+    11
+   ],
+   [
+    "client/src/main.tsx",
+    1,
+    4
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#291",
+  "status": "verified",
+  "verification": "reviews/paths.md",
+  "explanation": "volumes/00-computer-foundations/00.06.md",
+  "name": "Relative and absolute paths",
+  "chapter": "00.06",
+  "requires": [
+   "00.05"
+  ],
+  "examples": [
+   [
+    "client/index.html",
+    152,
+    152
+   ],
+   [
+    "vite.config.ts",
+    11,
+    11
+   ],
+   [
+    "client/src/main.tsx",
+    1,
+    4
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#292",
+  "status": "verified",
+  "verification": "reviews/paths.md",
+  "explanation": "volumes/00-computer-foundations/00.06.md",
+  "name": "File extensions",
+  "chapter": "00.06",
+  "requires": [
+   "00.05"
+  ],
+  "examples": [
+   [
+    "client/index.html",
+    152,
+    152
+   ],
+   [
+    "vite.config.ts",
+    11,
+    11
+   ],
+   [
+    "client/src/main.tsx",
+    1,
+    4
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#293",
+  "status": "verified",
+  "verification": "reviews/paths.md",
+  "explanation": "volumes/00-computer-foundations/00.07.md",
+  "name": "Text editors and IDEs",
+  "chapter": "00.07",
+  "requires": [
+   "00.06"
+  ],
+  "examples": [
+   [
+    "client/src/App.tsx",
+    6,
+    6
+   ],
+   [
+    "vite.config.ts",
+    6,
+    7
+   ],
+   [
+    "vite.config.ts",
+    20,
+    21
+   ],
+   [
+    "client/src/pages/home.tsx",
+    15,
+    15
+   ],
+   [
+    "client/src/App.tsx",
+    84,
+    84
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#294",
+  "status": "verified",
+  "verification": "reviews/paths.md",
+  "explanation": "volumes/00-computer-foundations/00.07.md",
+  "name": "Antigravity and AI coding tools",
+  "chapter": "00.07",
+  "requires": [
+   "00.06"
+  ],
+  "examples": [
+   [
+    "client/src/App.tsx",
+    6,
+    6
+   ],
+   [
+    "vite.config.ts",
+    6,
+    7
+   ],
+   [
+    "vite.config.ts",
+    20,
+    21
+   ],
+   [
+    "client/src/pages/home.tsx",
+    15,
+    15
+   ],
+   [
+    "client/src/App.tsx",
+    84,
+    84
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#295",
+  "status": "verified",
+  "verification": "reviews/shell.md",
+  "explanation": "volumes/00-computer-foundations/00.08.md",
+  "name": "Terminal and command-line interfaces",
+  "chapter": "00.08",
+  "requires": [
+   "00.07"
+  ],
+  "examples": [
+   [
+    "AI_UI/scripts/build-java-runner.sh",
+    4,
+    6
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#296",
+  "status": "verified",
+  "verification": "reviews/shell.md",
+  "explanation": "volumes/00-computer-foundations/00.08.md",
+  "name": "Basic Bash and shell commands",
+  "chapter": "00.08",
+  "requires": [
+   "00.07"
+  ],
+  "examples": [
+   [
+    "AI_UI/scripts/build-java-runner.sh",
+    4,
+    6
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#297",
+  "status": "verified",
+  "verification": "reviews/environment.md",
+  "explanation": "volumes/00-computer-foundations/00.09.md",
+  "name": "Environment variables",
+  "chapter": "00.09",
+  "requires": [
+   "00.08"
+  ],
+  "examples": [
+   [
+    "api/index.ts",
+    226,
+    227
+   ],
+   [
+    "client/src/App.tsx",
+    39,
+    39
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#298",
+  "status": "verified",
+  "verification": "reviews/history.md",
+  "explanation": "volumes/00-computer-foundations/00.10.md",
+  "name": "Git and GitHub",
+  "chapter": "00.10",
+  "requires": [
+   "00.09"
+  ],
+  "examples": [
+   [
+    ".gitignore",
+    12,
+    15
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#299",
+  "status": "verified",
+  "verification": "reviews/history.md",
+  "explanation": "volumes/00-computer-foundations/00.10.md",
+  "name": "Repositories, commits, branches and diffs",
+  "chapter": "00.10",
+  "requires": [
+   "00.09"
+  ],
+  "examples": [
+   [
+    ".gitignore",
+    12,
+    15
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#300",
+  "status": "verified",
+  "verification": "reviews/packages.md",
+  "explanation": "volumes/00-computer-foundations/00.11.md",
+  "name": "Packages and package managers",
+  "chapter": "00.11",
+  "requires": [
+   "00.10"
+  ],
+  "examples": [
+   [
+    "package.json",
+    140,
+    140
+   ],
+   [
+    "package-lock.json",
+    27910,
+    27911
+   ],
+   [
+    "AI_UI/package.json",
+    94,
+    94
+   ],
+   [
+    "AI_UI/package-lock.json",
+    15234,
+    15235
+   ],
+   [
+    "package.json",
+    145,
+    145
+   ],
+   [
+    "python-clients/requirements.txt",
+    1,
+    3
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#301",
+  "status": "verified",
+  "verification": "reviews/packages.md",
+  "explanation": "volumes/00-computer-foundations/00.11.md",
+  "name": "npm and pip",
+  "chapter": "00.11",
+  "requires": [
+   "00.10"
+  ],
+  "examples": [
+   [
+    "package.json",
+    140,
+    140
+   ],
+   [
+    "package-lock.json",
+    27910,
+    27911
+   ],
+   [
+    "AI_UI/package.json",
+    94,
+    94
+   ],
+   [
+    "AI_UI/package-lock.json",
+    15234,
+    15235
+   ],
+   [
+    "package.json",
+    145,
+    145
+   ],
+   [
+    "python-clients/requirements.txt",
+    1,
+    3
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#302",
+  "status": "verified",
+  "verification": "reviews/packages.md",
+  "explanation": "volumes/00-computer-foundations/00.11.md",
+  "name": "Dependencies and lockfiles",
+  "chapter": "00.11",
+  "requires": [
+   "00.10"
+  ],
+  "examples": [
+   [
+    "package.json",
+    140,
+    140
+   ],
+   [
+    "package-lock.json",
+    27910,
+    27911
+   ],
+   [
+    "AI_UI/package.json",
+    94,
+    94
+   ],
+   [
+    "AI_UI/package-lock.json",
+    15234,
+    15235
+   ],
+   [
+    "package.json",
+    145,
+    145
+   ],
+   [
+    "python-clients/requirements.txt",
+    1,
+    3
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#303",
+  "status": "verified",
+  "verification": "reviews/network.md",
+  "explanation": "volumes/00-computer-foundations/00.12.md",
+  "name": "Localhost and ports",
+  "chapter": "00.12",
+  "requires": [
+   "00.11"
+  ],
+  "examples": [
+   [
+    "vite.config.ts",
+    26,
+    29
+   ],
+   [
+    "package.json",
+    10,
+    12
+   ],
+   [
+    "AI_UI/package.json",
+    6,
+    6
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#304",
+  "status": "verified",
+  "verification": "reviews/network.md",
+  "explanation": "volumes/00-computer-foundations/00.12.md",
+  "name": "How the internet works",
+  "chapter": "00.12",
+  "requires": [
+   "00.11"
+  ],
+  "examples": [
+   [
+    "vite.config.ts",
+    26,
+    29
+   ],
+   [
+    "package.json",
+    10,
+    12
+   ],
+   [
+    "AI_UI/package.json",
+    6,
+    6
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#305",
+  "status": "verified",
+  "verification": "reviews/addresses.md",
+  "explanation": "volumes/00-computer-foundations/00.13.md",
+  "name": "DNS, URLs, domains and servers",
+  "chapter": "00.13",
+  "requires": [
+   "00.12"
+  ],
+  "examples": [
+   [
+    "client/index.html",
+    13,
+    13
+   ],
+   [
+    "client/src/pages/chat-dashboard.tsx",
+    82,
+    82
+   ],
+   [
+    "client/src/pages/chat-dashboard.tsx",
+    87,
+    87
+   ],
+   [
+    "vercel.json",
+    8,
+    9
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#306",
+  "status": "verified",
+  "verification": "reviews/browser.md",
+  "explanation": "volumes/00-computer-foundations/00.14.md",
+  "name": "Browser architecture",
+  "chapter": "00.14",
+  "requires": [
+   "00.13"
+  ],
+  "examples": [
+   [
+    "client/index.html",
+    76,
+    77
+   ],
+   [
+    "client/src/main.tsx",
+    6,
+    10
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#307",
+  "status": "verified",
+  "verification": "reviews/http.md",
+  "explanation": "volumes/00-computer-foundations/00.15.md",
+  "name": "HTTP and HTTPS",
+  "chapter": "00.15",
+  "requires": [
+   "00.14"
+  ],
+  "examples": [
+   [
+    "client/src/App.tsx",
+    40,
+    45
+   ],
+   [
+    "api/auth/google.ts",
+    378,
+    382
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#308",
+  "status": "verified",
+  "verification": "reviews/http.md",
+  "explanation": "volumes/00-computer-foundations/00.15.md",
+  "name": "Client-server communication",
+  "chapter": "00.15",
+  "requires": [
+   "00.14"
+  ],
+  "examples": [
+   [
+    "client/src/App.tsx",
+    40,
+    45
+   ],
+   [
+    "api/auth/google.ts",
+    378,
+    382
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#309",
+  "status": "verified",
+  "verification": "reviews/deployment.md",
+  "explanation": "volumes/00-computer-foundations/00.16.md",
+  "name": "Development versus production",
+  "chapter": "00.16",
+  "requires": [
+   "00.15"
+  ],
+  "examples": [
+   [
+    "package.json",
+    13,
+    13
+   ],
+   [
+    "vite.config.ts",
+    13,
+    17
+   ],
+   [
+    "vercel.json",
+    3,
+    5
+   ],
+   [
+    "AI_UI/vercel.json",
+    3,
+    5
+   ],
+   [
+    "vercel.json",
+    60,
+    61
+   ],
+   [
+    "AI_UI/src/app/api/auth/status/route.ts",
+    1,
+    7
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#323",
+  "status": "verified",
+  "verification": "reviews/html.md",
+  "explanation": "volumes/01-html-css-javascript/01.01.md",
+  "name": "Document structure",
+  "chapter": "01.01",
+  "requires": [
+   "00.16"
+  ],
+  "examples": [
+   [
+    "client/index.html",
+    1,
+    2
+   ],
+   [
+    "client/index.html",
+    8,
+    10
+   ],
+   [
+    "client/chat.html",
+    9,
+    10
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#324",
+  "status": "verified",
+  "verification": "reviews/html.md",
+  "explanation": "volumes/01-html-css-javascript/01.01.md",
+  "name": "Elements and tags",
+  "chapter": "01.01",
+  "requires": [
+   "00.16"
+  ],
+  "examples": [
+   [
+    "client/index.html",
+    1,
+    2
+   ],
+   [
+    "client/index.html",
+    8,
+    10
+   ],
+   [
+    "client/chat.html",
+    9,
+    10
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#325",
+  "status": "verified",
+  "verification": "reviews/html.md",
+  "explanation": "volumes/01-html-css-javascript/01.01.md",
+  "name": "Attributes",
+  "chapter": "01.01",
+  "requires": [
+   "00.16"
+  ],
+  "examples": [
+   [
+    "client/index.html",
+    1,
+    2
+   ],
+   [
+    "client/index.html",
+    8,
+    10
+   ],
+   [
+    "client/chat.html",
+    9,
+    10
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#326",
+  "status": "verified",
+  "verification": "reviews/forms.md",
+  "explanation": "volumes/01-html-css-javascript/01.02.md",
+  "name": "Forms and inputs",
+  "chapter": "01.02",
+  "requires": [
+   "01.01"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.tsx",
+    267,
+    267
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    269,
+    270
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    233,
+    233
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#327",
+  "status": "verified",
+  "verification": "reviews/forms.md",
+  "explanation": "volumes/01-html-css-javascript/01.02.md",
+  "name": "Buttons",
+  "chapter": "01.02",
+  "requires": [
+   "01.01"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.tsx",
+    267,
+    267
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    269,
+    270
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    233,
+    233
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#328",
+  "status": "verified",
+  "verification": "reviews/forms.md",
+  "explanation": "volumes/01-html-css-javascript/01.02.md",
+  "name": "Semantic HTML",
+  "chapter": "01.02",
+  "requires": [
+   "01.01"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.tsx",
+    267,
+    267
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    269,
+    270
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    233,
+    233
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#329",
+  "status": "verified",
+  "verification": "reviews/forms.md",
+  "explanation": "volumes/01-html-css-javascript/01.02.md",
+  "name": "DOM structure",
+  "chapter": "01.02",
+  "requires": [
+   "01.01"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.tsx",
+    267,
+    267
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    269,
+    270
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    233,
+    233
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#330",
+  "status": "verified",
+  "verification": "reviews/forms.md",
+  "explanation": "volumes/01-html-css-javascript/01.02.md",
+  "name": "Accessibility",
+  "chapter": "01.02",
+  "requires": [
+   "01.01"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.tsx",
+    267,
+    267
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    269,
+    270
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    233,
+    233
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#331",
+  "status": "verified",
+  "verification": "reviews/forms.md",
+  "explanation": "volumes/01-html-css-javascript/01.02.md",
+  "name": "HTML entry points",
+  "chapter": "01.02",
+  "requires": [
+   "01.01"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.tsx",
+    267,
+    267
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    269,
+    270
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    233,
+    233
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#339",
+  "status": "verified",
+  "verification": "reviews/colour.md",
+  "explanation": "volumes/01-html-css-javascript/01.03.md",
+  "name": "Selectors",
+  "chapter": "01.03",
+  "requires": [
+   "01.02"
+  ],
+  "examples": [
+   [
+    "AI_UI/index.html",
+    8,
+    11
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    1,
+    6
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    46,
+    52
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#340",
+  "status": "verified",
+  "verification": "reviews/colour.md",
+  "explanation": "volumes/01-html-css-javascript/01.03.md",
+  "name": "Properties and values",
+  "chapter": "01.03",
+  "requires": [
+   "01.02"
+  ],
+  "examples": [
+   [
+    "AI_UI/index.html",
+    8,
+    11
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    1,
+    6
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    46,
+    52
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#341",
+  "status": "verified",
+  "verification": "reviews/colour.md",
+  "explanation": "volumes/01-html-css-javascript/01.03.md",
+  "name": "Colors and typography",
+  "chapter": "01.03",
+  "requires": [
+   "01.02"
+  ],
+  "examples": [
+   [
+    "AI_UI/index.html",
+    8,
+    11
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    1,
+    6
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    46,
+    52
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#342",
+  "status": "verified",
+  "verification": "reviews/boxes.md",
+  "explanation": "volumes/01-html-css-javascript/01.04.md",
+  "name": "Box model",
+  "chapter": "01.04",
+  "requires": [
+   "01.03"
+  ],
+  "examples": [
+   [
+    "AI_UI/index.html",
+    21,
+    27
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    68,
+    72
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#343",
+  "status": "verified",
+  "verification": "reviews/boxes.md",
+  "explanation": "volumes/01-html-css-javascript/01.04.md",
+  "name": "Margin and padding",
+  "chapter": "01.04",
+  "requires": [
+   "01.03"
+  ],
+  "examples": [
+   [
+    "AI_UI/index.html",
+    21,
+    27
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    68,
+    72
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#344",
+  "status": "verified",
+  "verification": "reviews/boxes.md",
+  "explanation": "volumes/01-html-css-javascript/01.04.md",
+  "name": "Positioning",
+  "chapter": "01.04",
+  "requires": [
+   "01.03"
+  ],
+  "examples": [
+   [
+    "AI_UI/index.html",
+    21,
+    27
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    68,
+    72
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#345",
+  "status": "verified",
+  "verification": "reviews/layout.md",
+  "explanation": "volumes/01-html-css-javascript/01.05.md",
+  "name": "Flexbox",
+  "chapter": "01.05",
+  "requires": [
+   "01.04"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.tsx",
+    206,
+    209
+   ],
+   [
+    "client/src/pages/auth-panel.tsx",
+    58,
+    58
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#346",
+  "status": "verified",
+  "verification": "reviews/layout.md",
+  "explanation": "volumes/01-html-css-javascript/01.05.md",
+  "name": "Grid",
+  "chapter": "01.05",
+  "requires": [
+   "01.04"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.tsx",
+    206,
+    209
+   ],
+   [
+    "client/src/pages/auth-panel.tsx",
+    58,
+    58
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#347",
+  "status": "verified",
+  "verification": "reviews/layout.md",
+  "explanation": "volumes/01-html-css-javascript/01.05.md",
+  "name": "Responsive design",
+  "chapter": "01.05",
+  "requires": [
+   "01.04"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.tsx",
+    206,
+    209
+   ],
+   [
+    "client/src/pages/auth-panel.tsx",
+    58,
+    58
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#348",
+  "status": "verified",
+  "verification": "reviews/theme.md",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "name": "CSS variables",
+  "chapter": "01.06",
+  "requires": [
+   "01.05"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.css",
+    8,
+    10
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    18,
+    19
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    23,
+    25
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    126,
+    128
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    289,
+    294
+   ],
+   [
+    "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+    14,
+    14
+   ],
+   [
+    "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+    24,
+    24
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#349",
+  "status": "verified",
+  "verification": "reviews/theme.md",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "name": "Transitions and animations",
+  "chapter": "01.06",
+  "requires": [
+   "01.05"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.css",
+    8,
+    10
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    18,
+    19
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    23,
+    25
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    126,
+    128
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    289,
+    294
+   ],
+   [
+    "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+    14,
+    14
+   ],
+   [
+    "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+    24,
+    24
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#350",
+  "status": "verified",
+  "verification": "reviews/theme.md",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "name": "Dark and light themes",
+  "chapter": "01.06",
+  "requires": [
+   "01.05"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.css",
+    8,
+    10
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    18,
+    19
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    23,
+    25
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    126,
+    128
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    289,
+    294
+   ],
+   [
+    "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+    14,
+    14
+   ],
+   [
+    "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+    24,
+    24
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#351",
+  "status": "verified",
+  "verification": "reviews/theme.md",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "name": "CSS modules",
+  "chapter": "01.06",
+  "requires": [
+   "01.05"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.css",
+    8,
+    10
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    18,
+    19
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    23,
+    25
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    126,
+    128
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    289,
+    294
+   ],
+   [
+    "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+    14,
+    14
+   ],
+   [
+    "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+    24,
+    24
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#352",
+  "status": "verified",
+  "verification": "reviews/theme.md",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "name": "Utility-first styling",
+  "chapter": "01.06",
+  "requires": [
+   "01.05"
+  ],
+  "examples": [
+   [
+    "client/src/pages/auth-page.css",
+    8,
+    10
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    18,
+    19
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    23,
+    25
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    126,
+    128
+   ],
+   [
+    "client/src/pages/auth-page.css",
+    289,
+    294
+   ],
+   [
+    "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+    14,
+    14
+   ],
+   [
+    "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+    24,
+    24
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#360",
+  "status": "verified",
+  "verification": "reviews/values.md",
+  "explanation": "volumes/01-html-css-javascript/01.07.md",
+  "name": "Values and variables",
+  "chapter": "01.07",
+  "requires": [
+   "01.06"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    52,
+    55
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    81,
+    82
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    190,
+    190
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#361",
+  "status": "verified",
+  "verification": "reviews/values.md",
+  "explanation": "volumes/01-html-css-javascript/01.07.md",
+  "name": "Primitive and reference types",
+  "chapter": "01.07",
+  "requires": [
+   "01.06"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    52,
+    55
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    81,
+    82
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    190,
+    190
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#362",
+  "status": "verified",
+  "verification": "reviews/values.md",
+  "explanation": "volumes/01-html-css-javascript/01.07.md",
+  "name": "Strings and numbers",
+  "chapter": "01.07",
+  "requires": [
+   "01.06"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    52,
+    55
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    81,
+    82
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    190,
+    190
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#363",
+  "status": "verified",
+  "verification": "reviews/decisions.md",
+  "explanation": "volumes/01-html-css-javascript/01.08.md",
+  "name": "Boolean logic",
+  "chapter": "01.08",
+  "requires": [
+   "01.07"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    21,
+    21
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    190,
+    198
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    295,
+    297
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#364",
+  "status": "verified",
+  "verification": "reviews/decisions.md",
+  "explanation": "volumes/01-html-css-javascript/01.08.md",
+  "name": "Operators",
+  "chapter": "01.08",
+  "requires": [
+   "01.07"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    21,
+    21
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    190,
+    198
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    295,
+    297
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#365",
+  "status": "verified",
+  "verification": "reviews/decisions.md",
+  "explanation": "volumes/01-html-css-javascript/01.08.md",
+  "name": "Conditions",
+  "chapter": "01.08",
+  "requires": [
+   "01.07"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    21,
+    21
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    190,
+    198
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    295,
+    297
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#366",
+  "status": "verified",
+  "verification": "reviews/decisions.md",
+  "explanation": "volumes/01-html-css-javascript/01.08.md",
+  "name": "Loops",
+  "chapter": "01.08",
+  "requires": [
+   "01.07"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    21,
+    21
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    190,
+    198
+   ],
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    295,
+    297
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#367",
+  "status": "verified",
+  "verification": "reviews/functions.md",
+  "explanation": "volumes/01-html-css-javascript/01.09.md",
+  "name": "Functions",
+  "chapter": "01.09",
+  "requires": [
+   "01.08"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    18,
+    19
+   ],
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    34,
+    39
+   ],
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    248,
+    248
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#368",
+  "status": "verified",
+  "verification": "reviews/functions.md",
+  "explanation": "volumes/01-html-css-javascript/01.09.md",
+  "name": "Parameters and arguments",
+  "chapter": "01.09",
+  "requires": [
+   "01.08"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    18,
+    19
+   ],
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    34,
+    39
+   ],
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    248,
+    248
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#369",
+  "status": "verified",
+  "verification": "reviews/functions.md",
+  "explanation": "volumes/01-html-css-javascript/01.09.md",
+  "name": "Return values",
+  "chapter": "01.09",
+  "requires": [
+   "01.08"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    18,
+    19
+   ],
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    34,
+    39
+   ],
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    248,
+    248
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#370",
+  "status": "verified",
+  "verification": "reviews/collections.md",
+  "explanation": "volumes/01-html-css-javascript/01.10.md",
+  "name": "Arrays and objects",
+  "chapter": "01.10",
+  "requires": [
+   "01.09"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/storage.ts",
+    60,
+    60
+   ],
+   [
+    "AI_UI/src/lib/storage.ts",
+    87,
+    89
+   ],
+   [
+    "AI_UI/src/lib/storage.ts",
+    100,
+    104
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#371",
+  "status": "verified",
+  "verification": "reviews/collections.md",
+  "explanation": "volumes/01-html-css-javascript/01.10.md",
+  "name": "Array methods",
+  "chapter": "01.10",
+  "requires": [
+   "01.09"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/storage.ts",
+    60,
+    60
+   ],
+   [
+    "AI_UI/src/lib/storage.ts",
+    87,
+    89
+   ],
+   [
+    "AI_UI/src/lib/storage.ts",
+    100,
+    104
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#372",
+  "status": "verified",
+  "verification": "reviews/scope.md",
+  "explanation": "volumes/01-html-css-javascript/01.11.md",
+  "name": "Scope and closures",
+  "chapter": "01.11",
+  "requires": [
+   "01.10"
+  ],
+  "examples": [
+   [
+    "client/src/components/ThemeToggle.tsx",
+    54,
+    54
+   ],
+   [
+    "AI_UI/src/lib/bundler.ts",
+    11,
+    19
+   ],
+   [
+    "AI_UI/src/lib/bundler.ts",
+    21,
+    25
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#373",
+  "status": "verified",
+  "verification": "reviews/scope.md",
+  "explanation": "volumes/01-html-css-javascript/01.11.md",
+  "name": "Classes and prototypes",
+  "chapter": "01.11",
+  "requires": [
+   "01.10"
+  ],
+  "examples": [
+   [
+    "client/src/components/ThemeToggle.tsx",
+    54,
+    54
+   ],
+   [
+    "AI_UI/src/lib/bundler.ts",
+    11,
+    19
+   ],
+   [
+    "AI_UI/src/lib/bundler.ts",
+    21,
+    25
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#374",
+  "status": "verified",
+  "verification": "reviews/modules.md",
+  "explanation": "volumes/01-html-css-javascript/01.12.md",
+  "name": "Destructuring",
+  "chapter": "01.12",
+  "requires": [
+   "01.11"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    317,
+    318
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    445,
+    449
+   ],
+   [
+    "client/src/lib/utils.ts",
+    1,
+    6
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#375",
+  "status": "verified",
+  "verification": "reviews/modules.md",
+  "explanation": "volumes/01-html-css-javascript/01.12.md",
+  "name": "Spread and rest syntax",
+  "chapter": "01.12",
+  "requires": [
+   "01.11"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    317,
+    318
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    445,
+    449
+   ],
+   [
+    "client/src/lib/utils.ts",
+    1,
+    6
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#376",
+  "status": "verified",
+  "verification": "reviews/modules.md",
+  "explanation": "volumes/01-html-css-javascript/01.12.md",
+  "name": "Modules",
+  "chapter": "01.12",
+  "requires": [
+   "01.11"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    317,
+    318
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    445,
+    449
+   ],
+   [
+    "client/src/lib/utils.ts",
+    1,
+    6
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#377",
+  "status": "verified",
+  "verification": "reviews/parsing.md",
+  "explanation": "volumes/01-html-css-javascript/01.13.md",
+  "name": "Error handling",
+  "chapter": "01.13",
+  "requires": [
+   "01.12"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    87,
+    94
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    406,
+    407
+   ],
+   [
+    "AI_UI/src/lib/ai/predefined-answers.ts",
+    506,
+    509
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#378",
+  "status": "verified",
+  "verification": "reviews/parsing.md",
+  "explanation": "volumes/01-html-css-javascript/01.13.md",
+  "name": "Regular expressions",
+  "chapter": "01.13",
+  "requires": [
+   "01.12"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    87,
+    94
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    406,
+    407
+   ],
+   [
+    "AI_UI/src/lib/ai/predefined-answers.ts",
+    506,
+    509
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#379",
+  "status": "verified",
+  "verification": "reviews/parsing.md",
+  "explanation": "volumes/01-html-css-javascript/01.13.md",
+  "name": "JSON",
+  "chapter": "01.13",
+  "requires": [
+   "01.12"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    87,
+    94
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    406,
+    407
+   ],
+   [
+    "AI_UI/src/lib/ai/predefined-answers.ts",
+    506,
+    509
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#380",
+  "status": "verified",
+  "verification": "reviews/dom.md",
+  "explanation": "volumes/01-html-css-javascript/01.14.md",
+  "name": "DOM manipulation",
+  "chapter": "01.14",
+  "requires": [
+   "01.13"
+  ],
+  "examples": [
+   [
+    "client/src/components/ThemeToggle.tsx",
+    10,
+    17
+   ],
+   [
+    "client/src/components/hero5-header.tsx",
+    17,
+    21
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#381",
+  "status": "verified",
+  "verification": "reviews/dom.md",
+  "explanation": "volumes/01-html-css-javascript/01.14.md",
+  "name": "Event handling",
+  "chapter": "01.14",
+  "requires": [
+   "01.13"
+  ],
+  "examples": [
+   [
+    "client/src/components/ThemeToggle.tsx",
+    10,
+    17
+   ],
+   [
+    "client/src/components/hero5-header.tsx",
+    17,
+    21
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#382",
+  "status": "verified",
+  "verification": "reviews/ordering.md",
+  "explanation": "volumes/01-html-css-javascript/01.15.md",
+  "name": "Event loop",
+  "chapter": "01.15",
+  "requires": [
+   "01.14"
+  ],
+  "examples": [
+   [
+    "client/src/components/hero-section.tsx",
+    34,
+    40
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#383",
+  "status": "verified",
+  "verification": "reviews/ordering.md",
+  "explanation": "volumes/01-html-css-javascript/01.15.md",
+  "name": "Call stack",
+  "chapter": "01.15",
+  "requires": [
+   "01.14"
+  ],
+  "examples": [
+   [
+    "client/src/components/hero-section.tsx",
+    34,
+    40
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#384",
+  "status": "verified",
+  "verification": "reviews/ordering.md",
+  "explanation": "volumes/01-html-css-javascript/01.15.md",
+  "name": "Microtasks and tasks",
+  "chapter": "01.15",
+  "requires": [
+   "01.14"
+  ],
+  "examples": [
+   [
+    "client/src/components/hero-section.tsx",
+    34,
+    40
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#385",
+  "status": "verified",
+  "verification": "reviews/requests.md",
+  "explanation": "volumes/01-html-css-javascript/01.16.md",
+  "name": "Promises",
+  "chapter": "01.16",
+  "requires": [
+   "01.15"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    375,
+    391
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    393,
+    400
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    467,
+    467
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#386",
+  "status": "verified",
+  "verification": "reviews/requests.md",
+  "explanation": "volumes/01-html-css-javascript/01.16.md",
+  "name": "Async/await",
+  "chapter": "01.16",
+  "requires": [
+   "01.15"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    375,
+    391
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    393,
+    400
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    467,
+    467
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#387",
+  "status": "verified",
+  "verification": "reviews/requests.md",
+  "explanation": "volumes/01-html-css-javascript/01.16.md",
+  "name": "Fetch API",
+  "chapter": "01.16",
+  "requires": [
+   "01.15"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    375,
+    391
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    393,
+    400
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    467,
+    467
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#388",
+  "status": "verified",
+  "verification": "reviews/stop.md",
+  "explanation": "volumes/01-html-css-javascript/01.17.md",
+  "name": "Timers",
+  "chapter": "01.17",
+  "requires": [
+   "01.16"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    252,
+    254
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    460,
+    467
+   ],
+   [
+    "AI_UI/src/lib/storage.ts",
+    359,
+    365
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#389",
+  "status": "verified",
+  "verification": "reviews/stop.md",
+  "explanation": "volumes/01-html-css-javascript/01.17.md",
+  "name": "AbortController",
+  "chapter": "01.17",
+  "requires": [
+   "01.16"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    252,
+    254
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    460,
+    467
+   ],
+   [
+    "AI_UI/src/lib/storage.ts",
+    359,
+    365
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#390",
+  "status": "verified",
+  "verification": "reviews/stop.md",
+  "explanation": "volumes/01-html-css-javascript/01.17.md",
+  "name": "Browser storage",
+  "chapter": "01.17",
+  "requires": [
+   "01.16"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    252,
+    254
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    460,
+    467
+   ],
+   [
+    "AI_UI/src/lib/storage.ts",
+    359,
+    365
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#392",
+  "status": "verified",
+  "verification": "reviews/chat.md",
+  "explanation": "volumes/01-html-css-javascript/01.18.md",
+  "name": "Assemble the plain browser chat",
+  "chapter": "01.18",
+  "requires": [
+   "01.17"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/components/ui/chat-input.tsx",
+    99,
+    99
+   ],
+   [
+    "AI_UI/src/components/chat-interface.tsx",
+    334,
+    334
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    360,
+    367
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#404",
+  "status": "verified",
+  "verification": "reviews/types.md",
+  "explanation": "volumes/02-typescript-programming/02.01.md",
+  "name": "Static versus dynamic typing",
+  "chapter": "02.01",
+  "requires": [
+   "01.18"
+  ],
+  "examples": [
+   [
+    "client/src/contexts/ThemeProvider.tsx",
+    44,
+    44
+   ],
+   [
+    "client/src/contexts/ThemeProvider.tsx",
+    3,
+    3
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    65,
+    68
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#405",
+  "status": "verified",
+  "verification": "reviews/types.md",
+  "explanation": "volumes/02-typescript-programming/02.01.md",
+  "name": "Type inference",
+  "chapter": "02.01",
+  "requires": [
+   "01.18"
+  ],
+  "examples": [
+   [
+    "client/src/contexts/ThemeProvider.tsx",
+    44,
+    44
+   ],
+   [
+    "client/src/contexts/ThemeProvider.tsx",
+    3,
+    3
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    65,
+    68
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#406",
+  "status": "verified",
+  "verification": "reviews/types.md",
+  "explanation": "volumes/02-typescript-programming/02.01.md",
+  "name": "Type annotations",
+  "chapter": "02.01",
+  "requires": [
+   "01.18"
+  ],
+  "examples": [
+   [
+    "client/src/contexts/ThemeProvider.tsx",
+    44,
+    44
+   ],
+   [
+    "client/src/contexts/ThemeProvider.tsx",
+    3,
+    3
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    65,
+    68
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#407",
+  "status": "verified",
+  "verification": "reviews/contracts.md",
+  "explanation": "volumes/02-typescript-programming/02.02.md",
+  "name": "Interfaces",
+  "chapter": "02.02",
+  "requires": [
+   "02.01"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    7,
+    12
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    15,
+    20
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    22,
+    28
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    30,
+    31
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    64,
+    64
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#408",
+  "status": "verified",
+  "verification": "reviews/contracts.md",
+  "explanation": "volumes/02-typescript-programming/02.02.md",
+  "name": "Type aliases",
+  "chapter": "02.02",
+  "requires": [
+   "02.01"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    7,
+    12
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    15,
+    20
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    22,
+    28
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    30,
+    31
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    64,
+    64
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#409",
+  "status": "verified",
+  "verification": "reviews/contracts.md",
+  "explanation": "volumes/02-typescript-programming/02.02.md",
+  "name": "Arrays and object types",
+  "chapter": "02.02",
+  "requires": [
+   "02.01"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    7,
+    12
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    15,
+    20
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    22,
+    28
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    30,
+    31
+   ],
+   [
+    "AI_UI/src/context/chat-context.tsx",
+    64,
+    64
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#410",
+  "status": "verified",
+  "verification": "reviews/choices.md",
+  "explanation": "volumes/02-typescript-programming/02.03.md",
+  "name": "Union and intersection types",
+  "chapter": "02.03",
+  "requires": [
+   "02.02"
+  ],
+  "examples": [
+   [
+    "client/src/lib/theme-animations.ts",
+    11,
+    12
+   ],
+   [
+    "client/src/lib/theme-animations.ts",
+    26,
+    33
+   ],
+   [
+    "client/src/hooks/use-toast.ts",
+    11,
+    16
+   ],
+   [
+    "client/src/hooks/use-toast.ts",
+    140,
+    140
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#411",
+  "status": "verified",
+  "verification": "reviews/choices.md",
+  "explanation": "volumes/02-typescript-programming/02.03.md",
+  "name": "Generics",
+  "chapter": "02.03",
+  "requires": [
+   "02.02"
+  ],
+  "examples": [
+   [
+    "client/src/lib/theme-animations.ts",
+    11,
+    12
+   ],
+   [
+    "client/src/lib/theme-animations.ts",
+    26,
+    33
+   ],
+   [
+    "client/src/hooks/use-toast.ts",
+    11,
+    16
+   ],
+   [
+    "client/src/hooks/use-toast.ts",
+    140,
+    140
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#412",
+  "status": "verified",
+  "verification": "reviews/choices.md",
+  "explanation": "volumes/02-typescript-programming/02.03.md",
+  "name": "Optional properties",
+  "chapter": "02.03",
+  "requires": [
+   "02.02"
+  ],
+  "examples": [
+   [
+    "client/src/lib/theme-animations.ts",
+    11,
+    12
+   ],
+   [
+    "client/src/lib/theme-animations.ts",
+    26,
+    33
+   ],
+   [
+    "client/src/hooks/use-toast.ts",
+    11,
+    16
+   ],
+   [
+    "client/src/hooks/use-toast.ts",
+    140,
+    140
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#413",
+  "status": "verified",
+  "verification": "reviews/choices.md",
+  "explanation": "volumes/02-typescript-programming/02.03.md",
+  "name": "Utility types",
+  "chapter": "02.03",
+  "requires": [
+   "02.02"
+  ],
+  "examples": [
+   [
+    "client/src/lib/theme-animations.ts",
+    11,
+    12
+   ],
+   [
+    "client/src/lib/theme-animations.ts",
+    26,
+    33
+   ],
+   [
+    "client/src/hooks/use-toast.ts",
+    11,
+    16
+   ],
+   [
+    "client/src/hooks/use-toast.ts",
+    140,
+    140
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#414",
+  "status": "verified",
+  "verification": "reviews/guards.md",
+  "explanation": "volumes/02-typescript-programming/02.04.md",
+  "name": "Type guards",
+  "chapter": "02.04",
+  "requires": [
+   "02.03"
+  ],
+  "examples": [
+   [
+    "client/src/pages/chat-dashboard.tsx",
+    15,
+    19
+   ],
+   [
+    "client/src/pages/chat-dashboard.tsx",
+    70,
+    75
+   ],
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    10,
+    14
+   ],
+   [
+    "AI_UI/src/components/ui/chat-input.tsx",
+    140,
+    154
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#415",
+  "status": "verified",
+  "verification": "reviews/guards.md",
+  "explanation": "volumes/02-typescript-programming/02.04.md",
+  "name": "Discriminated unions",
+  "chapter": "02.04",
+  "requires": [
+   "02.03"
+  ],
+  "examples": [
+   [
+    "client/src/pages/chat-dashboard.tsx",
+    15,
+    19
+   ],
+   [
+    "client/src/pages/chat-dashboard.tsx",
+    70,
+    75
+   ],
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    10,
+    14
+   ],
+   [
+    "AI_UI/src/components/ui/chat-input.tsx",
+    140,
+    154
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#416",
+  "status": "verified",
+  "verification": "reviews/guards.md",
+  "explanation": "volumes/02-typescript-programming/02.04.md",
+  "name": "Type narrowing",
+  "chapter": "02.04",
+  "requires": [
+   "02.03"
+  ],
+  "examples": [
+   [
+    "client/src/pages/chat-dashboard.tsx",
+    15,
+    19
+   ],
+   [
+    "client/src/pages/chat-dashboard.tsx",
+    70,
+    75
+   ],
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    10,
+    14
+   ],
+   [
+    "AI_UI/src/components/ui/chat-input.tsx",
+    140,
+    154
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#417",
+  "status": "verified",
+  "verification": "reviews/declarations.md",
+  "explanation": "volumes/02-typescript-programming/02.05.md",
+  "name": "Function types",
+  "chapter": "02.05",
+  "requires": [
+   "02.04"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    29,
+    34
+   ],
+   [
+    "AI_UI/src/types/pdf-parse.d.ts",
+    1,
+    15
+   ],
+   [
+    "AI_UI/src/app/api/files/process/route.ts",
+    76,
+    77
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#418",
+  "status": "verified",
+  "verification": "reviews/declarations.md",
+  "explanation": "volumes/02-typescript-programming/02.05.md",
+  "name": "Modules",
+  "chapter": "02.05",
+  "requires": [
+   "02.04"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    29,
+    34
+   ],
+   [
+    "AI_UI/src/types/pdf-parse.d.ts",
+    1,
+    15
+   ],
+   [
+    "AI_UI/src/app/api/files/process/route.ts",
+    76,
+    77
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#419",
+  "status": "verified",
+  "verification": "reviews/declarations.md",
+  "explanation": "volumes/02-typescript-programming/02.05.md",
+  "name": "Declaration files",
+  "chapter": "02.05",
+  "requires": [
+   "02.04"
+  ],
+  "examples": [
+   [
+    "AI_UI/src/lib/tinyasr.ts",
+    29,
+    34
+   ],
+   [
+    "AI_UI/src/types/pdf-parse.d.ts",
+    1,
+    15
+   ],
+   [
+    "AI_UI/src/app/api/files/process/route.ts",
+    76,
+    77
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#420",
+  "status": "verified",
+  "verification": "reviews/translation.md",
+  "explanation": "volumes/02-typescript-programming/02.06.md",
+  "name": "TypeScript configuration",
+  "chapter": "02.06",
+  "requires": [
+   "02.05"
+  ],
+  "examples": [
+   [
+    "tsconfig.json",
+    7,
+    11
+   ],
+   [
+    "client/src/pages/sign-up.tsx",
+    3,
+    5
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    81,
+    81
+   ],
+   [
+    "client/src/lib/queryClient.ts",
+    10,
+    14
+   ],
+   [
+    "client/src/components/ui/chart.tsx",
+    14,
+    15
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#421",
+  "status": "verified",
+  "verification": "reviews/translation.md",
+  "explanation": "volumes/02-typescript-programming/02.06.md",
+  "name": "TSX",
+  "chapter": "02.06",
+  "requires": [
+   "02.05"
+  ],
+  "examples": [
+   [
+    "tsconfig.json",
+    7,
+    11
+   ],
+   [
+    "client/src/pages/sign-up.tsx",
+    3,
+    5
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    81,
+    81
+   ],
+   [
+    "client/src/lib/queryClient.ts",
+    10,
+    14
+   ],
+   [
+    "client/src/components/ui/chart.tsx",
+    14,
+    15
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#422",
+  "status": "verified",
+  "verification": "reviews/translation.md",
+  "explanation": "volumes/02-typescript-programming/02.06.md",
+  "name": "Compilation and transpilation",
+  "chapter": "02.06",
+  "requires": [
+   "02.05"
+  ],
+  "examples": [
+   [
+    "tsconfig.json",
+    7,
+    11
+   ],
+   [
+    "client/src/pages/sign-up.tsx",
+    3,
+    5
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    81,
+    81
+   ],
+   [
+    "client/src/lib/queryClient.ts",
+    10,
+    14
+   ],
+   [
+    "client/src/components/ui/chart.tsx",
+    14,
+    15
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#423",
+  "status": "verified",
+  "verification": "reviews/translation.md",
+  "explanation": "volumes/02-typescript-programming/02.06.md",
+  "name": "Type checking versus runtime validation",
+  "chapter": "02.06",
+  "requires": [
+   "02.05"
+  ],
+  "examples": [
+   [
+    "tsconfig.json",
+    7,
+    11
+   ],
+   [
+    "client/src/pages/sign-up.tsx",
+    3,
+    5
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    81,
+    81
+   ],
+   [
+    "client/src/lib/queryClient.ts",
+    10,
+    14
+   ],
+   [
+    "client/src/components/ui/chart.tsx",
+    14,
+    15
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#424",
+  "status": "verified",
+  "verification": "reviews/translation.md",
+  "explanation": "volumes/02-typescript-programming/02.06.md",
+  "name": "`any`, `unknown`, `never` and `void`",
+  "chapter": "02.06",
+  "requires": [
+   "02.05"
+  ],
+  "examples": [
+   [
+    "tsconfig.json",
+    7,
+    11
+   ],
+   [
+    "client/src/pages/sign-up.tsx",
+    3,
+    5
+   ],
+   [
+    "client/src/pages/auth-page.tsx",
+    81,
+    81
+   ],
+   [
+    "client/src/lib/queryClient.ts",
+    10,
+    14
+   ],
+   [
+    "client/src/components/ui/chart.tsx",
+    14,
+    15
+   ]
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#428",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Abstraction",
+  "chapter": "02.07",
+  "requires": [
+   "02.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#429",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Encapsulation",
+  "chapter": "02.07",
+  "requires": [
+   "02.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#430",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Separation of concerns",
+  "chapter": "02.07",
+  "requires": [
+   "02.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#431",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Modularity",
+  "chapter": "02.07",
+  "requires": [
+   "02.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#432",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Reusability",
+  "chapter": "02.07",
+  "requires": [
+   "02.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#433",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Pure functions",
+  "chapter": "02.08",
+  "requires": [
+   "02.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#434",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Side effects",
+  "chapter": "02.08",
+  "requires": [
+   "02.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#435",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Immutability",
+  "chapter": "02.08",
+  "requires": [
+   "02.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#436",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Error handling",
+  "chapter": "02.08",
+  "requires": [
+   "02.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#437",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Basic data structures",
+  "chapter": "02.09",
+  "requires": [
+   "02.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#438",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Algorithmic thinking",
+  "chapter": "02.09",
+  "requires": [
+   "02.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#439",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Time and space complexity where relevant",
+  "chapter": "02.09",
+  "requires": [
+   "02.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#454",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "React components",
+  "chapter": "03.01",
+  "requires": [
+   "02.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#455",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Props",
+  "chapter": "03.01",
+  "requires": [
+   "02.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#456",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "State",
+  "chapter": "03.01",
+  "requires": [
+   "02.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#457",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Rendering and re-rendering",
+  "chapter": "03.01",
+  "requires": [
+   "02.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#458",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Virtual DOM",
+  "chapter": "03.01",
+  "requires": [
+   "02.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#459",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Reconciliation",
+  "chapter": "03.01",
+  "requires": [
+   "02.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#460",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Hooks",
+  "chapter": "03.02",
+  "requires": [
+   "03.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#461",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`useState`",
+  "chapter": "03.02",
+  "requires": [
+   "03.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#462",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`useEffect`",
+  "chapter": "03.02",
+  "requires": [
+   "03.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#463",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`useRef`",
+  "chapter": "03.02",
+  "requires": [
+   "03.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#464",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`useCallback`",
+  "chapter": "03.02",
+  "requires": [
+   "03.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#465",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`useMemo`, wherever used",
+  "chapter": "03.02",
+  "requires": [
+   "03.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#466",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Context API",
+  "chapter": "03.03",
+  "requires": [
+   "03.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#467",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Controlled inputs",
+  "chapter": "03.03",
+  "requires": [
+   "03.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#468",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Forms",
+  "chapter": "03.03",
+  "requires": [
+   "03.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#469",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Conditional rendering",
+  "chapter": "03.03",
+  "requires": [
+   "03.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#470",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Lists and keys",
+  "chapter": "03.03",
+  "requires": [
+   "03.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#471",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Component composition",
+  "chapter": "03.04",
+  "requires": [
+   "03.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#472",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Component lifecycle",
+  "chapter": "03.04",
+  "requires": [
+   "03.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#473",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Effect cleanup",
+  "chapter": "03.04",
+  "requires": [
+   "03.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#474",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Custom hooks",
+  "chapter": "03.04",
+  "requires": [
+   "03.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#475",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Providers",
+  "chapter": "03.04",
+  "requires": [
+   "03.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#476",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Client-side routing",
+  "chapter": "03.05",
+  "requires": [
+   "03.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#477",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Lazy loading",
+  "chapter": "03.05",
+  "requires": [
+   "03.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#478",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Error handling",
+  "chapter": "03.05",
+  "requires": [
+   "03.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#479",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Accessibility",
+  "chapter": "03.05",
+  "requires": [
+   "03.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#480",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "State synchronization",
+  "chapter": "03.06",
+  "requires": [
+   "03.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#481",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Stale closures",
+  "chapter": "03.06",
+  "requires": [
+   "03.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#482",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Race conditions",
+  "chapter": "03.06",
+  "requires": [
+   "03.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#486",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Vite",
+  "chapter": "03.07",
+  "requires": [
+   "03.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#487",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Wouter",
+  "chapter": "03.07",
+  "requires": [
+   "03.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#488",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Tailwind CSS",
+  "chapter": "03.07",
+  "requires": [
+   "03.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#489",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Radix UI",
+  "chapter": "03.07",
+  "requires": [
+   "03.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#490",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "shadcn/ui",
+  "chapter": "03.07",
+  "requires": [
+   "03.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#491",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Framer Motion",
+  "chapter": "03.07",
+  "requires": [
+   "03.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#492",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "TanStack Query",
+  "chapter": "03.08",
+  "requires": [
+   "03.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#493",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Lucide icons",
+  "chapter": "03.08",
+  "requires": [
+   "03.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#494",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Theme management",
+  "chapter": "03.08",
+  "requires": [
+   "03.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#500",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`client/src/main.tsx`",
+  "chapter": "03.09",
+  "requires": [
+   "03.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#501",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`client/src/App.tsx`",
+  "chapter": "03.09",
+  "requires": [
+   "03.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#502",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Pages",
+  "chapter": "03.09",
+  "requires": [
+   "03.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#503",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Components",
+  "chapter": "03.09",
+  "requires": [
+   "03.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#504",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Hooks",
+  "chapter": "03.09",
+  "requires": [
+   "03.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#505",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Contexts",
+  "chapter": "03.09",
+  "requires": [
+   "03.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#506",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Styling",
+  "chapter": "03.09",
+  "requires": [
+   "03.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#507",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Routing",
+  "chapter": "03.09",
+  "requires": [
+   "03.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#508",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Authentication interface",
+  "chapter": "03.09",
+  "requires": [
+   "03.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#510",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "UI atlas and shared primitives",
+  "chapter": "03.10",
+  "requires": [
+   "03.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#524",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Node.js runtime",
+  "chapter": "04.01",
+  "requires": [
+   "03.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#525",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Browser JavaScript versus server JavaScript",
+  "chapter": "04.01",
+  "requires": [
+   "03.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#526",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "HTTP requests and responses",
+  "chapter": "04.02",
+  "requires": [
+   "04.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#527",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Request methods",
+  "chapter": "04.02",
+  "requires": [
+   "04.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#528",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Headers",
+  "chapter": "04.02",
+  "requires": [
+   "04.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#529",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Status codes",
+  "chapter": "04.02",
+  "requires": [
+   "04.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#530",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "JSON payloads",
+  "chapter": "04.02",
+  "requires": [
+   "04.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#531",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "REST APIs",
+  "chapter": "04.03",
+  "requires": [
+   "04.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#532",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Query parameters",
+  "chapter": "04.03",
+  "requires": [
+   "04.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#533",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Route parameters",
+  "chapter": "04.03",
+  "requires": [
+   "04.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#534",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Cookies",
+  "chapter": "04.03",
+  "requires": [
+   "04.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#535",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "CORS",
+  "chapter": "04.03",
+  "requires": [
+   "04.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#536",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Middleware",
+  "chapter": "04.04",
+  "requires": [
+   "04.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#537",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Servers and ports",
+  "chapter": "04.04",
+  "requires": [
+   "04.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#538",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Environment configuration",
+  "chapter": "04.04",
+  "requires": [
+   "04.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#539",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Input validation",
+  "chapter": "04.04",
+  "requires": [
+   "04.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#540",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Error responses",
+  "chapter": "04.04",
+  "requires": [
+   "04.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#541",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Backend architecture",
+  "chapter": "04.04",
+  "requires": [
+   "04.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#547",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Application initialization",
+  "chapter": "04.05",
+  "requires": [
+   "04.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#548",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Middleware execution order",
+  "chapter": "04.05",
+  "requires": [
+   "04.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#549",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Router structure",
+  "chapter": "04.05",
+  "requires": [
+   "04.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#550",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sessions",
+  "chapter": "04.06",
+  "requires": [
+   "04.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#551",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Passport.js",
+  "chapter": "04.06",
+  "requires": [
+   "04.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#552",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Request handlers",
+  "chapter": "04.06",
+  "requires": [
+   "04.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#553",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Error handling",
+  "chapter": "04.06",
+  "requires": [
+   "04.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#555",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Compare api and server",
+  "chapter": "04.07",
+  "requires": [
+   "04.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#561",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Framework versus library",
+  "chapter": "04.08",
+  "requires": [
+   "04.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#562",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "App Router",
+  "chapter": "04.08",
+  "requires": [
+   "04.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#563",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "File-based routing",
+  "chapter": "04.08",
+  "requires": [
+   "04.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#564",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`page.tsx`",
+  "chapter": "04.08",
+  "requires": [
+   "04.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#565",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`layout.tsx`",
+  "chapter": "04.08",
+  "requires": [
+   "04.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#566",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`route.ts`",
+  "chapter": "04.08",
+  "requires": [
+   "04.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#567",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`loading.tsx`",
+  "chapter": "04.08",
+  "requires": [
+   "04.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#568",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Server and Client Components",
+  "chapter": "04.09",
+  "requires": [
+   "04.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#569",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "SSR and CSR",
+  "chapter": "04.09",
+  "requires": [
+   "04.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#570",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Hydration",
+  "chapter": "04.09",
+  "requires": [
+   "04.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#571",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Dynamic routes",
+  "chapter": "04.09",
+  "requires": [
+   "04.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#572",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Route Handlers",
+  "chapter": "04.09",
+  "requires": [
+   "04.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#573",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Metadata",
+  "chapter": "04.09",
+  "requires": [
+   "04.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#574",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Providers",
+  "chapter": "04.10",
+  "requires": [
+   "04.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#575",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Rewrites",
+  "chapter": "04.10",
+  "requires": [
+   "04.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#576",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Reverse proxies",
+  "chapter": "04.10",
+  "requires": [
+   "04.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#577",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Build configuration",
+  "chapter": "04.10",
+  "requires": [
+   "04.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#578",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Webpack configuration where relevant",
+  "chapter": "04.10",
+  "requires": [
+   "04.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#594",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Why databases exist",
+  "chapter": "05.01",
+  "requires": [
+   "04.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#595",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Tables, rows and columns",
+  "chapter": "05.01",
+  "requires": [
+   "04.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#596",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Data types",
+  "chapter": "05.01",
+  "requires": [
+   "04.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#597",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Primary keys",
+  "chapter": "05.01",
+  "requires": [
+   "04.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#598",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Foreign keys",
+  "chapter": "05.01",
+  "requires": [
+   "04.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#599",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Relationships",
+  "chapter": "05.01",
+  "requires": [
+   "04.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#600",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "CRUD operations",
+  "chapter": "05.02",
+  "requires": [
+   "05.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#601",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "SQL queries",
+  "chapter": "05.02",
+  "requires": [
+   "05.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#602",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Joins",
+  "chapter": "05.02",
+  "requires": [
+   "05.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#603",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Constraints",
+  "chapter": "05.02",
+  "requires": [
+   "05.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#604",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Indexes",
+  "chapter": "05.02",
+  "requires": [
+   "05.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#605",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Transactions",
+  "chapter": "05.03",
+  "requires": [
+   "05.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#606",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "JSONB",
+  "chapter": "05.03",
+  "requires": [
+   "05.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#607",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "UUIDs",
+  "chapter": "05.03",
+  "requires": [
+   "05.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#608",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Cascading deletion",
+  "chapter": "05.03",
+  "requires": [
+   "05.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#609",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Database migrations",
+  "chapter": "05.03",
+  "requires": [
+   "05.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#610",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Triggers",
+  "chapter": "05.03",
+  "requires": [
+   "05.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#611",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "PostgreSQL and PL/pgSQL",
+  "chapter": "05.03",
+  "requires": [
+   "05.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#617",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Database hosting",
+  "chapter": "05.04",
+  "requires": [
+   "05.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#618",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Supabase client libraries",
+  "chapter": "05.04",
+  "requires": [
+   "05.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#619",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Authentication",
+  "chapter": "05.04",
+  "requires": [
+   "05.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#620",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "PostgREST",
+  "chapter": "05.04",
+  "requires": [
+   "05.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#621",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Realtime subscriptions",
+  "chapter": "05.04",
+  "requires": [
+   "05.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#622",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Anonymous versus service-role access",
+  "chapter": "05.04",
+  "requires": [
+   "05.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#623",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Row Level Security",
+  "chapter": "05.04",
+  "requires": [
+   "05.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#624",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Server-side database operations",
+  "chapter": "05.04",
+  "requires": [
+   "05.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#632",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Schema files present in source code",
+  "chapter": "05.05",
+  "requires": [
+   "05.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#633",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Schema inferred from application queries",
+  "chapter": "05.05",
+  "requires": [
+   "05.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#634",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Schema confirmed to exist in the deployed database",
+  "chapter": "05.05",
+  "requires": [
+   "05.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#635",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Unknown database state",
+  "chapter": "05.05",
+  "requires": [
+   "05.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#643",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Identity",
+  "chapter": "05.06",
+  "requires": [
+   "05.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#644",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Authentication versus authorization",
+  "chapter": "05.06",
+  "requires": [
+   "05.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#645",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Password hashing",
+  "chapter": "05.06",
+  "requires": [
+   "05.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#646",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Salt",
+  "chapter": "05.06",
+  "requires": [
+   "05.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#647",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "bcrypt",
+  "chapter": "05.06",
+  "requires": [
+   "05.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#648",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sessions",
+  "chapter": "05.06",
+  "requires": [
+   "05.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#649",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Cookies",
+  "chapter": "05.06",
+  "requires": [
+   "05.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#650",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Tokens",
+  "chapter": "05.07",
+  "requires": [
+   "05.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#651",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "JWT concepts for comparison",
+  "chapter": "05.07",
+  "requires": [
+   "05.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#652",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "HMAC-SHA256",
+  "chapter": "05.07",
+  "requires": [
+   "05.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#653",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "OTP authentication",
+  "chapter": "05.07",
+  "requires": [
+   "05.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#654",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Google OAuth 2.0",
+  "chapter": "05.07",
+  "requires": [
+   "05.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#655",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "OAuth state validation",
+  "chapter": "05.07",
+  "requires": [
+   "05.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#656",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Password reset flows",
+  "chapter": "05.08",
+  "requires": [
+   "05.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#657",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Trust boundaries",
+  "chapter": "05.08",
+  "requires": [
+   "05.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#658",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Server-side identity verification",
+  "chapter": "05.08",
+  "requires": [
+   "05.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#659",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Access control",
+  "chapter": "05.08",
+  "requires": [
+   "05.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#660",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Input validation",
+  "chapter": "05.09",
+  "requires": [
+   "05.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#661",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "XSS",
+  "chapter": "05.09",
+  "requires": [
+   "05.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#662",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "CSRF",
+  "chapter": "05.09",
+  "requires": [
+   "05.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#663",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "IDOR",
+  "chapter": "05.09",
+  "requires": [
+   "05.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#664",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Rate limiting",
+  "chapter": "05.09",
+  "requires": [
+   "05.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#665",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Credential management",
+  "chapter": "05.09",
+  "requires": [
+   "05.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#667",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Compare login paths and isolated tests",
+  "chapter": "05.10",
+  "requires": [
+   "05.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#689",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Root directory",
+  "chapter": "06.01",
+  "requires": [
+   "05.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#690",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`client/`",
+  "chapter": "06.01",
+  "requires": [
+   "05.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#691",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`api/`",
+  "chapter": "06.01",
+  "requires": [
+   "05.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#692",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`server/`",
+  "chapter": "06.01",
+  "requires": [
+   "05.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#693",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`shared/`",
+  "chapter": "06.01",
+  "requires": [
+   "05.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#694",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/`",
+  "chapter": "06.01",
+  "requires": [
+   "05.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#695",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/app/`",
+  "chapter": "06.02",
+  "requires": [
+   "06.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#696",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/components/`",
+  "chapter": "06.02",
+  "requires": [
+   "06.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#697",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/context/`",
+  "chapter": "06.02",
+  "requires": [
+   "06.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#698",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/lib/`",
+  "chapter": "06.02",
+  "requires": [
+   "06.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#699",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/public/`",
+  "chapter": "06.02",
+  "requires": [
+   "06.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#700",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/supabase/`",
+  "chapter": "06.02",
+  "requires": [
+   "06.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#701",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/java-runner/`",
+  "chapter": "06.02",
+  "requires": [
+   "06.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#702",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Scripts",
+  "chapter": "06.03",
+  "requires": [
+   "06.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#703",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Configuration files",
+  "chapter": "06.03",
+  "requires": [
+   "06.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#704",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Vendored dependencies",
+  "chapter": "06.03",
+  "requires": [
+   "06.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#705",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Backup files",
+  "chapter": "06.03",
+  "requires": [
+   "06.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#706",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Unused sub-apps",
+  "chapter": "06.03",
+  "requires": [
+   "06.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#707",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Reference assets",
+  "chapter": "06.03",
+  "requires": [
+   "06.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#708",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Generated artifacts",
+  "chapter": "06.03",
+  "requires": [
+   "06.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#710",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Linking two deployments",
+  "chapter": "06.04",
+  "requires": [
+   "06.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#716",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Entry points",
+  "chapter": "06.05",
+  "requires": [
+   "06.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#717",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Module loading",
+  "chapter": "06.05",
+  "requires": [
+   "06.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#718",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Configuration loading",
+  "chapter": "06.05",
+  "requires": [
+   "06.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#719",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Environment variables",
+  "chapter": "06.05",
+  "requires": [
+   "06.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#720",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Provider initialization",
+  "chapter": "06.05",
+  "requires": [
+   "06.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#721",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Authentication checks",
+  "chapter": "06.06",
+  "requires": [
+   "06.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#722",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Routing",
+  "chapter": "06.06",
+  "requires": [
+   "06.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#723",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Rendering",
+  "chapter": "06.06",
+  "requires": [
+   "06.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#724",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Database initialization",
+  "chapter": "06.06",
+  "requires": [
+   "06.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#725",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "External service initialization",
+  "chapter": "06.06",
+  "requires": [
+   "06.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#726",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Browser runtime initialization",
+  "chapter": "06.06",
+  "requires": [
+   "06.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#730",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Complete architecture diagram",
+  "chapter": "06.07",
+  "requires": [
+   "06.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#731",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Local-development architecture",
+  "chapter": "06.07",
+  "requires": [
+   "06.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#732",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Production architecture",
+  "chapter": "06.07",
+  "requires": [
+   "06.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#733",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Browser versus server boundaries",
+  "chapter": "06.07",
+  "requires": [
+   "06.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#734",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "File dependency map",
+  "chapter": "06.07",
+  "requires": [
+   "06.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#735",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Module dependency map",
+  "chapter": "06.07",
+  "requires": [
+   "06.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#736",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Data flow diagram",
+  "chapter": "06.07",
+  "requires": [
+   "06.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#737",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Deployment topology",
+  "chapter": "06.07",
+  "requires": [
+   "06.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#738",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Startup sequence diagram",
+  "chapter": "06.07",
+  "requires": [
+   "06.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#750",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Artificial intelligence",
+  "chapter": "07.01",
+  "requires": [
+   "06.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#751",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Machine learning",
+  "chapter": "07.01",
+  "requires": [
+   "06.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#752",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Neural networks",
+  "chapter": "07.01",
+  "requires": [
+   "06.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#753",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Large language models",
+  "chapter": "07.01",
+  "requires": [
+   "06.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#754",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Training versus inference",
+  "chapter": "07.01",
+  "requires": [
+   "06.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#755",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Tokens",
+  "chapter": "07.02",
+  "requires": [
+   "07.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#756",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Context windows",
+  "chapter": "07.02",
+  "requires": [
+   "07.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#757",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Prompts",
+  "chapter": "07.02",
+  "requires": [
+   "07.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#758",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "System and user messages",
+  "chapter": "07.02",
+  "requires": [
+   "07.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#759",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Reasoning models",
+  "chapter": "07.02",
+  "requires": [
+   "07.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#760",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Temperature and generation settings",
+  "chapter": "07.02",
+  "requires": [
+   "07.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#761",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Token limits",
+  "chapter": "07.02",
+  "requires": [
+   "07.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#762",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Rate limits",
+  "chapter": "07.02",
+  "requires": [
+   "07.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#763",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "API-based model inference",
+  "chapter": "07.02",
+  "requires": [
+   "07.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#769",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Vaaya AI",
+  "chapter": "07.03",
+  "requires": [
+   "07.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#770",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Groq",
+  "chapter": "07.03",
+  "requires": [
+   "07.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#771",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "OpenAI-compatible APIs",
+  "chapter": "07.03",
+  "requires": [
+   "07.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#772",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Model configuration",
+  "chapter": "07.03",
+  "requires": [
+   "07.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#773",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Provider selection",
+  "chapter": "07.03",
+  "requires": [
+   "07.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#774",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Provider fallback",
+  "chapter": "07.03",
+  "requires": [
+   "07.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#775",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Token-budget estimation",
+  "chapter": "07.04",
+  "requires": [
+   "07.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#776",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Automatic continuation",
+  "chapter": "07.04",
+  "requires": [
+   "07.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#777",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Retry logic",
+  "chapter": "07.04",
+  "requires": [
+   "07.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#778",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Thinking mode",
+  "chapter": "07.04",
+  "requires": [
+   "07.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#779",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Engineering mode",
+  "chapter": "07.04",
+  "requires": [
+   "07.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#780",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Predefined answers",
+  "chapter": "07.05",
+  "requires": [
+   "07.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#781",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Response middleware",
+  "chapter": "07.05",
+  "requires": [
+   "07.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#782",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Prompt construction",
+  "chapter": "07.05",
+  "requires": [
+   "07.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#783",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Error handling",
+  "chapter": "07.05",
+  "requires": [
+   "07.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#789",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Why streaming exists",
+  "chapter": "07.06",
+  "requires": [
+   "07.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#790",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Traditional HTTP responses versus streaming responses",
+  "chapter": "07.06",
+  "requires": [
+   "07.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#791",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Network chunks",
+  "chapter": "07.06",
+  "requires": [
+   "07.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#792",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "UTF-8 encoding",
+  "chapter": "07.06",
+  "requires": [
+   "07.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#793",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "TextDecoder",
+  "chapter": "07.06",
+  "requires": [
+   "07.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#794",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "ReadableStream",
+  "chapter": "07.06",
+  "requires": [
+   "07.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#795",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Server-Sent Events",
+  "chapter": "07.06",
+  "requires": [
+   "07.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#796",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "SSE framing",
+  "chapter": "07.07",
+  "requires": [
+   "07.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#797",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Partial-line buffering",
+  "chapter": "07.07",
+  "requires": [
+   "07.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#798",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Stream cancellation",
+  "chapter": "07.07",
+  "requires": [
+   "07.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#799",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "AbortController",
+  "chapter": "07.07",
+  "requires": [
+   "07.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#800",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Client-side progressive rendering",
+  "chapter": "07.07",
+  "requires": [
+   "07.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#804",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/app/api/chat/route.ts`",
+  "chapter": "07.08",
+  "requires": [
+   "07.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#805",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/app/api/chat/stream/route.ts`",
+  "chapter": "07.08",
+  "requires": [
+   "07.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#806",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/lib/ai/openrouter-client.ts`",
+  "chapter": "07.08",
+  "requires": [
+   "07.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#807",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/lib/ai/response-middleware.ts`",
+  "chapter": "07.08",
+  "requires": [
+   "07.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#808",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/lib/ai/predefined-answers.ts`",
+  "chapter": "07.08",
+  "requires": [
+   "07.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#809",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/lib/ai/preload-client.ts`",
+  "chapter": "07.08",
+  "requires": [
+   "07.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#810",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/lib/prompts/engineering-prompt.ts`",
+  "chapter": "07.08",
+  "requires": [
+   "07.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#811",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/context/chat-context.tsx`",
+  "chapter": "07.08",
+  "requires": [
+   "07.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#812",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Relevant chat UI files",
+  "chapter": "07.08",
+  "requires": [
+   "07.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#826",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Text versus binary files",
+  "chapter": "08.01",
+  "requires": [
+   "07.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#827",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "File formats",
+  "chapter": "08.01",
+  "requires": [
+   "07.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#828",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "MIME types",
+  "chapter": "08.01",
+  "requires": [
+   "07.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#829",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "File objects",
+  "chapter": "08.01",
+  "requires": [
+   "07.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#830",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Blob",
+  "chapter": "08.01",
+  "requires": [
+   "07.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#831",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "ArrayBuffer",
+  "chapter": "08.02",
+  "requires": [
+   "08.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#832",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Byte arrays",
+  "chapter": "08.02",
+  "requires": [
+   "08.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#833",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Multipart uploads",
+  "chapter": "08.02",
+  "requires": [
+   "08.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#834",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "FormData",
+  "chapter": "08.02",
+  "requires": [
+   "08.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#835",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "File parsing",
+  "chapter": "08.03",
+  "requires": [
+   "08.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#836",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Text extraction",
+  "chapter": "08.03",
+  "requires": [
+   "08.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#837",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Character encoding",
+  "chapter": "08.03",
+  "requires": [
+   "08.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#838",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "OCR",
+  "chapter": "08.03",
+  "requires": [
+   "08.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#839",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Text normalization",
+  "chapter": "08.03",
+  "requires": [
+   "08.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#840",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Chunking",
+  "chapter": "08.04",
+  "requires": [
+   "08.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#841",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Overlapping chunks",
+  "chapter": "08.04",
+  "requires": [
+   "08.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#842",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Keywords",
+  "chapter": "08.04",
+  "requires": [
+   "08.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#843",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Token estimation",
+  "chapter": "08.04",
+  "requires": [
+   "08.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#847",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "pdf-parse",
+  "chapter": "08.05",
+  "requires": [
+   "08.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#848",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Mammoth",
+  "chapter": "08.05",
+  "requires": [
+   "08.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#849",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "XLSX",
+  "chapter": "08.05",
+  "requires": [
+   "08.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#850",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Tesseract.js",
+  "chapter": "08.05",
+  "requires": [
+   "08.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#851",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "JSON processing",
+  "chapter": "08.05",
+  "requires": [
+   "08.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#852",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "HTML text extraction",
+  "chapter": "08.05",
+  "requires": [
+   "08.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#854",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Route to prompt, retrieval and disabled generation",
+  "chapter": "08.06",
+  "requires": [
+   "08.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#872",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Temporary versus persistent application state",
+  "chapter": "09.01",
+  "requires": [
+   "08.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#873",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "React Context",
+  "chapter": "09.01",
+  "requires": [
+   "08.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#874",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "LocalStorage",
+  "chapter": "09.01",
+  "requires": [
+   "08.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#875",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "SessionStorage",
+  "chapter": "09.01",
+  "requires": [
+   "08.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#876",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Browser caching",
+  "chapter": "09.01",
+  "requires": [
+   "08.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#877",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Database persistence",
+  "chapter": "09.01",
+  "requires": [
+   "08.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#878",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Synchronization",
+  "chapter": "09.02",
+  "requires": [
+   "09.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#879",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Optimistic updates",
+  "chapter": "09.02",
+  "requires": [
+   "09.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#880",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Race conditions",
+  "chapter": "09.02",
+  "requires": [
+   "09.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#881",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Data consistency",
+  "chapter": "09.02",
+  "requires": [
+   "09.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#882",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "CRUD operations",
+  "chapter": "09.03",
+  "requires": [
+   "09.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#883",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Message serialization",
+  "chapter": "09.03",
+  "requires": [
+   "09.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#884",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Error recovery",
+  "chapter": "09.03",
+  "requires": [
+   "09.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#888",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/lib/storage.ts`",
+  "chapter": "09.04",
+  "requires": [
+   "09.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#889",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/context/chat-context.tsx`",
+  "chapter": "09.04",
+  "requires": [
+   "09.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#890",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Conversation sidebar",
+  "chapter": "09.04",
+  "requires": [
+   "09.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#891",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Conversation APIs",
+  "chapter": "09.04",
+  "requires": [
+   "09.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#892",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Project APIs",
+  "chapter": "09.04",
+  "requires": [
+   "09.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#893",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Project pages",
+  "chapter": "09.04",
+  "requires": [
+   "09.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#894",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Message components",
+  "chapter": "09.04",
+  "requires": [
+   "09.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#895",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Conversation pinning",
+  "chapter": "09.05",
+  "requires": [
+   "09.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#896",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Private mode",
+  "chapter": "09.05",
+  "requires": [
+   "09.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#897",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Conversation title generation",
+  "chapter": "09.05",
+  "requires": [
+   "09.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#898",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Reply-to functionality",
+  "chapter": "09.05",
+  "requires": [
+   "09.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#899",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Regeneration",
+  "chapter": "09.05",
+  "requires": [
+   "09.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#900",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Conversation loading",
+  "chapter": "09.06",
+  "requires": [
+   "09.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#901",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Deletion",
+  "chapter": "09.06",
+  "requires": [
+   "09.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#902",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Project-scoped messages",
+  "chapter": "09.06",
+  "requires": [
+   "09.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#903",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "State restoration",
+  "chapter": "09.06",
+  "requires": [
+   "09.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#909",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Settings and personalization",
+  "chapter": "09.07",
+  "requires": [
+   "09.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#919",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Multi-user applications",
+  "chapter": "10.01",
+  "requires": [
+   "09.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#920",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Client-server synchronization",
+  "chapter": "10.01",
+  "requires": [
+   "09.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#921",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Real-time communication",
+  "chapter": "10.01",
+  "requires": [
+   "09.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#922",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Polling",
+  "chapter": "10.01",
+  "requires": [
+   "09.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#923",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Long polling",
+  "chapter": "10.01",
+  "requires": [
+   "09.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#924",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "WebSockets",
+  "chapter": "10.01",
+  "requires": [
+   "09.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#925",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Server-Sent Events",
+  "chapter": "10.02",
+  "requires": [
+   "10.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#926",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Publish-subscribe systems",
+  "chapter": "10.02",
+  "requires": [
+   "10.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#927",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Database change notifications",
+  "chapter": "10.02",
+  "requires": [
+   "10.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#928",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "EventSource",
+  "chapter": "10.02",
+  "requires": [
+   "10.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#929",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Heartbeats",
+  "chapter": "10.02",
+  "requires": [
+   "10.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#930",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Connection lifecycle",
+  "chapter": "10.02",
+  "requires": [
+   "10.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#931",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Connection cleanup",
+  "chapter": "10.02",
+  "requires": [
+   "10.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#932",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Membership and permissions",
+  "chapter": "10.03",
+  "requires": [
+   "10.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#938",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/components/teams/`",
+  "chapter": "10.04",
+  "requires": [
+   "10.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#939",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/lib/teams-api.ts`",
+  "chapter": "10.04",
+  "requires": [
+   "10.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#940",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Team-related route handlers",
+  "chapter": "10.04",
+  "requires": [
+   "10.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#941",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Invitation-related route handlers",
+  "chapter": "10.04",
+  "requires": [
+   "10.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#942",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Team database schema",
+  "chapter": "10.04",
+  "requires": [
+   "10.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#943",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Supabase Realtime",
+  "chapter": "10.05",
+  "requires": [
+   "10.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#944",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "SSE message streaming",
+  "chapter": "10.05",
+  "requires": [
+   "10.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#948",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Creating a team",
+  "chapter": "10.06",
+  "requires": [
+   "10.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#949",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Inviting a member",
+  "chapter": "10.06",
+  "requires": [
+   "10.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#950",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Accepting and declining an invitation",
+  "chapter": "10.06",
+  "requires": [
+   "10.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#951",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending a message",
+  "chapter": "10.06",
+  "requires": [
+   "10.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#952",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Receiving a message in another browser",
+  "chapter": "10.06",
+  "requires": [
+   "10.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#953",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Removing a member",
+  "chapter": "10.07",
+  "requires": [
+   "10.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#954",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Leaving a team",
+  "chapter": "10.07",
+  "requires": [
+   "10.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#955",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Archiving and restoring a team",
+  "chapter": "10.07",
+  "requires": [
+   "10.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#956",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Deleting a team",
+  "chapter": "10.07",
+  "requires": [
+   "10.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#972",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Source code",
+  "chapter": "11.01",
+  "requires": [
+   "10.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#973",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Lexical analysis",
+  "chapter": "11.01",
+  "requires": [
+   "10.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#974",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Tokens",
+  "chapter": "11.01",
+  "requires": [
+   "10.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#975",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Parsing",
+  "chapter": "11.01",
+  "requires": [
+   "10.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#976",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Abstract syntax trees",
+  "chapter": "11.01",
+  "requires": [
+   "10.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#977",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Compilation",
+  "chapter": "11.01",
+  "requires": [
+   "10.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#978",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Interpretation",
+  "chapter": "11.01",
+  "requires": [
+   "10.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#979",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Machine code",
+  "chapter": "11.01",
+  "requires": [
+   "10.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#980",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Bytecode",
+  "chapter": "11.02",
+  "requires": [
+   "11.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#981",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Virtual machines",
+  "chapter": "11.02",
+  "requires": [
+   "11.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#982",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Runtimes",
+  "chapter": "11.02",
+  "requires": [
+   "11.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#983",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Standard input",
+  "chapter": "11.02",
+  "requires": [
+   "11.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#984",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Standard output",
+  "chapter": "11.02",
+  "requires": [
+   "11.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#985",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Standard error",
+  "chapter": "11.02",
+  "requires": [
+   "11.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#986",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Execution environments",
+  "chapter": "11.03",
+  "requires": [
+   "11.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#987",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sandboxing",
+  "chapter": "11.03",
+  "requires": [
+   "11.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#988",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Interprocess communication",
+  "chapter": "11.03",
+  "requires": [
+   "11.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#996",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Syntax",
+  "chapter": "11.04",
+  "requires": [
+   "11.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#997",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Types",
+  "chapter": "11.04",
+  "requires": [
+   "11.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#998",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Variables",
+  "chapter": "11.04",
+  "requires": [
+   "11.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#999",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Classes",
+  "chapter": "11.04",
+  "requires": [
+   "11.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1000",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Objects",
+  "chapter": "11.04",
+  "requires": [
+   "11.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1001",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Methods",
+  "chapter": "11.04",
+  "requires": [
+   "11.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1002",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Static methods",
+  "chapter": "11.04",
+  "requires": [
+   "11.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1003",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Access modifiers",
+  "chapter": "11.05",
+  "requires": [
+   "11.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1004",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Inheritance",
+  "chapter": "11.05",
+  "requires": [
+   "11.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1005",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Interfaces",
+  "chapter": "11.05",
+  "requires": [
+   "11.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1006",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Exceptions",
+  "chapter": "11.05",
+  "requires": [
+   "11.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1007",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Packages",
+  "chapter": "11.05",
+  "requires": [
+   "11.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1008",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Imports",
+  "chapter": "11.05",
+  "requires": [
+   "11.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1009",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Streams",
+  "chapter": "11.06",
+  "requires": [
+   "11.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1010",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Reflection",
+  "chapter": "11.06",
+  "requires": [
+   "11.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1011",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Class loaders",
+  "chapter": "11.06",
+  "requires": [
+   "11.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1012",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Bytecode",
+  "chapter": "11.06",
+  "requires": [
+   "11.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1013",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "JVM",
+  "chapter": "11.07",
+  "requires": [
+   "11.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1014",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "JDK",
+  "chapter": "11.07",
+  "requires": [
+   "11.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1015",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "JRE",
+  "chapter": "11.07",
+  "requires": [
+   "11.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1016",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`javac`",
+  "chapter": "11.07",
+  "requires": [
+   "11.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1017",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Java compiler API",
+  "chapter": "11.07",
+  "requires": [
+   "11.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1021",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "CheerpJ",
+  "chapter": "11.08",
+  "requires": [
+   "11.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1022",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Running Java inside a browser",
+  "chapter": "11.08",
+  "requires": [
+   "11.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1023",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`InMemoryRunner.java`",
+  "chapter": "11.08",
+  "requires": [
+   "11.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1024",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`Bridge.java`",
+  "chapter": "11.08",
+  "requires": [
+   "11.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1025",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`javaWorker.js`",
+  "chapter": "11.08",
+  "requires": [
+   "11.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1026",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`javaExecutor.js`",
+  "chapter": "11.08",
+  "requires": [
+   "11.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1027",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Java compilation in memory",
+  "chapter": "11.08",
+  "requires": [
+   "11.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1028",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Interactive console input",
+  "chapter": "11.09",
+  "requires": [
+   "11.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1029",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "JavaScript-to-Java communication",
+  "chapter": "11.09",
+  "requires": [
+   "11.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1030",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "SHA-256 hashing",
+  "chapter": "11.09",
+  "requires": [
+   "11.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1031",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "IndexedDB bytecode caching",
+  "chapter": "11.09",
+  "requires": [
+   "11.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1032",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "JAR generation",
+  "chapter": "11.09",
+  "requires": [
+   "11.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1033",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Java version compatibility",
+  "chapter": "11.09",
+  "requires": [
+   "11.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1034",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`build-java-runner.sh`",
+  "chapter": "11.09",
+  "requires": [
+   "11.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1042",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Syntax and indentation",
+  "chapter": "11.10",
+  "requires": [
+   "11.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1043",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Variables",
+  "chapter": "11.10",
+  "requires": [
+   "11.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1044",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Types",
+  "chapter": "11.10",
+  "requires": [
+   "11.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1045",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Functions",
+  "chapter": "11.10",
+  "requires": [
+   "11.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1046",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Lists",
+  "chapter": "11.10",
+  "requires": [
+   "11.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1047",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Dictionaries",
+  "chapter": "11.10",
+  "requires": [
+   "11.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1048",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Modules",
+  "chapter": "11.11",
+  "requires": [
+   "11.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1049",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Classes",
+  "chapter": "11.11",
+  "requires": [
+   "11.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1050",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Exceptions",
+  "chapter": "11.11",
+  "requires": [
+   "11.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1051",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "File handling",
+  "chapter": "11.11",
+  "requires": [
+   "11.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1052",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Packages",
+  "chapter": "11.11",
+  "requires": [
+   "11.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1053",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Standard library",
+  "chapter": "11.11",
+  "requires": [
+   "11.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1054",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "AST",
+  "chapter": "11.11",
+  "requires": [
+   "11.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1055",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Input/output",
+  "chapter": "11.11",
+  "requires": [
+   "11.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1056",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Scientific computing libraries relevant to the project",
+  "chapter": "11.11",
+  "requires": [
+   "11.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1060",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Pyodide",
+  "chapter": "11.12",
+  "requires": [
+   "11.11"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1061",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Python inside WebAssembly",
+  "chapter": "11.12",
+  "requires": [
+   "11.11"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1062",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`pythonWorker.js`",
+  "chapter": "11.12",
+  "requires": [
+   "11.11"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1063",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`pythonExecutor.js`",
+  "chapter": "11.12",
+  "requires": [
+   "11.11"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1064",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Lazy package loading",
+  "chapter": "11.12",
+  "requires": [
+   "11.11"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1065",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "AST-based import detection",
+  "chapter": "11.12",
+  "requires": [
+   "11.11"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1066",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Execution namespaces",
+  "chapter": "11.13",
+  "requires": [
+   "11.12"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1067",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Interactive stdin",
+  "chapter": "11.13",
+  "requires": [
+   "11.12"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1068",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "SharedArrayBuffer",
+  "chapter": "11.13",
+  "requires": [
+   "11.12"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1069",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Atomics",
+  "chapter": "11.13",
+  "requires": [
+   "11.12"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1070",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Execution cancellation and timeouts",
+  "chapter": "11.13",
+  "requires": [
+   "11.12"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1071",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "NumPy",
+  "chapter": "11.14",
+  "requires": [
+   "11.13"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1072",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Matplotlib",
+  "chapter": "11.14",
+  "requires": [
+   "11.13"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1073",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Plotly",
+  "chapter": "11.14",
+  "requires": [
+   "11.13"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1074",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Plot generation and display",
+  "chapter": "11.14",
+  "requires": [
+   "11.13"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1082",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Compilation",
+  "chapter": "11.15",
+  "requires": [
+   "11.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1083",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Variables and functions",
+  "chapter": "11.15",
+  "requires": [
+   "11.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1084",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Headers",
+  "chapter": "11.15",
+  "requires": [
+   "11.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1085",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Libraries",
+  "chapter": "11.15",
+  "requires": [
+   "11.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1086",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Basic memory concepts",
+  "chapter": "11.15",
+  "requires": [
+   "11.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1087",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Standard input/output",
+  "chapter": "11.15",
+  "requires": [
+   "11.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1088",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "GCC",
+  "chapter": "11.15",
+  "requires": [
+   "11.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1089",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Compiler arguments",
+  "chapter": "11.15",
+  "requires": [
+   "11.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1093",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Wandbox",
+  "chapter": "11.16",
+  "requires": [
+   "11.15"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1094",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Remote compilation",
+  "chapter": "11.16",
+  "requires": [
+   "11.15"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1095",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`cExecutor.js`",
+  "chapter": "11.16",
+  "requires": [
+   "11.15"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1096",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`wandbox.ts`",
+  "chapter": "11.16",
+  "requires": [
+   "11.15"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1097",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`/api/compile`",
+  "chapter": "11.16",
+  "requires": [
+   "11.15"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1098",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Input forwarding",
+  "chapter": "11.16",
+  "requires": [
+   "11.15"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1099",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Execution responses",
+  "chapter": "11.16",
+  "requires": [
+   "11.15"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1100",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Limitations of the current C/C++ implementation",
+  "chapter": "11.16",
+  "requires": [
+   "11.15"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1108",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Browser execution",
+  "chapter": "11.17",
+  "requires": [
+   "11.16"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1109",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Iframes",
+  "chapter": "11.17",
+  "requires": [
+   "11.16"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1110",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`srcdoc`",
+  "chapter": "11.17",
+  "requires": [
+   "11.16"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1111",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sandbox attributes",
+  "chapter": "11.17",
+  "requires": [
+   "11.16"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1112",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Dynamic evaluation",
+  "chapter": "11.17",
+  "requires": [
+   "11.16"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1113",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "postMessage",
+  "chapter": "11.18",
+  "requires": [
+   "11.17"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1114",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Capturing console output",
+  "chapter": "11.18",
+  "requires": [
+   "11.17"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1115",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Interactive prompt behavior",
+  "chapter": "11.18",
+  "requires": [
+   "11.17"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1116",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Isolation boundaries",
+  "chapter": "11.18",
+  "requires": [
+   "11.17"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1117",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Security limitations",
+  "chapter": "11.18",
+  "requires": [
+   "11.17"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1125",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Monaco Editor",
+  "chapter": "11.19",
+  "requires": [
+   "11.18"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1126",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Code editor state",
+  "chapter": "11.19",
+  "requires": [
+   "11.18"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1127",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Language selection",
+  "chapter": "11.19",
+  "requires": [
+   "11.18"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1128",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Run and stop buttons",
+  "chapter": "11.19",
+  "requires": [
+   "11.18"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1129",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Console rendering",
+  "chapter": "11.19",
+  "requires": [
+   "11.18"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1130",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Interactive input",
+  "chapter": "11.19",
+  "requires": [
+   "11.18"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1131",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Error display",
+  "chapter": "11.20",
+  "requires": [
+   "11.19"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1132",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Plot rendering",
+  "chapter": "11.20",
+  "requires": [
+   "11.19"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1133",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Runtime loading",
+  "chapter": "11.20",
+  "requires": [
+   "11.19"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1134",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Execution lifecycle",
+  "chapter": "11.20",
+  "requires": [
+   "11.19"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1135",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`compiler.tsx` and related components",
+  "chapter": "11.20",
+  "requires": [
+   "11.19"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1153",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Browser main thread",
+  "chapter": "12.01",
+  "requires": [
+   "11.20"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1154",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Background threads",
+  "chapter": "12.01",
+  "requires": [
+   "11.20"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1155",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Processes",
+  "chapter": "12.01",
+  "requires": [
+   "11.20"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1156",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Concurrency",
+  "chapter": "12.01",
+  "requires": [
+   "11.20"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1157",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Parallelism",
+  "chapter": "12.01",
+  "requires": [
+   "11.20"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1158",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Web Workers",
+  "chapter": "12.01",
+  "requires": [
+   "11.20"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1159",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Service Workers",
+  "chapter": "12.01",
+  "requires": [
+   "11.20"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1160",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Message passing",
+  "chapter": "12.02",
+  "requires": [
+   "12.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1161",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Transferable objects",
+  "chapter": "12.02",
+  "requires": [
+   "12.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1162",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Shared memory",
+  "chapter": "12.02",
+  "requires": [
+   "12.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1163",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Race conditions",
+  "chapter": "12.02",
+  "requires": [
+   "12.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1164",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Synchronization",
+  "chapter": "12.02",
+  "requires": [
+   "12.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1165",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Atomics",
+  "chapter": "12.02",
+  "requires": [
+   "12.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1166",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Typed arrays",
+  "chapter": "12.03",
+  "requires": [
+   "12.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1167",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "ArrayBuffer",
+  "chapter": "12.03",
+  "requires": [
+   "12.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1168",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "SharedArrayBuffer",
+  "chapter": "12.03",
+  "requires": [
+   "12.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1169",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Cross-origin isolation",
+  "chapter": "12.03",
+  "requires": [
+   "12.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1170",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "COOP",
+  "chapter": "12.03",
+  "requires": [
+   "12.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1171",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "COEP",
+  "chapter": "12.03",
+  "requires": [
+   "12.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1172",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Browser caching",
+  "chapter": "12.04",
+  "requires": [
+   "12.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1173",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "IndexedDB",
+  "chapter": "12.04",
+  "requires": [
+   "12.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1174",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Cache API",
+  "chapter": "12.04",
+  "requires": [
+   "12.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1175",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "HTTP Range requests",
+  "chapter": "12.04",
+  "requires": [
+   "12.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1181",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Why WebAssembly exists",
+  "chapter": "12.05",
+  "requires": [
+   "12.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1182",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Binary execution formats",
+  "chapter": "12.05",
+  "requires": [
+   "12.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1183",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "JavaScript versus WebAssembly",
+  "chapter": "12.05",
+  "requires": [
+   "12.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1184",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Linear memory",
+  "chapter": "12.05",
+  "requires": [
+   "12.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1185",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Imports and exports",
+  "chapter": "12.05",
+  "requires": [
+   "12.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1186",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Memory pointers",
+  "chapter": "12.05",
+  "requires": [
+   "12.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1187",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Memory allocation",
+  "chapter": "12.06",
+  "requires": [
+   "12.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1188",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "SIMD",
+  "chapter": "12.06",
+  "requires": [
+   "12.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1189",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Relaxed SIMD",
+  "chapter": "12.06",
+  "requires": [
+   "12.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1190",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Multithreading",
+  "chapter": "12.06",
+  "requires": [
+   "12.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1191",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Stack memory",
+  "chapter": "12.06",
+  "requires": [
+   "12.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1192",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Thread-local storage",
+  "chapter": "12.06",
+  "requires": [
+   "12.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1193",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "JavaScript-WebAssembly interoperability",
+  "chapter": "12.06",
+  "requires": [
+   "12.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1199",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "What sound is",
+  "chapter": "12.07",
+  "requires": [
+   "12.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1200",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sound waves",
+  "chapter": "12.07",
+  "requires": [
+   "12.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1201",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Frequency",
+  "chapter": "12.07",
+  "requires": [
+   "12.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1202",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Amplitude",
+  "chapter": "12.07",
+  "requires": [
+   "12.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1203",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Digital audio",
+  "chapter": "12.07",
+  "requires": [
+   "12.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1204",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sampling",
+  "chapter": "12.07",
+  "requires": [
+   "12.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1205",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sample rates",
+  "chapter": "12.07",
+  "requires": [
+   "12.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1206",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "PCM",
+  "chapter": "12.08",
+  "requires": [
+   "12.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1207",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Mono and stereo",
+  "chapter": "12.08",
+  "requires": [
+   "12.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1208",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Audio frames",
+  "chapter": "12.08",
+  "requires": [
+   "12.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1209",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Resampling",
+  "chapter": "12.08",
+  "requires": [
+   "12.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1210",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Interpolation",
+  "chapter": "12.08",
+  "requires": [
+   "12.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1211",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Anti-aliasing concepts",
+  "chapter": "12.08",
+  "requires": [
+   "12.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1212",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Voice activity detection",
+  "chapter": "12.09",
+  "requires": [
+   "12.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1213",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Speech recognition",
+  "chapter": "12.09",
+  "requires": [
+   "12.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1214",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Acoustic and language models at an appropriate conceptual level",
+  "chapter": "12.09",
+  "requires": [
+   "12.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1215",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "On-device inference versus cloud inference",
+  "chapter": "12.09",
+  "requires": [
+   "12.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1221",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`AI_UI/src/lib/tinyasr.ts`",
+  "chapter": "12.10",
+  "requires": [
+   "12.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1222",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`tinyasr-worker.js`",
+  "chapter": "12.10",
+  "requires": [
+   "12.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1223",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`tinyasr-helper.js`",
+  "chapter": "12.10",
+  "requires": [
+   "12.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1224",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`tinyasr-pcm-worklet.js`",
+  "chapter": "12.10",
+  "requires": [
+   "12.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1225",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "All four TinyASR WASM builds",
+  "chapter": "12.10",
+  "requires": [
+   "12.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1226",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Model downloading",
+  "chapter": "12.11",
+  "requires": [
+   "12.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1227",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Decompression",
+  "chapter": "12.11",
+  "requires": [
+   "12.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1228",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Language packs",
+  "chapter": "12.11",
+  "requires": [
+   "12.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1229",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Silero VAD",
+  "chapter": "12.11",
+  "requires": [
+   "12.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1230",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Paragraph model",
+  "chapter": "12.11",
+  "requires": [
+   "12.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1231",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Browser caching",
+  "chapter": "12.11",
+  "requires": [
+   "12.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1232",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Hardware capability detection",
+  "chapter": "12.12",
+  "requires": [
+   "12.11"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1233",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Worker initialization",
+  "chapter": "12.12",
+  "requires": [
+   "12.11"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1234",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "WASM memory",
+  "chapter": "12.12",
+  "requires": [
+   "12.11"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1235",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Thread coordination",
+  "chapter": "12.12",
+  "requires": [
+   "12.11"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1236",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Atomics synchronization",
+  "chapter": "12.13",
+  "requires": [
+   "12.12"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1237",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Audio frame processing",
+  "chapter": "12.13",
+  "requires": [
+   "12.12"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1238",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Partial transcripts",
+  "chapter": "12.13",
+  "requires": [
+   "12.12"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1239",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Committed transcripts",
+  "chapter": "12.13",
+  "requires": [
+   "12.12"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1240",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "End-of-utterance handling",
+  "chapter": "12.13",
+  "requires": [
+   "12.12"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1241",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Chat input integration",
+  "chapter": "12.13",
+  "requires": [
+   "12.12"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1243",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Dictation trace and older providers",
+  "chapter": "12.14",
+  "requires": [
+   "12.13"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1257",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Installing development tools",
+  "chapter": "13.01",
+  "requires": [
+   "12.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1258",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Understanding every relevant command",
+  "chapter": "13.01",
+  "requires": [
+   "12.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1259",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Node.js and npm versions",
+  "chapter": "13.01",
+  "requires": [
+   "12.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1260",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Dependency installation",
+  "chapter": "13.01",
+  "requires": [
+   "12.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1261",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Project configuration",
+  "chapter": "13.01",
+  "requires": [
+   "12.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1262",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Environment variables",
+  "chapter": "13.01",
+  "requires": [
+   "12.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1263",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Local development",
+  "chapter": "13.01",
+  "requires": [
+   "12.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1264",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Development servers",
+  "chapter": "13.01",
+  "requires": [
+   "12.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1265",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Browser developer tools",
+  "chapter": "13.02",
+  "requires": [
+   "13.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1266",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Network inspection",
+  "chapter": "13.02",
+  "requires": [
+   "13.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1267",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "React debugging",
+  "chapter": "13.02",
+  "requires": [
+   "13.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1268",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Breakpoints",
+  "chapter": "13.02",
+  "requires": [
+   "13.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1269",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Reading stack traces",
+  "chapter": "13.02",
+  "requires": [
+   "13.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1270",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Logging",
+  "chapter": "13.02",
+  "requires": [
+   "13.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1271",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Database debugging",
+  "chapter": "13.02",
+  "requires": [
+   "13.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1272",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "API testing in isolated environments",
+  "chapter": "13.03",
+  "requires": [
+   "13.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1273",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Unit tests",
+  "chapter": "13.03",
+  "requires": [
+   "13.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1274",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Integration tests",
+  "chapter": "13.03",
+  "requires": [
+   "13.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1275",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "End-to-end tests",
+  "chapter": "13.03",
+  "requires": [
+   "13.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1276",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Test isolation",
+  "chapter": "13.03",
+  "requires": [
+   "13.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1277",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Mocking external services",
+  "chapter": "13.03",
+  "requires": [
+   "13.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1278",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Performance profiling",
+  "chapter": "13.04",
+  "requires": [
+   "13.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1279",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Memory leaks",
+  "chapter": "13.04",
+  "requires": [
+   "13.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1280",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Race-condition debugging",
+  "chapter": "13.04",
+  "requires": [
+   "13.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1281",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Git workflows",
+  "chapter": "13.05",
+  "requires": [
+   "13.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1282",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Build processes",
+  "chapter": "13.05",
+  "requires": [
+   "13.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1283",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Bundling",
+  "chapter": "13.05",
+  "requires": [
+   "13.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1284",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Production deployment",
+  "chapter": "13.05",
+  "requires": [
+   "13.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1285",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Vercel configuration",
+  "chapter": "13.05",
+  "requires": [
+   "13.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1286",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Reverse proxies",
+  "chapter": "13.05",
+  "requires": [
+   "13.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1287",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Continuous integration",
+  "chapter": "13.05",
+  "requires": [
+   "13.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1288",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Continuous deployment",
+  "chapter": "13.05",
+  "requires": [
+   "13.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1290",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Vercel, Render and Replit",
+  "chapter": "13.06",
+  "requires": [
+   "13.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1296",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "`autogit.py`",
+  "chapter": "13.07",
+  "requires": [
+   "13.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1297",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Git commit scripts",
+  "chapter": "13.07",
+  "requires": [
+   "13.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1298",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Java build scripts",
+  "chapter": "13.07",
+  "requires": [
+   "13.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1299",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Verification scripts",
+  "chapter": "13.07",
+  "requires": [
+   "13.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1300",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Database setup scripts",
+  "chapter": "13.07",
+  "requires": [
+   "13.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1306",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Missing server-side authorization",
+  "chapter": "13.08",
+  "requires": [
+   "13.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1307",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Duplicated authentication backends",
+  "chapter": "13.08",
+  "requires": [
+   "13.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1308",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Conflicting database schemas",
+  "chapter": "13.08",
+  "requires": [
+   "13.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1309",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Obsolete dependencies",
+  "chapter": "13.08",
+  "requires": [
+   "13.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1310",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Dead code",
+  "chapter": "13.09",
+  "requires": [
+   "13.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1311",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Oversized components",
+  "chapter": "13.09",
+  "requires": [
+   "13.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1312",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Documentation drift",
+  "chapter": "13.09",
+  "requires": [
+   "13.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1313",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Streaming edge cases",
+  "chapter": "13.09",
+  "requires": [
+   "13.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1314",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Error swallowing",
+  "chapter": "13.09",
+  "requires": [
+   "13.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1315",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Deployment rewrite mismatches",
+  "chapter": "13.09",
+  "requires": [
+   "13.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1316",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Missing automated tests",
+  "chapter": "13.09",
+  "requires": [
+   "13.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1333",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Root and build configuration",
+  "chapter": "14.01",
+  "requires": [
+   "13.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1333",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "client",
+  "chapter": "14.02",
+  "requires": [
+   "13.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1333",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "api",
+  "chapter": "14.03",
+  "requires": [
+   "13.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1333",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "server and shared",
+  "chapter": "14.04",
+  "requires": [
+   "13.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1333",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "AI_UI app",
+  "chapter": "14.05",
+  "requires": [
+   "13.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1333",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "AI_UI components",
+  "chapter": "14.06",
+  "requires": [
+   "13.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1333",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "AI_UI context and libraries",
+  "chapter": "14.07",
+  "requires": [
+   "13.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1333",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "AI_UI public and runtime",
+  "chapter": "14.08",
+  "requires": [
+   "13.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1333",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "AI_UI database and Java",
+  "chapter": "14.09",
+  "requires": [
+   "13.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1333",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "AI_UI auxiliary projects and configuration",
+  "chapter": "14.10",
+  "requires": [
+   "13.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1333",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Other trees, scripts and reference assets",
+  "chapter": "14.11",
+  "requires": [
+   "13.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1418",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Creating a project directory",
+  "chapter": "15.01",
+  "requires": [
+   "14.01",
+   "14.02",
+   "14.03",
+   "14.04",
+   "14.05",
+   "14.06",
+   "14.07",
+   "14.08",
+   "14.09",
+   "14.10",
+   "14.11"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1419",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Creating a basic HTML page",
+  "chapter": "15.02",
+  "requires": [
+   "15.01"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1420",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Styling the page",
+  "chapter": "15.03",
+  "requires": [
+   "15.02"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1421",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding JavaScript interaction",
+  "chapter": "15.04",
+  "requires": [
+   "15.03"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1422",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Introducing TypeScript",
+  "chapter": "15.05",
+  "requires": [
+   "15.04"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1423",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Building a React application",
+  "chapter": "15.06",
+  "requires": [
+   "15.05"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1424",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Creating a landing page",
+  "chapter": "15.07",
+  "requires": [
+   "15.06"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1425",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding navigation",
+  "chapter": "15.08",
+  "requires": [
+   "15.07"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1426",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Creating a backend",
+  "chapter": "15.09",
+  "requires": [
+   "15.08"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1427",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Connecting frontend and backend",
+  "chapter": "15.10",
+  "requires": [
+   "15.09"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1428",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Introducing Next.js",
+  "chapter": "15.11",
+  "requires": [
+   "15.10"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1429",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Building a database",
+  "chapter": "15.12",
+  "requires": [
+   "15.11"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1430",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Implementing secure authentication",
+  "chapter": "15.13",
+  "requires": [
+   "15.12"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1431",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Creating a basic AI chat",
+  "chapter": "15.14",
+  "requires": [
+   "15.13"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1432",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding streaming responses",
+  "chapter": "15.15",
+  "requires": [
+   "15.14"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1433",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding conversation persistence",
+  "chapter": "15.16",
+  "requires": [
+   "15.15"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1434",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding project organization",
+  "chapter": "15.17",
+  "requires": [
+   "15.16"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1435",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding file processing",
+  "chapter": "15.18",
+  "requires": [
+   "15.17"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1436",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding OCR",
+  "chapter": "15.19",
+  "requires": [
+   "15.18"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1437",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding settings",
+  "chapter": "15.20",
+  "requires": [
+   "15.19"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1438",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding real-time team chat",
+  "chapter": "15.21",
+  "requires": [
+   "15.20"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1439",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Building a code editor",
+  "chapter": "15.22",
+  "requires": [
+   "15.21"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1440",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding JavaScript execution",
+  "chapter": "15.23",
+  "requires": [
+   "15.22"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1441",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding remote C/C++ compilation",
+  "chapter": "15.24",
+  "requires": [
+   "15.23"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1442",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding Python execution",
+  "chapter": "15.25",
+  "requires": [
+   "15.24"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1443",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding Java execution",
+  "chapter": "15.26",
+  "requires": [
+   "15.25"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1444",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding interactive consoles",
+  "chapter": "15.27",
+  "requires": [
+   "15.26"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1445",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding plotting",
+  "chapter": "15.28",
+  "requires": [
+   "15.27"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1446",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding runtime caching",
+  "chapter": "15.29",
+  "requires": [
+   "15.28"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1447",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding speech recognition",
+  "chapter": "15.30",
+  "requires": [
+   "15.29"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1448",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Connecting all subsystems",
+  "chapter": "15.31",
+  "requires": [
+   "15.30"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1449",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding security controls",
+  "chapter": "15.32",
+  "requires": [
+   "15.31"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1450",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Adding automated tests",
+  "chapter": "15.33",
+  "requires": [
+   "15.32"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1451",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Building and deploying safely",
+  "chapter": "15.34",
+  "requires": [
+   "15.33"
+  ]
+ }
+]

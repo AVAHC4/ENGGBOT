@@ -1,0 +1,313 @@
+[
+  {
+    "file": "AI_UI/src/app/api/auth/google/route.ts",
+    "endpoint": "/api/auth/google",
+    "methods": [
+      "GET"
+    ],
+    "lines": 51
+  },
+  {
+    "file": "AI_UI/src/app/api/auth/google/callback/route.ts",
+    "endpoint": "/api/auth/google/callback",
+    "methods": [
+      "GET"
+    ],
+    "lines": 101
+  },
+  {
+    "file": "AI_UI/src/app/api/auth/login-password/route.ts",
+    "endpoint": "/api/auth/login-password",
+    "methods": [
+      "POST"
+    ],
+    "lines": 69
+  },
+  {
+    "file": "AI_UI/src/app/api/auth/otp/send/route.ts",
+    "endpoint": "/api/auth/otp/send",
+    "methods": [
+      "POST"
+    ],
+    "lines": 57
+  },
+  {
+    "file": "AI_UI/src/app/api/auth/otp/verify/route.ts",
+    "endpoint": "/api/auth/otp/verify",
+    "methods": [
+      "POST"
+    ],
+    "lines": 149
+  },
+  {
+    "file": "AI_UI/src/app/api/auth/reset-password/route.ts",
+    "endpoint": "/api/auth/reset-password",
+    "methods": [
+      "POST"
+    ],
+    "lines": 101
+  },
+  {
+    "file": "AI_UI/src/app/api/auth/status/route.ts",
+    "endpoint": "/api/auth/status",
+    "methods": [
+      "GET"
+    ],
+    "lines": 7
+  },
+  {
+    "file": "AI_UI/src/app/api/chat/route.ts",
+    "endpoint": "/api/chat",
+    "methods": [
+      "POST"
+    ],
+    "lines": 142
+  },
+  {
+    "file": "AI_UI/src/app/api/chat/stream/route.ts",
+    "endpoint": "/api/chat/stream",
+    "methods": [
+      "POST"
+    ],
+    "lines": 432
+  },
+  {
+    "file": "AI_UI/src/app/api/compile/route.ts",
+    "endpoint": "/api/compile",
+    "methods": [
+      "POST"
+    ],
+    "lines": 16
+  },
+  {
+    "file": "AI_UI/src/app/api/conversations/route.ts",
+    "endpoint": "/api/conversations",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "lines": 104
+  },
+  {
+    "file": "AI_UI/src/app/api/conversations/[id]/route.ts",
+    "endpoint": "/api/conversations/[id]",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PUT"
+    ],
+    "lines": 198
+  },
+  {
+    "file": "AI_UI/src/app/api/conversations/[id]/messages/route.ts",
+    "endpoint": "/api/conversations/[id]/messages",
+    "methods": [
+      "DELETE",
+      "POST"
+    ],
+    "lines": 108
+  },
+  {
+    "file": "AI_UI/src/app/api/document-generation/route.ts",
+    "endpoint": "/api/document-generation",
+    "methods": [
+      "POST"
+    ],
+    "lines": 14
+  },
+  {
+    "file": "AI_UI/src/app/api/files/process/route.ts",
+    "endpoint": "/api/files/process",
+    "methods": [
+      "POST"
+    ],
+    "lines": 424
+  },
+  {
+    "file": "AI_UI/src/app/api/health/route.ts",
+    "endpoint": "/api/health",
+    "methods": [
+      "GET"
+    ],
+    "lines": 8
+  },
+  {
+    "file": "AI_UI/src/app/api/invites/route.ts",
+    "endpoint": "/api/invites",
+    "methods": [
+      "GET"
+    ],
+    "lines": 46
+  },
+  {
+    "file": "AI_UI/src/app/api/invites/[inviteId]/accept/route.ts",
+    "endpoint": "/api/invites/[inviteId]/accept",
+    "methods": [
+      "POST"
+    ],
+    "lines": 57
+  },
+  {
+    "file": "AI_UI/src/app/api/invites/[inviteId]/decline/route.ts",
+    "endpoint": "/api/invites/[inviteId]/decline",
+    "methods": [
+      "POST"
+    ],
+    "lines": 43
+  },
+  {
+    "file": "AI_UI/src/app/api/projects/route.ts",
+    "endpoint": "/api/projects",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "lines": 120
+  },
+  {
+    "file": "AI_UI/src/app/api/projects/[id]/route.ts",
+    "endpoint": "/api/projects/[id]",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PUT"
+    ],
+    "lines": 162
+  },
+  {
+    "file": "AI_UI/src/app/api/projects/[id]/conversations/route.ts",
+    "endpoint": "/api/projects/[id]/conversations",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "lines": 118
+  },
+  {
+    "file": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/route.ts",
+    "endpoint": "/api/projects/[id]/conversations/[convId]",
+    "methods": [
+      "DELETE",
+      "GET",
+      "PUT"
+    ],
+    "lines": 172
+  },
+  {
+    "file": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/messages/route.ts",
+    "endpoint": "/api/projects/[id]/conversations/[convId]/messages",
+    "methods": [
+      "DELETE",
+      "POST"
+    ],
+    "lines": 109
+  },
+  {
+    "file": "AI_UI/src/app/api/settings/route.ts",
+    "endpoint": "/api/settings",
+    "methods": [
+      "GET",
+      "PUT"
+    ],
+    "lines": 101
+  },
+  {
+    "file": "AI_UI/src/app/api/teams/route.ts",
+    "endpoint": "/api/teams",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "lines": 82
+  },
+  {
+    "file": "AI_UI/src/app/api/teams/[id]/route.ts",
+    "endpoint": "/api/teams/[id]",
+    "methods": [
+      "DELETE"
+    ],
+    "lines": 36
+  },
+  {
+    "file": "AI_UI/src/app/api/teams/[id]/archive/route.ts",
+    "endpoint": "/api/teams/[id]/archive",
+    "methods": [
+      "POST"
+    ],
+    "lines": 36
+  },
+  {
+    "file": "AI_UI/src/app/api/teams/[id]/invites/route.ts",
+    "endpoint": "/api/teams/[id]/invites",
+    "methods": [
+      "POST"
+    ],
+    "lines": 64
+  },
+  {
+    "file": "AI_UI/src/app/api/teams/[id]/members/route.ts",
+    "endpoint": "/api/teams/[id]/members",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "lines": 55
+  },
+  {
+    "file": "AI_UI/src/app/api/teams/[id]/members/[email]/route.ts",
+    "endpoint": "/api/teams/[id]/members/[email]",
+    "methods": [
+      "DELETE"
+    ],
+    "lines": 60
+  },
+  {
+    "file": "AI_UI/src/app/api/teams/[id]/messages/route.ts",
+    "endpoint": "/api/teams/[id]/messages",
+    "methods": [
+      "GET",
+      "POST"
+    ],
+    "lines": 80
+  },
+  {
+    "file": "AI_UI/src/app/api/teams/[id]/messages/[messageId]/route.ts",
+    "endpoint": "/api/teams/[id]/messages/[messageId]",
+    "methods": [
+      "DELETE"
+    ],
+    "lines": 58
+  },
+  {
+    "file": "AI_UI/src/app/api/teams/[id]/stream/route.ts",
+    "endpoint": "/api/teams/[id]/stream",
+    "methods": [
+      "GET"
+    ],
+    "lines": 76
+  },
+  {
+    "file": "AI_UI/src/app/api/teams/[id]/unarchive/route.ts",
+    "endpoint": "/api/teams/[id]/unarchive",
+    "methods": [
+      "POST"
+    ],
+    "lines": 36
+  },
+  {
+    "file": "AI_UI/src/app/api/teams/archived/route.ts",
+    "endpoint": "/api/teams/archived",
+    "methods": [
+      "GET"
+    ],
+    "lines": 45
+  },
+  {
+    "file": "AI_UI/src/app/api/transcribe/route.ts",
+    "endpoint": "/api/transcribe",
+    "methods": [
+      "POST"
+    ],
+    "lines": 132
+  }
+]

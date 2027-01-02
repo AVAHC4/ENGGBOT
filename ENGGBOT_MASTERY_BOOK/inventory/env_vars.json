@@ -1,0 +1,189 @@
+{
+  "APP_SESSION_SECRET": [
+    "AI_UI/.env.example",
+    "AI_UI/src/lib/password-reset-token.ts"
+  ],
+  "AUTH_REDIRECT_URL": [
+    "api/auth/email.ts",
+    "api/auth/google.ts",
+    "api/auth/password.ts"
+  ],
+  "BASE_URL": [
+    "api/auth/email.ts",
+    "api/auth/google.ts",
+    "api/auth/password.ts"
+  ],
+  "BYTEZ_API_KEY": [
+    ".env.example",
+    "AI_UI/.env.example",
+    "AI_UI/src/app/api/transcribe/route.ts",
+    "AI_UI/whatsapp-teams/app/api/transcribe/route.ts"
+  ],
+  "CALLBACK_URL": [
+    "api/auth/google.ts"
+  ],
+  "CLIENT_URL": [
+    ".env.example",
+    "AI_UI/.env.example",
+    "api/api-auth.js",
+    "api/api-main.js",
+    "api/auth/email.ts",
+    "api/auth/google.ts",
+    "api/auth/password.ts",
+    "api/index.ts"
+  ],
+  "DATABASE_URL": [
+    "drizzle.config.ts"
+  ],
+  "GOOGLE_CLIENT_ID": [
+    ".env.example",
+    "AI_UI/.env.example",
+    "AI_UI/src/app/api/auth/google/callback/route.ts",
+    "AI_UI/src/app/api/auth/google/route.ts",
+    "api/api-auth.js",
+    "api/auth/google.ts",
+    "api/auth/test.ts",
+    "api/index.ts"
+  ],
+  "GOOGLE_CLIENT_SECRET": [
+    ".env.example",
+    "AI_UI/.env.example",
+    "AI_UI/src/app/api/auth/google/callback/route.ts",
+    "AI_UI/src/app/api/auth/google/route.ts",
+    "api/auth/google.ts",
+    "api/auth/test.ts",
+    "api/index.ts"
+  ],
+  "GROQ_API_KEY": [
+    "AI_UI/.env.example",
+    "AI_UI/src/app/api/chat/route.ts",
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    "AI_UI/src/lib/ai/openrouter-client.ts"
+  ],
+  "JUDGE0_API_KEY": [
+    ".env.example",
+    "AI_UI/.env.example",
+    "AI_UI/src/lib/judge0.ts"
+  ],
+  "NEXT_PUBLIC_JUDGE0_API_KEY": [
+    "AI_UI/src/lib/judge0.ts"
+  ],
+  "NEXT_PUBLIC_MAIN_APP_URL": [
+    "AI_UI/.env.example",
+    "AI_UI/src/app/AI_UI/page.tsx",
+    "AI_UI/src/app/api/auth/google/callback/route.ts",
+    "AI_UI/src/app/api/auth/google/route.ts",
+    "AI_UI/src/app/page.tsx",
+    "AI_UI/src/lib/auth-helpers.ts"
+  ],
+  "NEXT_PUBLIC_SEARCH_API_KEY": [
+    "AI_UI/src/lib/web-search.ts"
+  ],
+  "NEXT_PUBLIC_SEARCH_API_URL": [
+    "AI_UI/src/lib/web-search.ts"
+  ],
+  "NEXT_PUBLIC_SUPABASE_ANON_KEY": [
+    "AI_UI/.env.example",
+    "AI_UI/src/lib/supabase-client.ts",
+    "AI_UI/src/lib/supabase.ts",
+    "api/lib/supabase.ts"
+  ],
+  "NEXT_PUBLIC_SUPABASE_URL": [
+    "AI_UI/.env.example",
+    "AI_UI/src/lib/supabase-admin.ts",
+    "AI_UI/src/lib/supabase-client.ts",
+    "AI_UI/src/lib/supabase.ts",
+    "api/lib/supabase.ts"
+  ],
+  "NEXT_PUBLIC_VITE_APP_URL": [
+    "AI_UI/src/lib/auth-helpers.ts"
+  ],
+  "NODE_ENV": [
+    ".env.example",
+    "AI_UI/src/app/api/auth/otp/verify/route.ts",
+    "AI_UI/src/app/api/auth/reset-password/route.ts",
+    "api/auth/email.ts",
+    "api/auth/google.ts",
+    "api/auth/password.ts",
+    "api/index.ts"
+  ],
+  "NVIDIA_API_KEY": [
+    "AI_UI/speech_recognition.py",
+    "server/routes.ts",
+    "test-riva.js"
+  ],
+  "OPENAI_API_KEY": [
+    "AI_UI/src/app/api/transcribe/route.ts"
+  ],
+  "OPENROUTER_API_KEY": [
+    ".env.example",
+    "AI_UI/.env.example",
+    "api/.env.example"
+  ],
+  "PORT": [
+    ".env.example",
+    "api/index.ts",
+    "server/routes.ts"
+  ],
+  "SESSION_SECRET": [
+    ".env.example",
+    "AI_UI/.env.example",
+    "AI_UI/src/lib/password-reset-token.ts",
+    "api/auth/test.ts",
+    "api/index.ts"
+  ],
+  "SUPABASE_ANON_KEY": [
+    ".env.example",
+    "api/api-auth.js",
+    "api/api-main.js",
+    "api/lib/supabase.ts"
+  ],
+  "SUPABASE_SERVICE_KEY": [
+    ".env.example"
+  ],
+  "SUPABASE_SERVICE_ROLE_KEY": [
+    "AI_UI/.env.example",
+    "AI_UI/src/lib/password-reset-token.ts",
+    "AI_UI/src/lib/supabase-admin.ts",
+    "api/lib/supabase.ts",
+    "create-function.js",
+    "setup-team-db.js"
+  ],
+  "SUPABASE_URL": [
+    ".env.example",
+    "api/api-auth.js",
+    "api/api-main.js",
+    "api/index.ts",
+    "api/lib/supabase.ts",
+    "create-function.js",
+    "setup-team-db.js"
+  ],
+  "VAAYA_API_KEY": [
+    "AI_UI/.env.example",
+    "AI_UI/src/app/api/chat/route.ts",
+    "AI_UI/src/app/api/chat/stream/route.ts",
+    "AI_UI/src/lib/ai/openrouter-client.ts",
+    "autogit.py"
+  ],
+  "VAAYA_MODEL": [
+    "autogit.py"
+  ],
+  "VITE_AI_UI_URL": [
+    "client/src/pages/chat-dashboard.tsx"
+  ],
+  "VITE_API_URL": [
+    "client/.env.example",
+    "client/index.html",
+    "client/src/App.tsx",
+    "client/src/components/UserProfile.tsx",
+    "client/src/pages/auth-page.tsx",
+    "client/src/pages/chat-dashboard.tsx",
+    "client/src/pages/loading.tsx"
+  ],
+  "VITE_SUPABASE_ANON_KEY": [
+    "client/.env.example"
+  ],
+  "VITE_SUPABASE_URL": [
+    "client/.env.example"
+  ]
+}

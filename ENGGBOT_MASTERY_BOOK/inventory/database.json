@@ -1,0 +1,992 @@
+[
+ {
+  "source": "setup-team-db.js",
+  "line": 31,
+  "end": 31,
+  "name": "_supabase_migrations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "setup-team-db.js",
+  "line": 46,
+  "end": 47,
+  "name": "teams",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/login-password/route.ts",
+  "line": 21,
+  "end": 22,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/otp/send/route.ts",
+  "line": 19,
+  "end": 20,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/otp/verify/route.ts",
+  "line": 36,
+  "end": 37,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/otp/verify/route.ts",
+  "line": 92,
+  "end": 93,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/otp/verify/route.ts",
+  "line": 100,
+  "end": 101,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/otp/verify/route.ts",
+  "line": 116,
+  "end": 117,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/reset-password/route.ts",
+  "line": 46,
+  "end": 47,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/reset-password/route.ts",
+  "line": 63,
+  "end": 64,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/route.ts",
+  "line": 18,
+  "end": 19,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/route.ts",
+  "line": 27,
+  "end": 28,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/route.ts",
+  "line": 76,
+  "end": 77,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/route.ts",
+  "line": 84,
+  "end": 85,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/route.ts",
+  "line": 23,
+  "end": 24,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/route.ts",
+  "line": 30,
+  "end": 31,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/route.ts",
+  "line": 54,
+  "end": 55,
+  "name": "conversation_messages",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/route.ts",
+  "line": 105,
+  "end": 106,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/route.ts",
+  "line": 128,
+  "end": 129,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/route.ts",
+  "line": 137,
+  "end": 138,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/route.ts",
+  "line": 170,
+  "end": 171,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/route.ts",
+  "line": 185,
+  "end": 186,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/messages/route.ts",
+  "line": 23,
+  "end": 24,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/messages/route.ts",
+  "line": 51,
+  "end": 52,
+  "name": "conversation_messages",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/messages/route.ts",
+  "line": 80,
+  "end": 81,
+  "name": "conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/messages/route.ts",
+  "line": 95,
+  "end": 96,
+  "name": "conversation_messages",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/invites/route.ts",
+  "line": 15,
+  "end": 16,
+  "name": "team_invites",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/invites/route.ts",
+  "line": 30,
+  "end": 31,
+  "name": "teams",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/invites/[inviteId]/accept/route.ts",
+  "line": 18,
+  "end": 19,
+  "name": "team_invites",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/invites/[inviteId]/accept/route.ts",
+  "line": 36,
+  "end": 37,
+  "name": "team_invites",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/invites/[inviteId]/accept/route.ts",
+  "line": 45,
+  "end": 46,
+  "name": "team_members",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/invites/[inviteId]/decline/route.ts",
+  "line": 16,
+  "end": 17,
+  "name": "team_invites",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/invites/[inviteId]/decline/route.ts",
+  "line": 30,
+  "end": 31,
+  "name": "team_invites",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/route.ts",
+  "line": 17,
+  "end": 18,
+  "name": "projects",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/route.ts",
+  "line": 31,
+  "end": 32,
+  "name": "projects",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/route.ts",
+  "line": 36,
+  "end": 37,
+  "name": "project_conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/route.ts",
+  "line": 104,
+  "end": 105,
+  "name": "projects",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/route.ts",
+  "line": 22,
+  "end": 23,
+  "name": "projects",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/route.ts",
+  "line": 27,
+  "end": 28,
+  "name": "project_conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/route.ts",
+  "line": 81,
+  "end": 82,
+  "name": "projects",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/route.ts",
+  "line": 104,
+  "end": 105,
+  "name": "projects",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/route.ts",
+  "line": 134,
+  "end": 135,
+  "name": "projects",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/route.ts",
+  "line": 149,
+  "end": 150,
+  "name": "projects",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/route.ts",
+  "line": 22,
+  "end": 23,
+  "name": "projects",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/route.ts",
+  "line": 27,
+  "end": 28,
+  "name": "project_conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/route.ts",
+  "line": 76,
+  "end": 77,
+  "name": "projects",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/route.ts",
+  "line": 102,
+  "end": 103,
+  "name": "project_conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/route.ts",
+  "line": 23,
+  "end": 24,
+  "name": "project_conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/route.ts",
+  "line": 28,
+  "end": 29,
+  "name": "project_conversation_messages",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/route.ts",
+  "line": 93,
+  "end": 94,
+  "name": "project_conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/route.ts",
+  "line": 113,
+  "end": 114,
+  "name": "project_conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/route.ts",
+  "line": 144,
+  "end": 145,
+  "name": "project_conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/route.ts",
+  "line": 159,
+  "end": 160,
+  "name": "project_conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/messages/route.ts",
+  "line": 24,
+  "end": 25,
+  "name": "project_conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/messages/route.ts",
+  "line": 52,
+  "end": 53,
+  "name": "project_conversation_messages",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/messages/route.ts",
+  "line": 81,
+  "end": 82,
+  "name": "project_conversations",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/messages/route.ts",
+  "line": 96,
+  "end": 97,
+  "name": "project_conversation_messages",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/settings/route.ts",
+  "line": 15,
+  "end": 16,
+  "name": "user_settings",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/settings/route.ts",
+  "line": 87,
+  "end": 88,
+  "name": "user_settings",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/route.ts",
+  "line": 16,
+  "end": 17,
+  "name": "team_members",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/route.ts",
+  "line": 30,
+  "end": 31,
+  "name": "teams",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/route.ts",
+  "line": 60,
+  "end": 61,
+  "name": "teams",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/route.ts",
+  "line": 70,
+  "end": 71,
+  "name": "team_members",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/route.ts",
+  "line": 14,
+  "end": 15,
+  "name": "teams",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/archive/route.ts",
+  "line": 14,
+  "end": 15,
+  "name": "teams",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/invites/route.ts",
+  "line": 23,
+  "end": 24,
+  "name": "team_invites",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/invites/route.ts",
+  "line": 42,
+  "end": 43,
+  "name": "team_invites",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/members/route.ts",
+  "line": 14,
+  "end": 15,
+  "name": "team_members",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/members/route.ts",
+  "line": 43,
+  "end": 44,
+  "name": "team_members",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/members/[email]/route.ts",
+  "line": 20,
+  "end": 21,
+  "name": "team_members",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/members/[email]/route.ts",
+  "line": 46,
+  "end": 47,
+  "name": "team_members",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/messages/route.ts",
+  "line": 18,
+  "end": 19,
+  "name": "messages",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/messages/route.ts",
+  "line": 55,
+  "end": 56,
+  "name": "team_members",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/messages/route.ts",
+  "line": 66,
+  "end": 67,
+  "name": "messages",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/messages/[messageId]/route.ts",
+  "line": 23,
+  "end": 24,
+  "name": "messages",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/messages/[messageId]/route.ts",
+  "line": 45,
+  "end": 46,
+  "name": "messages",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/unarchive/route.ts",
+  "line": 14,
+  "end": 15,
+  "name": "teams",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/archived/route.ts",
+  "line": 15,
+  "end": 16,
+  "name": "team_members",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/archived/route.ts",
+  "line": 30,
+  "end": 31,
+  "name": "teams",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/account/account-form.tsx",
+  "line": 110,
+  "end": 111,
+  "name": "profiles",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/account/account-form.tsx",
+  "line": 157,
+  "end": 158,
+  "name": "profiles",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/account/page.tsx",
+  "line": 67,
+  "end": 68,
+  "name": "profiles",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/dialogs/add-team-member-dialog.tsx",
+  "line": 20,
+  "end": 21,
+  "name": "profiles",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/api-main.js",
+  "line": 36,
+  "end": 36,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/check_db.ts",
+  "line": 12,
+  "end": 13,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/index.ts",
+  "line": 145,
+  "end": 145,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/index.ts",
+  "line": 180,
+  "end": 181,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/index.ts",
+  "line": 194,
+  "end": 195,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/index.ts",
+  "line": 209,
+  "end": 210,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/auth/email.ts",
+  "line": 62,
+  "end": 63,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/auth/email.ts",
+  "line": 147,
+  "end": 148,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/auth/email.ts",
+  "line": 186,
+  "end": 187,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/auth/email.ts",
+  "line": 200,
+  "end": 201,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/auth/google.ts",
+  "line": 80,
+  "end": 81,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/auth/google.ts",
+  "line": 110,
+  "end": 111,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/auth/password.ts",
+  "line": 60,
+  "end": 61,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/auth/password.ts",
+  "line": 75,
+  "end": 76,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/auth/password.ts",
+  "line": 149,
+  "end": 150,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "api/auth/password.ts",
+  "line": 233,
+  "end": 234,
+  "name": "users",
+  "kind": "from candidate",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ }
+]

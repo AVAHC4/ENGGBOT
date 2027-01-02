@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Theme practice</title>
+  <style>
+    .card { --paper: #fff; --ink: #162c38; }
+    .card.dark { --paper: #162c38; --ink: #fff; }
+    .card { color: var(--ink); background: var(--paper); padding: 16px; }
+    .card:hover { background: #346178; color: #fff; }
+    @media (prefers-reduced-motion: no-preference) {
+      .card { transition: background-color 300ms, color 300ms; }
+    }
+  </style>
+</head>
+<body>
+  <p class="card">Light note</p>
+  <p class="card dark">Dark note</p>
+</body>
+</html>

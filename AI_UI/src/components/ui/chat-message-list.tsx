@@ -18,15 +18,15 @@ export function ChatMessageList({
   const containerRef = useRef<HTMLDivElement>(null);
   const bottomRef = useRef<HTMLDivElement>(null);
 
-   
+
   useLayoutEffect(() => {
     if (containerRef.current && bottomRef.current) {
-       
+
       const { scrollHeight, clientHeight } = containerRef.current;
-       
+
       const isNearBottom = scrollHeight - containerRef.current.scrollTop - clientHeight < 300;
-      
-       
+
+
       if (isNearBottom || scrollHeight <= clientHeight) {
         bottomRef.current.scrollIntoView({
           behavior: smooth ? 'smooth' : 'auto',
@@ -37,7 +37,7 @@ export function ChatMessageList({
   }, [children, smooth]);
 
   return (
-    <div 
+    <div
       ref={containerRef}
       className={cn(
         'flex flex-col h-full overflow-y-auto p-1.5 gap-2',

@@ -1,0 +1,336 @@
+[
+ {
+  "source": "MASTER_PROMPT.md#1520",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Opening ENGGBOT.",
+  "journey": 1
+ },
+ {
+  "source": "MASTER_PROMPT.md#1521",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Loading the landing page.",
+  "journey": 2
+ },
+ {
+  "source": "MASTER_PROMPT.md#1522",
+  "status": "drafted",
+  "verification": "source trace only",
+  "explanation": "execution-journeys/03-theme.md",
+  "name": "Changing the theme.",
+  "journey": 3,
+  "files": [
+   "client/src/App.tsx",
+   "client/src/components/ThemeToggle.tsx",
+   "client/src/lib/theme-animations.ts",
+   "client/src/index.css"
+  ]
+ },
+ {
+  "source": "MASTER_PROMPT.md#1523",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Signing up.",
+  "journey": 4
+ },
+ {
+  "source": "MASTER_PROMPT.md#1524",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Logging in with email and password.",
+  "journey": 5
+ },
+ {
+  "source": "MASTER_PROMPT.md#1525",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Logging in with Google.",
+  "journey": 6
+ },
+ {
+  "source": "MASTER_PROMPT.md#1526",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "OTP verification.",
+  "journey": 7
+ },
+ {
+  "source": "MASTER_PROMPT.md#1527",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Resetting a password.",
+  "journey": 8
+ },
+ {
+  "source": "MASTER_PROMPT.md#1528",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Entering the AI workspace.",
+  "journey": 9
+ },
+ {
+  "source": "MASTER_PROMPT.md#1529",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending a normal AI message.",
+  "journey": 10
+ },
+ {
+  "source": "MASTER_PROMPT.md#1530",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending a thinking-mode message.",
+  "journey": 11
+ },
+ {
+  "source": "MASTER_PROMPT.md#1531",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending an engineering-mode message.",
+  "journey": 12
+ },
+ {
+  "source": "MASTER_PROMPT.md#1532",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Receiving a streaming response.",
+  "journey": 13
+ },
+ {
+  "source": "MASTER_PROMPT.md#1533",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Switching AI providers on failure.",
+  "journey": 14
+ },
+ {
+  "source": "MASTER_PROMPT.md#1534",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Automatically continuing a truncated response.",
+  "journey": 15
+ },
+ {
+  "source": "MASTER_PROMPT.md#1535",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Uploading a PDF.",
+  "journey": 16
+ },
+ {
+  "source": "MASTER_PROMPT.md#1536",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Uploading an image for OCR.",
+  "journey": 17
+ },
+ {
+  "source": "MASTER_PROMPT.md#1537",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Saving a conversation.",
+  "journey": 18
+ },
+ {
+  "source": "MASTER_PROMPT.md#1538",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Pinning a conversation.",
+  "journey": 19
+ },
+ {
+  "source": "MASTER_PROMPT.md#1539",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Switching conversations.",
+  "journey": 20
+ },
+ {
+  "source": "MASTER_PROMPT.md#1540",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Creating a project.",
+  "journey": 21
+ },
+ {
+  "source": "MASTER_PROMPT.md#1541",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending a project-specific message.",
+  "journey": 22
+ },
+ {
+  "source": "MASTER_PROMPT.md#1542",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Creating a team.",
+  "journey": 23
+ },
+ {
+  "source": "MASTER_PROMPT.md#1543",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Inviting a member.",
+  "journey": 24
+ },
+ {
+  "source": "MASTER_PROMPT.md#1544",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending a team message.",
+  "journey": 25
+ },
+ {
+  "source": "MASTER_PROMPT.md#1545",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Receiving a real-time team message.",
+  "journey": 26
+ },
+ {
+  "source": "MASTER_PROMPT.md#1546",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Changing profile settings.",
+  "journey": 27
+ },
+ {
+  "source": "MASTER_PROMPT.md#1547",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Running Java code.",
+  "journey": 28
+ },
+ {
+  "source": "MASTER_PROMPT.md#1548",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Running Python code.",
+  "journey": 29
+ },
+ {
+  "source": "MASTER_PROMPT.md#1549",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Running C/C++ code.",
+  "journey": 30
+ },
+ {
+  "source": "MASTER_PROMPT.md#1550",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Running JavaScript code.",
+  "journey": 31
+ },
+ {
+  "source": "MASTER_PROMPT.md#1551",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Handling interactive compiler input.",
+  "journey": 32
+ },
+ {
+  "source": "MASTER_PROMPT.md#1552",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Rendering a Python-generated plot.",
+  "journey": 33
+ },
+ {
+  "source": "MASTER_PROMPT.md#1553",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Reusing cached Java bytecode.",
+  "journey": 34
+ },
+ {
+  "source": "MASTER_PROMPT.md#1554",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Starting microphone recording.",
+  "journey": 35
+ },
+ {
+  "source": "MASTER_PROMPT.md#1555",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Processing an audio frame.",
+  "journey": 36
+ },
+ {
+  "source": "MASTER_PROMPT.md#1556",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Loading TinyASR language models.",
+  "journey": 37
+ },
+ {
+  "source": "MASTER_PROMPT.md#1557",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Producing a live transcript.",
+  "journey": 38
+ },
+ {
+  "source": "MASTER_PROMPT.md#1558",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Sending dictated text to the AI.",
+  "journey": 39
+ },
+ {
+  "source": "MASTER_PROMPT.md#1559",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Building the application.",
+  "journey": 40
+ },
+ {
+  "source": "MASTER_PROMPT.md#1560",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Serving a production request.",
+  "journey": 41
+ }
+]

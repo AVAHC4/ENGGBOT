@@ -1,0 +1,1414 @@
+[
+ {
+  "source": "volumes/00-computer-foundations/00.01.md",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.01.md",
+  "chapter": "00.01",
+  "answers": "solutions/00.01.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.02.md",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.02.md",
+  "chapter": "00.02",
+  "answers": "solutions/00.02.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.03.md",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.03.md",
+  "chapter": "00.03",
+  "answers": "solutions/00.03.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.04.md",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.04.md",
+  "chapter": "00.04",
+  "answers": "solutions/00.04.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.05.md",
+  "status": "verified",
+  "verification": "reviews/first-pass.md",
+  "explanation": "volumes/00-computer-foundations/00.05.md",
+  "chapter": "00.05",
+  "answers": "solutions/00.05.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.06.md",
+  "status": "verified",
+  "verification": "reviews/paths.md",
+  "explanation": "volumes/00-computer-foundations/00.06.md",
+  "chapter": "00.06",
+  "answers": "solutions/00.06.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.07.md",
+  "status": "verified",
+  "verification": "reviews/paths.md",
+  "explanation": "volumes/00-computer-foundations/00.07.md",
+  "chapter": "00.07",
+  "answers": "solutions/00.07.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.08.md",
+  "status": "verified",
+  "verification": "reviews/shell.md",
+  "explanation": "volumes/00-computer-foundations/00.08.md",
+  "chapter": "00.08",
+  "answers": "solutions/00.08.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.09.md",
+  "status": "verified",
+  "verification": "reviews/environment.md",
+  "explanation": "volumes/00-computer-foundations/00.09.md",
+  "chapter": "00.09",
+  "answers": "solutions/00.09.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.10.md",
+  "status": "verified",
+  "verification": "reviews/history.md",
+  "explanation": "volumes/00-computer-foundations/00.10.md",
+  "chapter": "00.10",
+  "answers": "solutions/00.10.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.11.md",
+  "status": "verified",
+  "verification": "reviews/packages.md",
+  "explanation": "volumes/00-computer-foundations/00.11.md",
+  "chapter": "00.11",
+  "answers": "solutions/00.11.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.12.md",
+  "status": "verified",
+  "verification": "reviews/network.md",
+  "explanation": "volumes/00-computer-foundations/00.12.md",
+  "chapter": "00.12",
+  "answers": "solutions/00.12.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.13.md",
+  "status": "verified",
+  "verification": "reviews/addresses.md",
+  "explanation": "volumes/00-computer-foundations/00.13.md",
+  "chapter": "00.13",
+  "answers": "solutions/00.13.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.14.md",
+  "status": "verified",
+  "verification": "reviews/browser.md",
+  "explanation": "volumes/00-computer-foundations/00.14.md",
+  "chapter": "00.14",
+  "answers": "solutions/00.14.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.15.md",
+  "status": "verified",
+  "verification": "reviews/http.md",
+  "explanation": "volumes/00-computer-foundations/00.15.md",
+  "chapter": "00.15",
+  "answers": "solutions/00.15.md"
+ },
+ {
+  "source": "volumes/00-computer-foundations/00.16.md",
+  "status": "verified",
+  "verification": "reviews/deployment.md",
+  "explanation": "volumes/00-computer-foundations/00.16.md",
+  "chapter": "00.16",
+  "answers": "solutions/00.16.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.01.md",
+  "status": "verified",
+  "verification": "reviews/html.md",
+  "explanation": "volumes/01-html-css-javascript/01.01.md",
+  "chapter": "01.01",
+  "answers": "solutions/01.01.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.02.md",
+  "status": "verified",
+  "verification": "reviews/forms.md",
+  "explanation": "volumes/01-html-css-javascript/01.02.md",
+  "chapter": "01.02",
+  "answers": "solutions/01.02.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.03.md",
+  "status": "verified",
+  "verification": "reviews/colour.md",
+  "explanation": "volumes/01-html-css-javascript/01.03.md",
+  "chapter": "01.03",
+  "answers": "solutions/01.03.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.04.md",
+  "status": "verified",
+  "verification": "reviews/boxes.md",
+  "explanation": "volumes/01-html-css-javascript/01.04.md",
+  "chapter": "01.04",
+  "answers": "solutions/01.04.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.05.md",
+  "status": "verified",
+  "verification": "reviews/layout.md",
+  "explanation": "volumes/01-html-css-javascript/01.05.md",
+  "chapter": "01.05",
+  "answers": "solutions/01.05.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.06.md",
+  "status": "verified",
+  "verification": "reviews/theme.md",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "chapter": "01.06",
+  "answers": "solutions/01.06.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.07.md",
+  "status": "verified",
+  "verification": "reviews/values.md",
+  "explanation": "volumes/01-html-css-javascript/01.07.md",
+  "chapter": "01.07",
+  "answers": "solutions/01.07.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.08.md",
+  "status": "verified",
+  "verification": "reviews/decisions.md",
+  "explanation": "volumes/01-html-css-javascript/01.08.md",
+  "chapter": "01.08",
+  "answers": "solutions/01.08.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.09.md",
+  "status": "verified",
+  "verification": "reviews/functions.md",
+  "explanation": "volumes/01-html-css-javascript/01.09.md",
+  "chapter": "01.09",
+  "answers": "solutions/01.09.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.10.md",
+  "status": "verified",
+  "verification": "reviews/collections.md",
+  "explanation": "volumes/01-html-css-javascript/01.10.md",
+  "chapter": "01.10",
+  "answers": "solutions/01.10.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.11.md",
+  "status": "verified",
+  "verification": "reviews/scope.md",
+  "explanation": "volumes/01-html-css-javascript/01.11.md",
+  "chapter": "01.11",
+  "answers": "solutions/01.11.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.12.md",
+  "status": "verified",
+  "verification": "reviews/modules.md",
+  "explanation": "volumes/01-html-css-javascript/01.12.md",
+  "chapter": "01.12",
+  "answers": "solutions/01.12.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.13.md",
+  "status": "verified",
+  "verification": "reviews/parsing.md",
+  "explanation": "volumes/01-html-css-javascript/01.13.md",
+  "chapter": "01.13",
+  "answers": "solutions/01.13.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.14.md",
+  "status": "verified",
+  "verification": "reviews/dom.md",
+  "explanation": "volumes/01-html-css-javascript/01.14.md",
+  "chapter": "01.14",
+  "answers": "solutions/01.14.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.15.md",
+  "status": "verified",
+  "verification": "reviews/ordering.md",
+  "explanation": "volumes/01-html-css-javascript/01.15.md",
+  "chapter": "01.15",
+  "answers": "solutions/01.15.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.16.md",
+  "status": "verified",
+  "verification": "reviews/requests.md",
+  "explanation": "volumes/01-html-css-javascript/01.16.md",
+  "chapter": "01.16",
+  "answers": "solutions/01.16.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.17.md",
+  "status": "verified",
+  "verification": "reviews/stop.md",
+  "explanation": "volumes/01-html-css-javascript/01.17.md",
+  "chapter": "01.17",
+  "answers": "solutions/01.17.md"
+ },
+ {
+  "source": "volumes/01-html-css-javascript/01.18.md",
+  "status": "verified",
+  "verification": "reviews/chat.md",
+  "explanation": "volumes/01-html-css-javascript/01.18.md",
+  "chapter": "01.18",
+  "answers": "solutions/01.18.md"
+ },
+ {
+  "source": "volumes/02-typescript-programming/02.01.md",
+  "status": "verified",
+  "verification": "reviews/types.md",
+  "explanation": "volumes/02-typescript-programming/02.01.md",
+  "chapter": "02.01",
+  "answers": "solutions/02.01.md"
+ },
+ {
+  "source": "volumes/02-typescript-programming/02.02.md",
+  "status": "verified",
+  "verification": "reviews/contracts.md",
+  "explanation": "volumes/02-typescript-programming/02.02.md",
+  "chapter": "02.02",
+  "answers": "solutions/02.02.md"
+ },
+ {
+  "source": "volumes/02-typescript-programming/02.03.md",
+  "status": "verified",
+  "verification": "reviews/choices.md",
+  "explanation": "volumes/02-typescript-programming/02.03.md",
+  "chapter": "02.03",
+  "answers": "solutions/02.03.md"
+ },
+ {
+  "source": "volumes/02-typescript-programming/02.04.md",
+  "status": "verified",
+  "verification": "reviews/guards.md",
+  "explanation": "volumes/02-typescript-programming/02.04.md",
+  "chapter": "02.04",
+  "answers": "solutions/02.04.md"
+ },
+ {
+  "source": "volumes/02-typescript-programming/02.05.md",
+  "status": "verified",
+  "verification": "reviews/declarations.md",
+  "explanation": "volumes/02-typescript-programming/02.05.md",
+  "chapter": "02.05",
+  "answers": "solutions/02.05.md"
+ },
+ {
+  "source": "volumes/02-typescript-programming/02.06.md",
+  "status": "verified",
+  "verification": "reviews/translation.md",
+  "explanation": "volumes/02-typescript-programming/02.06.md",
+  "chapter": "02.06",
+  "answers": "solutions/02.06.md"
+ },
+ {
+  "source": "volumes/02-typescript-programming/02.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "02.07"
+ },
+ {
+  "source": "volumes/02-typescript-programming/02.08.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "02.08"
+ },
+ {
+  "source": "volumes/02-typescript-programming/02.09.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "02.09"
+ },
+ {
+  "source": "volumes/03-react-frontend/03.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "03.01"
+ },
+ {
+  "source": "volumes/03-react-frontend/03.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "03.02"
+ },
+ {
+  "source": "volumes/03-react-frontend/03.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "03.03"
+ },
+ {
+  "source": "volumes/03-react-frontend/03.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "03.04"
+ },
+ {
+  "source": "volumes/03-react-frontend/03.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "03.05"
+ },
+ {
+  "source": "volumes/03-react-frontend/03.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "03.06"
+ },
+ {
+  "source": "volumes/03-react-frontend/03.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "03.07"
+ },
+ {
+  "source": "volumes/03-react-frontend/03.08.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "03.08"
+ },
+ {
+  "source": "volumes/03-react-frontend/03.09.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "03.09"
+ },
+ {
+  "source": "volumes/03-react-frontend/03.10.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "03.10"
+ },
+ {
+  "source": "volumes/04-backend-nextjs/04.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "04.01"
+ },
+ {
+  "source": "volumes/04-backend-nextjs/04.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "04.02"
+ },
+ {
+  "source": "volumes/04-backend-nextjs/04.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "04.03"
+ },
+ {
+  "source": "volumes/04-backend-nextjs/04.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "04.04"
+ },
+ {
+  "source": "volumes/04-backend-nextjs/04.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "04.05"
+ },
+ {
+  "source": "volumes/04-backend-nextjs/04.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "04.06"
+ },
+ {
+  "source": "volumes/04-backend-nextjs/04.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "04.07"
+ },
+ {
+  "source": "volumes/04-backend-nextjs/04.08.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "04.08"
+ },
+ {
+  "source": "volumes/04-backend-nextjs/04.09.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "04.09"
+ },
+ {
+  "source": "volumes/04-backend-nextjs/04.10.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "04.10"
+ },
+ {
+  "source": "volumes/05-database-auth-security/05.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "05.01"
+ },
+ {
+  "source": "volumes/05-database-auth-security/05.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "05.02"
+ },
+ {
+  "source": "volumes/05-database-auth-security/05.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "05.03"
+ },
+ {
+  "source": "volumes/05-database-auth-security/05.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "05.04"
+ },
+ {
+  "source": "volumes/05-database-auth-security/05.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "05.05"
+ },
+ {
+  "source": "volumes/05-database-auth-security/05.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "05.06"
+ },
+ {
+  "source": "volumes/05-database-auth-security/05.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "05.07"
+ },
+ {
+  "source": "volumes/05-database-auth-security/05.08.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "05.08"
+ },
+ {
+  "source": "volumes/05-database-auth-security/05.09.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "05.09"
+ },
+ {
+  "source": "volumes/05-database-auth-security/05.10.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "05.10"
+ },
+ {
+  "source": "volumes/06-enggbot-architecture/06.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "06.01"
+ },
+ {
+  "source": "volumes/06-enggbot-architecture/06.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "06.02"
+ },
+ {
+  "source": "volumes/06-enggbot-architecture/06.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "06.03"
+ },
+ {
+  "source": "volumes/06-enggbot-architecture/06.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "06.04"
+ },
+ {
+  "source": "volumes/06-enggbot-architecture/06.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "06.05"
+ },
+ {
+  "source": "volumes/06-enggbot-architecture/06.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "06.06"
+ },
+ {
+  "source": "volumes/06-enggbot-architecture/06.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "06.07"
+ },
+ {
+  "source": "volumes/07-ai-streaming/07.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "07.01"
+ },
+ {
+  "source": "volumes/07-ai-streaming/07.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "07.02"
+ },
+ {
+  "source": "volumes/07-ai-streaming/07.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "07.03"
+ },
+ {
+  "source": "volumes/07-ai-streaming/07.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "07.04"
+ },
+ {
+  "source": "volumes/07-ai-streaming/07.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "07.05"
+ },
+ {
+  "source": "volumes/07-ai-streaming/07.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "07.06"
+ },
+ {
+  "source": "volumes/07-ai-streaming/07.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "07.07"
+ },
+ {
+  "source": "volumes/07-ai-streaming/07.08.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "07.08"
+ },
+ {
+  "source": "volumes/08-file-processing/08.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "08.01"
+ },
+ {
+  "source": "volumes/08-file-processing/08.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "08.02"
+ },
+ {
+  "source": "volumes/08-file-processing/08.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "08.03"
+ },
+ {
+  "source": "volumes/08-file-processing/08.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "08.04"
+ },
+ {
+  "source": "volumes/08-file-processing/08.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "08.05"
+ },
+ {
+  "source": "volumes/08-file-processing/08.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "08.06"
+ },
+ {
+  "source": "volumes/09-conversations-projects-state/09.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "09.01"
+ },
+ {
+  "source": "volumes/09-conversations-projects-state/09.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "09.02"
+ },
+ {
+  "source": "volumes/09-conversations-projects-state/09.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "09.03"
+ },
+ {
+  "source": "volumes/09-conversations-projects-state/09.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "09.04"
+ },
+ {
+  "source": "volumes/09-conversations-projects-state/09.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "09.05"
+ },
+ {
+  "source": "volumes/09-conversations-projects-state/09.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "09.06"
+ },
+ {
+  "source": "volumes/09-conversations-projects-state/09.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "09.07"
+ },
+ {
+  "source": "volumes/10-realtime-teams/10.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "10.01"
+ },
+ {
+  "source": "volumes/10-realtime-teams/10.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "10.02"
+ },
+ {
+  "source": "volumes/10-realtime-teams/10.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "10.03"
+ },
+ {
+  "source": "volumes/10-realtime-teams/10.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "10.04"
+ },
+ {
+  "source": "volumes/10-realtime-teams/10.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "10.05"
+ },
+ {
+  "source": "volumes/10-realtime-teams/10.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "10.06"
+ },
+ {
+  "source": "volumes/10-realtime-teams/10.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "10.07"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.01"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.02"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.03"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.04"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.05"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.06"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.07"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.08.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.08"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.09.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.09"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.10.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.10"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.11.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.11"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.12.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.12"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.13.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.13"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.14.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.14"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.15.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.15"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.16.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.16"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.17.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.17"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.18.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.18"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.19.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.19"
+ },
+ {
+  "source": "volumes/11-compiler-systems/11.20.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "11.20"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.01"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.02"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.03"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.04"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.05"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.06"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.07"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.08.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.08"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.09.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.09"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.10.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.10"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.11.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.11"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.12.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.12"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.13.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.13"
+ },
+ {
+  "source": "volumes/12-voice-wasm-browser/12.14.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "12.14"
+ },
+ {
+  "source": "volumes/13-professional-development/13.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "13.01"
+ },
+ {
+  "source": "volumes/13-professional-development/13.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "13.02"
+ },
+ {
+  "source": "volumes/13-professional-development/13.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "13.03"
+ },
+ {
+  "source": "volumes/13-professional-development/13.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "13.04"
+ },
+ {
+  "source": "volumes/13-professional-development/13.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "13.05"
+ },
+ {
+  "source": "volumes/13-professional-development/13.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "13.06"
+ },
+ {
+  "source": "volumes/13-professional-development/13.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "13.07"
+ },
+ {
+  "source": "volumes/13-professional-development/13.08.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "13.08"
+ },
+ {
+  "source": "volumes/13-professional-development/13.09.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "13.09"
+ },
+ {
+  "source": "volumes/14-source-code-encyclopedia/14.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "14.01"
+ },
+ {
+  "source": "volumes/14-source-code-encyclopedia/14.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "14.02"
+ },
+ {
+  "source": "volumes/14-source-code-encyclopedia/14.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "14.03"
+ },
+ {
+  "source": "volumes/14-source-code-encyclopedia/14.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "14.04"
+ },
+ {
+  "source": "volumes/14-source-code-encyclopedia/14.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "14.05"
+ },
+ {
+  "source": "volumes/14-source-code-encyclopedia/14.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "14.06"
+ },
+ {
+  "source": "volumes/14-source-code-encyclopedia/14.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "14.07"
+ },
+ {
+  "source": "volumes/14-source-code-encyclopedia/14.08.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "14.08"
+ },
+ {
+  "source": "volumes/14-source-code-encyclopedia/14.09.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "14.09"
+ },
+ {
+  "source": "volumes/14-source-code-encyclopedia/14.10.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "14.10"
+ },
+ {
+  "source": "volumes/14-source-code-encyclopedia/14.11.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "14.11"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.01.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.01"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.02.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.02"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.03.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.03"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.04.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.04"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.05.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.05"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.06.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.06"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.07.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.07"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.08.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.08"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.09.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.09"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.10.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.10"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.11.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.11"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.12.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.12"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.13.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.13"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.14.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.14"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.15.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.15"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.16.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.16"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.17.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.17"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.18.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.18"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.19.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.19"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.20.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.20"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.21.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.21"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.22.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.22"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.23.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.23"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.24.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.24"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.25.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.25"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.26.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.26"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.27.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.27"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.28.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.28"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.29.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.29"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.30.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.30"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.31.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.31"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.32.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.32"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.33.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.33"
+ },
+ {
+  "source": "volumes/15-rebuilding-enggbot/15.34.md",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "chapter": "15.34"
+ }
+]

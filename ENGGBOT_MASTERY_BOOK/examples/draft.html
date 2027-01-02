@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Draft practice</title>
+</head>
+<body>
+  <main>
+    <h1>Draft practice</h1>
+    <label for="draft">Question</label>
+    <input id="draft">
+    <button id="add" type="button">Add</button>
+    <ol id="history"></ol>
+  </main>
+  <script>
+    const draft = document.getElementById("draft");
+    const add = document.getElementById("add");
+    const historyList = document.getElementById("history");
+    function addDraft() {
+      const text = draft.value.trim();
+      if (!text) return;
+      const item = document.createElement("li");
+      item.textContent = text;
+      historyList.appendChild(item);
+      draft.value = "";
+    }
+    add.addEventListener("click", addDraft);
+  </script>
+</body>
+</html>

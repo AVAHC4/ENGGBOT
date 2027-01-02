@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chat layout</title>
+  <style>
+    main { display: grid; gap: 16px; }
+    aside, article { padding: 12px; background: #e5edf5; }
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    @media (min-width: 640px) {
+      main { grid-template-columns: 1fr 2fr; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <aside>Topics</aside>
+    <article>
+      <h1>Questions</h1>
+      <div class="actions">
+        <button type="button">Save draft</button>
+        <button type="button">Clear draft</button>
+      </div>
+    </article>
+  </main>
+</body>
+</html>

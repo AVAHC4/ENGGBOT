@@ -1,0 +1,4601 @@
+[
+ {
+  "source": "ai-chat.tsx",
+  "line": 39,
+  "end": 388,
+  "name": "AiChat",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "background-paths.tsx",
+  "line": 5,
+  "end": 42,
+  "name": "FloatingPaths",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "background-paths.tsx",
+  "line": 44,
+  "end": 70,
+  "name": "BackgroundPaths",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "beams-background.tsx",
+  "line": 47,
+  "end": 193,
+  "name": "BeamsBackground",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "multimodal-input.tsx",
+  "line": 13,
+  "end": 134,
+  "name": "VoiceInput",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "multimodal-input.tsx",
+  "line": 137,
+  "end": 141,
+  "name": "Button",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "multimodal-input.tsx",
+  "line": 143,
+  "end": 151,
+  "name": "Textarea",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "multimodal-input.tsx",
+  "line": 153,
+  "end": 157,
+  "name": "Select",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "multimodal-input.tsx",
+  "line": 159,
+  "end": 161,
+  "name": "SelectTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "multimodal-input.tsx",
+  "line": 163,
+  "end": 163,
+  "name": "SelectValue",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "multimodal-input.tsx",
+  "line": 165,
+  "end": 167,
+  "name": "SelectContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "multimodal-input.tsx",
+  "line": 169,
+  "end": 171,
+  "name": "SelectItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "multimodal-input.tsx",
+  "line": 213,
+  "end": 336,
+  "name": "MultimodalInput",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/layout.tsx",
+  "line": 45,
+  "end": 86,
+  "name": "RootLayout",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/page.tsx",
+  "line": 12,
+  "end": 53,
+  "name": "Home",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/AI_UI/page.tsx",
+  "line": 8,
+  "end": 70,
+  "name": "Home",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/compiler/page.tsx",
+  "line": 5,
+  "end": 11,
+  "name": "CompilerPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/layout.tsx",
+  "line": 13,
+  "end": 15,
+  "name": "SettingsLayout",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/page.tsx",
+  "line": 4,
+  "end": 17,
+  "name": "SettingsProfilePage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/profile-form.tsx",
+  "line": 75,
+  "end": 280,
+  "name": "ProfileForm",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/settings-layout-content.tsx",
+  "line": 11,
+  "end": 56,
+  "name": "SettingsLayoutContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/account/account-form.tsx",
+  "line": 88,
+  "end": 364,
+  "name": "AccountForm",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/account/page.tsx",
+  "line": 34,
+  "end": 290,
+  "name": "SettingsAccountPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/appearance/appearance-form.tsx",
+  "line": 63,
+  "end": 482,
+  "name": "AppearanceForm",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/appearance/page.tsx",
+  "line": 4,
+  "end": 18,
+  "name": "SettingsAppearancePage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/components/sidebar-nav.tsx",
+  "line": 16,
+  "end": 44,
+  "name": "SidebarNav",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/display/display-form.tsx",
+  "line": 79,
+  "end": 231,
+  "name": "DisplayForm",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/display/page.tsx",
+  "line": 4,
+  "end": 17,
+  "name": "SettingsDisplayPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/notifications/notifications-form.tsx",
+  "line": 71,
+  "end": 338,
+  "name": "NotificationsForm",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/notifications/page.tsx",
+  "line": 4,
+  "end": 17,
+  "name": "SettingsNotificationsPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/project/[projectId]/client-page.tsx",
+  "line": 42,
+  "end": 360,
+  "name": "ProjectPageClient",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/project/[projectId]/loading.tsx",
+  "line": 5,
+  "end": 27,
+  "name": "ProjectLoading",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/project/[projectId]/page.tsx",
+  "line": 14,
+  "end": 19,
+  "name": "ProjectPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/project/[projectId]/c/[conversationId]/client-page.tsx",
+  "line": 19,
+  "end": 138,
+  "name": "ProjectConversationPageClient",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/project/[projectId]/c/[conversationId]/page.tsx",
+  "line": 14,
+  "end": 21,
+  "name": "ProjectConversationPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/team/page.tsx",
+  "line": 3,
+  "end": 9,
+  "name": "TeamPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/terms/page.tsx",
+  "line": 6,
+  "end": 256,
+  "name": "TermsPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/test-dynamic/[id]/page.tsx",
+  "line": 6,
+  "end": 14,
+  "name": "TestPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/app/test-popover/page.tsx",
+  "line": 11,
+  "end": 53,
+  "name": "TestPopoverPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/calendar-22.tsx",
+  "line": 15,
+  "end": 49,
+  "name": "Calendar22",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/calendar-demo.tsx",
+  "line": 7,
+  "end": 19,
+  "name": "CalendarDemo",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/chat-interface.tsx",
+  "line": 38,
+  "end": 51,
+  "name": "ThinkingAnimation",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/chat-interface.tsx",
+  "line": 60,
+  "end": 354,
+  "name": "ChatInterface",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/client-code-editor.tsx",
+  "line": 14,
+  "end": 99,
+  "name": "ClientCodeEditor",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/client-compiler.tsx",
+  "line": 6,
+  "end": 39,
+  "name": "ClientCompiler",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/code-editor.tsx",
+  "line": 27,
+  "end": 147,
+  "name": "CodeEditor",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/compiler.tsx",
+  "line": 40,
+  "end": 812,
+  "name": "Compiler",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/conversation-sidebar.tsx",
+  "line": 48,
+  "end": 227,
+  "name": "ConversationItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/conversation-sidebar.tsx",
+  "line": 234,
+  "end": 449,
+  "name": "ConversationSidebar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/background/background-renderer.tsx",
+  "line": 8,
+  "end": 52,
+  "name": "BackgroundRenderer",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/blocks/sidebar-wrapper.tsx",
+  "line": 10,
+  "end": 13,
+  "name": "SidebarWrapper",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/dialogs/add-team-member-dialog.tsx",
+  "line": 39,
+  "end": 107,
+  "name": "AddTeamMemberDialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/layout/app-sidebar.tsx",
+  "line": 244,
+  "end": 1468,
+  "name": "AppSidebar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/layout/nav-documents.tsx",
+  "line": 16,
+  "end": 39,
+  "name": "NavDocuments",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/layout/nav-main.tsx",
+  "line": 16,
+  "end": 36,
+  "name": "NavMain",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/layout/nav-secondary.tsx",
+  "line": 19,
+  "end": 42,
+  "name": "NavSecondary",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/layout/nav-team.tsx",
+  "line": 25,
+  "end": 58,
+  "name": "TeamMemberAvatar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/layout/nav-team.tsx",
+  "line": 60,
+  "end": 80,
+  "name": "NavTeam",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/layout/nav-user.tsx",
+  "line": 36,
+  "end": 131,
+  "name": "NavUser",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/layout/profile-visibility-fixer.tsx",
+  "line": 5,
+  "end": 105,
+  "name": "ProfileVisibilityFixer",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+  "line": 20,
+  "end": 33,
+  "name": "GlassMenuTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+  "line": 39,
+  "end": 47,
+  "name": "GlassMenuContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+  "line": 53,
+  "end": 61,
+  "name": "GlassMenuItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+  "line": 63,
+  "end": 65,
+  "name": "GlassMenuSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/teams/add-people-dialog.tsx",
+  "line": 20,
+  "end": 121,
+  "name": "AddPeopleDialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/teams/archived-teams-dialog.tsx",
+  "line": 17,
+  "end": 126,
+  "name": "ArchivedTeamsDialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/teams/chat-interface.tsx",
+  "line": 111,
+  "end": 824,
+  "name": "ChatInterface",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/teams/desktop-teams-layout.tsx",
+  "line": 22,
+  "end": 192,
+  "name": "DesktopTeamsLayout",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/teams/image-crop-dialog.tsx",
+  "line": 18,
+  "end": 238,
+  "name": "ImageCropDialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/teams/team-management-dialog.tsx",
+  "line": 53,
+  "end": 532,
+  "name": "TeamManagementDialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/teams/teams-section.tsx",
+  "line": 74,
+  "end": 152,
+  "name": "TeamsSection",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/teams/teams-sidebar.tsx",
+  "line": 63,
+  "end": 482,
+  "name": "TeamsSidebar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/ai-text-loading.tsx",
+  "line": 15,
+  "end": 74,
+  "name": "AITextLoading",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/alert-dialog.tsx",
+  "line": 45,
+  "end": 56,
+  "name": "AlertDialogHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/alert-dialog.tsx",
+  "line": 59,
+  "end": 70,
+  "name": "AlertDialogFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/avatar-group.tsx",
+  "line": 22,
+  "end": 100,
+  "name": "Avatar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/avatar-group.tsx",
+  "line": 102,
+  "end": 147,
+  "name": "AvatarGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/avatar.tsx",
+  "line": 8,
+  "end": 22,
+  "name": "Avatar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/avatar.tsx",
+  "line": 24,
+  "end": 35,
+  "name": "AvatarImage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/avatar.tsx",
+  "line": 37,
+  "end": 51,
+  "name": "AvatarFallback",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/badge.tsx",
+  "line": 30,
+  "end": 34,
+  "name": "Badge",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/calendar.tsx",
+  "line": 10,
+  "end": 85,
+  "name": "Calendar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/calendar.tsx",
+  "line": 74,
+  "end": 80,
+  "name": "Chevron",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/card.tsx",
+  "line": 5,
+  "end": 16,
+  "name": "Card",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/card.tsx",
+  "line": 18,
+  "end": 29,
+  "name": "CardHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/card.tsx",
+  "line": 31,
+  "end": 39,
+  "name": "CardTitle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/card.tsx",
+  "line": 41,
+  "end": 49,
+  "name": "CardDescription",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/card.tsx",
+  "line": 51,
+  "end": 62,
+  "name": "CardAction",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/card.tsx",
+  "line": 64,
+  "end": 72,
+  "name": "CardContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/card.tsx",
+  "line": 74,
+  "end": 82,
+  "name": "CardFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/chat-input.tsx",
+  "line": 33,
+  "end": 730,
+  "name": "ChatInput",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/chat-message-list.tsx",
+  "line": 12,
+  "end": 52,
+  "name": "ChatMessageList",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/chat-message-list.tsx",
+  "line": 59,
+  "end": 101,
+  "name": "ChatMessageListCompact",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/chat-message.tsx",
+  "line": 35,
+  "end": 65,
+  "name": "ThinkingBlock",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/chat-message.tsx",
+  "line": 67,
+  "end": 578,
+  "name": "ChatMessage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/code-block.tsx",
+  "line": 18,
+  "end": 117,
+  "name": "CodeBlock",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/command.tsx",
+  "line": 16,
+  "end": 30,
+  "name": "Command",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/command.tsx",
+  "line": 32,
+  "end": 54,
+  "name": "CommandDialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/command.tsx",
+  "line": 56,
+  "end": 76,
+  "name": "CommandInput",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/command.tsx",
+  "line": 78,
+  "end": 92,
+  "name": "CommandList",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/command.tsx",
+  "line": 94,
+  "end": 104,
+  "name": "CommandEmpty",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/command.tsx",
+  "line": 106,
+  "end": 120,
+  "name": "CommandGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/command.tsx",
+  "line": 122,
+  "end": 133,
+  "name": "CommandSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/command.tsx",
+  "line": 135,
+  "end": 149,
+  "name": "CommandItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/command.tsx",
+  "line": 151,
+  "end": 165,
+  "name": "CommandShortcut",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dialog.tsx",
+  "line": 56,
+  "end": 67,
+  "name": "DialogHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dialog.tsx",
+  "line": 70,
+  "end": 81,
+  "name": "DialogFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 9,
+  "end": 13,
+  "name": "DropdownMenu",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 15,
+  "end": 21,
+  "name": "DropdownMenuPortal",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 23,
+  "end": 32,
+  "name": "DropdownMenuTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 34,
+  "end": 53,
+  "name": "DropdownMenuContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 55,
+  "end": 61,
+  "name": "DropdownMenuGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 63,
+  "end": 84,
+  "name": "DropdownMenuItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 86,
+  "end": 110,
+  "name": "DropdownMenuCheckboxItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 112,
+  "end": 121,
+  "name": "DropdownMenuRadioGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 123,
+  "end": 145,
+  "name": "DropdownMenuRadioItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 147,
+  "end": 165,
+  "name": "DropdownMenuLabel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 167,
+  "end": 178,
+  "name": "DropdownMenuSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 180,
+  "end": 194,
+  "name": "DropdownMenuShortcut",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 196,
+  "end": 200,
+  "name": "DropdownMenuSub",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 202,
+  "end": 224,
+  "name": "DropdownMenuSubTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "line": 226,
+  "end": 240,
+  "name": "DropdownMenuSubContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/enggbot-logo.tsx",
+  "line": 3,
+  "end": 25,
+  "name": "EnggBotLogo",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/flickering-grid.tsx",
+  "line": 23,
+  "end": 194,
+  "name": "FlickeringGrid",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/form.tsx",
+  "line": 31,
+  "end": 42,
+  "name": "FormField",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/form.tsx",
+  "line": 75,
+  "end": 83,
+  "name": "FormItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/form.tsx",
+  "line": 85,
+  "end": 95,
+  "name": "FormLabel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/form.tsx",
+  "line": 97,
+  "end": 112,
+  "name": "FormControl",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/form.tsx",
+  "line": 114,
+  "end": 124,
+  "name": "FormDescription",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/form.tsx",
+  "line": 126,
+  "end": 143,
+  "name": "FormMessage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/input.tsx",
+  "line": 5,
+  "end": 19,
+  "name": "Input",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/label.tsx",
+  "line": 8,
+  "end": 22,
+  "name": "Label",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loader.tsx",
+  "line": 34,
+  "end": 134,
+  "name": "Bars",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loader.tsx",
+  "line": 136,
+  "end": 159,
+  "name": "Ring",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loader.tsx",
+  "line": 161,
+  "end": 194,
+  "name": "Spin",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loader.tsx",
+  "line": 214,
+  "end": 240,
+  "name": "Loader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loading.tsx",
+  "line": 20,
+  "end": 49,
+  "name": "LoadingSpinner",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loading.tsx",
+  "line": 52,
+  "end": 77,
+  "name": "ProjectCardSkeleton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loading.tsx",
+  "line": 79,
+  "end": 89,
+  "name": "ConversationItemSkeleton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loading.tsx",
+  "line": 91,
+  "end": 101,
+  "name": "TeamMemberSkeleton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loading.tsx",
+  "line": 103,
+  "end": 114,
+  "name": "MessageSkeleton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loading.tsx",
+  "line": 116,
+  "end": 128,
+  "name": "UserMessageSkeleton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loading.tsx",
+  "line": 130,
+  "end": 143,
+  "name": "AIMessageSkeleton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loading.tsx",
+  "line": 145,
+  "end": 154,
+  "name": "ChatConversationSkeleton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loading.tsx",
+  "line": 156,
+  "end": 175,
+  "name": "ChatLoadingAnimation",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/loading.tsx",
+  "line": 178,
+  "end": 184,
+  "name": "LoadingOverlay",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/message.tsx",
+  "line": 5,
+  "end": 13,
+  "name": "MessageGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/message.tsx",
+  "line": 15,
+  "end": 31,
+  "name": "Message",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/message.tsx",
+  "line": 33,
+  "end": 44,
+  "name": "MessageAvatar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/message.tsx",
+  "line": 46,
+  "end": 57,
+  "name": "MessageContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/message.tsx",
+  "line": 59,
+  "end": 70,
+  "name": "MessageHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/message.tsx",
+  "line": 72,
+  "end": 83,
+  "name": "MessageFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/profile-card.tsx",
+  "line": 35,
+  "end": 198,
+  "name": "ProfileCard",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/radio-group.tsx",
+  "line": 9,
+  "end": 20,
+  "name": "RadioGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/radio-group.tsx",
+  "line": 22,
+  "end": 43,
+  "name": "RadioGroupItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/scroll-progress.tsx",
+  "line": 19,
+  "end": 49,
+  "name": "ScrollProgress",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/select.tsx",
+  "line": 9,
+  "end": 13,
+  "name": "Select",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/select.tsx",
+  "line": 15,
+  "end": 19,
+  "name": "SelectGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/select.tsx",
+  "line": 21,
+  "end": 25,
+  "name": "SelectValue",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/select.tsx",
+  "line": 27,
+  "end": 51,
+  "name": "SelectTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/select.tsx",
+  "line": 53,
+  "end": 86,
+  "name": "SelectContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/select.tsx",
+  "line": 88,
+  "end": 99,
+  "name": "SelectLabel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/select.tsx",
+  "line": 101,
+  "end": 123,
+  "name": "SelectItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/select.tsx",
+  "line": 125,
+  "end": 136,
+  "name": "SelectSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/select.tsx",
+  "line": 138,
+  "end": 154,
+  "name": "SelectScrollUpButton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/select.tsx",
+  "line": 156,
+  "end": 172,
+  "name": "SelectScrollDownButton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/separator.tsx",
+  "line": 8,
+  "end": 26,
+  "name": "Separator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/sheet.tsx",
+  "line": 77,
+  "end": 88,
+  "name": "SheetHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/sheet.tsx",
+  "line": 91,
+  "end": 102,
+  "name": "SheetFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/skeleton.tsx",
+  "line": 3,
+  "end": 13,
+  "name": "Skeleton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/slider.tsx",
+  "line": 8,
+  "end": 61,
+  "name": "Slider",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/switch.tsx",
+  "line": 8,
+  "end": 24,
+  "name": "Switch",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/text-generate-effect.tsx",
+  "line": 123,
+  "end": 198,
+  "name": "TextGenerateEffect",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/textarea.tsx",
+  "line": 5,
+  "end": 15,
+  "name": "Textarea",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/theme-switch.tsx",
+  "line": 49,
+  "end": 136,
+  "name": "ThemeSwitch",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/theme-toggle.tsx",
+  "line": 15,
+  "end": 40,
+  "name": "ThemeToggle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/toaster.tsx",
+  "line": 5,
+  "end": 26,
+  "name": "Toaster",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/components/ui/voice-input-modal.tsx",
+  "line": 12,
+  "end": 80,
+  "name": "VoiceInputModal",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/context/avatar-context.tsx",
+  "line": 28,
+  "end": 140,
+  "name": "AvatarProvider",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/context/background-context.tsx",
+  "line": 37,
+  "end": 172,
+  "name": "BackgroundProvider",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "line": 63,
+  "end": 1001,
+  "name": "ChatProvider",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/context/font-context.tsx",
+  "line": 32,
+  "end": 163,
+  "name": "FontProvider",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/context/language-context.tsx",
+  "line": 14,
+  "end": 67,
+  "name": "LanguageProvider",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/src/providers/theme-provider.tsx",
+  "line": 6,
+  "end": 21,
+  "name": "ThemeProvider",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/app/layout.tsx",
+  "line": 14,
+  "end": 41,
+  "name": "RootLayout",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/app/page.tsx",
+  "line": 3,
+  "end": 9,
+  "name": "Home",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/add-people-dialog.tsx",
+  "line": 46,
+  "end": 237,
+  "name": "AddPeopleDialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/chat-interface.tsx",
+  "line": 114,
+  "end": 399,
+  "name": "ChatInterface",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/desktop-teams-layout.tsx",
+  "line": 65,
+  "end": 100,
+  "name": "DesktopTeamsLayout",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/image-crop-dialog.tsx",
+  "line": 16,
+  "end": 236,
+  "name": "ImageCropDialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/team-management-dialog.tsx",
+  "line": 39,
+  "end": 322,
+  "name": "TeamManagementDialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/teams-flicker-background.tsx",
+  "line": 10,
+  "end": 23,
+  "name": "TeamsFlickerBackground",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/teams-section.tsx",
+  "line": 62,
+  "end": 117,
+  "name": "TeamsSection",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/teams-sidebar.tsx",
+  "line": 29,
+  "end": 134,
+  "name": "TeamsSidebar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/theme-provider.tsx",
+  "line": 9,
+  "end": 11,
+  "name": "ThemeProvider",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/accordion.tsx",
+  "line": 9,
+  "end": 13,
+  "name": "Accordion",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/accordion.tsx",
+  "line": 15,
+  "end": 26,
+  "name": "AccordionItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/accordion.tsx",
+  "line": 28,
+  "end": 48,
+  "name": "AccordionTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/accordion.tsx",
+  "line": 50,
+  "end": 64,
+  "name": "AccordionContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx",
+  "line": 9,
+  "end": 13,
+  "name": "AlertDialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx",
+  "line": 15,
+  "end": 21,
+  "name": "AlertDialogTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx",
+  "line": 23,
+  "end": 29,
+  "name": "AlertDialogPortal",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx",
+  "line": 31,
+  "end": 45,
+  "name": "AlertDialogOverlay",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx",
+  "line": 47,
+  "end": 64,
+  "name": "AlertDialogContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx",
+  "line": 66,
+  "end": 77,
+  "name": "AlertDialogHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx",
+  "line": 79,
+  "end": 93,
+  "name": "AlertDialogFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx",
+  "line": 95,
+  "end": 106,
+  "name": "AlertDialogTitle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx",
+  "line": 108,
+  "end": 119,
+  "name": "AlertDialogDescription",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx",
+  "line": 121,
+  "end": 131,
+  "name": "AlertDialogAction",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx",
+  "line": 133,
+  "end": 143,
+  "name": "AlertDialogCancel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert.tsx",
+  "line": 22,
+  "end": 35,
+  "name": "Alert",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert.tsx",
+  "line": 37,
+  "end": 48,
+  "name": "AlertTitle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert.tsx",
+  "line": 50,
+  "end": 64,
+  "name": "AlertDescription",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/aspect-ratio.tsx",
+  "line": 5,
+  "end": 9,
+  "name": "AspectRatio",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/avatar.tsx",
+  "line": 8,
+  "end": 22,
+  "name": "Avatar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/avatar.tsx",
+  "line": 24,
+  "end": 35,
+  "name": "AvatarImage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/avatar.tsx",
+  "line": 37,
+  "end": 51,
+  "name": "AvatarFallback",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/badge.tsx",
+  "line": 28,
+  "end": 44,
+  "name": "Badge",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/breadcrumb.tsx",
+  "line": 7,
+  "end": 9,
+  "name": "Breadcrumb",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/breadcrumb.tsx",
+  "line": 11,
+  "end": 22,
+  "name": "BreadcrumbList",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/breadcrumb.tsx",
+  "line": 24,
+  "end": 32,
+  "name": "BreadcrumbItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/breadcrumb.tsx",
+  "line": 34,
+  "end": 50,
+  "name": "BreadcrumbLink",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/breadcrumb.tsx",
+  "line": 52,
+  "end": 63,
+  "name": "BreadcrumbPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/breadcrumb.tsx",
+  "line": 65,
+  "end": 81,
+  "name": "BreadcrumbSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/breadcrumb.tsx",
+  "line": 83,
+  "end": 99,
+  "name": "BreadcrumbEllipsis",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/button.tsx",
+  "line": 38,
+  "end": 57,
+  "name": "Button",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/calendar.tsx",
+  "line": 14,
+  "end": 173,
+  "name": "Calendar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/calendar.tsx",
+  "line": 128,
+  "end": 137,
+  "name": "Root",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/calendar.tsx",
+  "line": 138,
+  "end": 157,
+  "name": "Chevron",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/calendar.tsx",
+  "line": 159,
+  "end": 167,
+  "name": "WeekNumber",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/calendar.tsx",
+  "line": 175,
+  "end": 211,
+  "name": "CalendarDayButton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/card.tsx",
+  "line": 5,
+  "end": 16,
+  "name": "Card",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/card.tsx",
+  "line": 18,
+  "end": 29,
+  "name": "CardHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/card.tsx",
+  "line": 31,
+  "end": 39,
+  "name": "CardTitle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/card.tsx",
+  "line": 41,
+  "end": 49,
+  "name": "CardDescription",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/card.tsx",
+  "line": 51,
+  "end": 62,
+  "name": "CardAction",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/card.tsx",
+  "line": 64,
+  "end": 72,
+  "name": "CardContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/card.tsx",
+  "line": 74,
+  "end": 82,
+  "name": "CardFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/carousel.tsx",
+  "line": 45,
+  "end": 133,
+  "name": "Carousel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/carousel.tsx",
+  "line": 135,
+  "end": 154,
+  "name": "CarouselContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/carousel.tsx",
+  "line": 156,
+  "end": 172,
+  "name": "CarouselItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/carousel.tsx",
+  "line": 174,
+  "end": 202,
+  "name": "CarouselPrevious",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/carousel.tsx",
+  "line": 204,
+  "end": 232,
+  "name": "CarouselNext",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/chart.tsx",
+  "line": 37,
+  "end": 70,
+  "name": "ChartContainer",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/chart.tsx",
+  "line": 72,
+  "end": 103,
+  "name": "ChartStyle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/chart.tsx",
+  "line": 107,
+  "end": 249,
+  "name": "ChartTooltipContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/chart.tsx",
+  "line": 253,
+  "end": 305,
+  "name": "ChartLegendContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/checkbox.tsx",
+  "line": 9,
+  "end": 30,
+  "name": "Checkbox",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/collapsible.tsx",
+  "line": 5,
+  "end": 9,
+  "name": "Collapsible",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/collapsible.tsx",
+  "line": 11,
+  "end": 20,
+  "name": "CollapsibleTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/collapsible.tsx",
+  "line": 22,
+  "end": 31,
+  "name": "CollapsibleContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/command.tsx",
+  "line": 16,
+  "end": 30,
+  "name": "Command",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/command.tsx",
+  "line": 32,
+  "end": 61,
+  "name": "CommandDialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/command.tsx",
+  "line": 63,
+  "end": 83,
+  "name": "CommandInput",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/command.tsx",
+  "line": 85,
+  "end": 99,
+  "name": "CommandList",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/command.tsx",
+  "line": 101,
+  "end": 111,
+  "name": "CommandEmpty",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/command.tsx",
+  "line": 113,
+  "end": 127,
+  "name": "CommandGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/command.tsx",
+  "line": 129,
+  "end": 140,
+  "name": "CommandSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/command.tsx",
+  "line": 142,
+  "end": 156,
+  "name": "CommandItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/command.tsx",
+  "line": 158,
+  "end": 172,
+  "name": "CommandShortcut",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 9,
+  "end": 13,
+  "name": "ContextMenu",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 15,
+  "end": 21,
+  "name": "ContextMenuTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 23,
+  "end": 29,
+  "name": "ContextMenuGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 31,
+  "end": 37,
+  "name": "ContextMenuPortal",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 39,
+  "end": 43,
+  "name": "ContextMenuSub",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 45,
+  "end": 54,
+  "name": "ContextMenuRadioGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 56,
+  "end": 78,
+  "name": "ContextMenuSubTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 80,
+  "end": 94,
+  "name": "ContextMenuSubContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 96,
+  "end": 112,
+  "name": "ContextMenuContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 114,
+  "end": 135,
+  "name": "ContextMenuItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 137,
+  "end": 161,
+  "name": "ContextMenuCheckboxItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 163,
+  "end": 185,
+  "name": "ContextMenuRadioItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 187,
+  "end": 205,
+  "name": "ContextMenuLabel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 207,
+  "end": 218,
+  "name": "ContextMenuSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "line": 220,
+  "end": 234,
+  "name": "ContextMenuShortcut",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dialog.tsx",
+  "line": 9,
+  "end": 13,
+  "name": "Dialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dialog.tsx",
+  "line": 15,
+  "end": 19,
+  "name": "DialogTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dialog.tsx",
+  "line": 21,
+  "end": 25,
+  "name": "DialogPortal",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dialog.tsx",
+  "line": 27,
+  "end": 31,
+  "name": "DialogClose",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dialog.tsx",
+  "line": 33,
+  "end": 47,
+  "name": "DialogOverlay",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dialog.tsx",
+  "line": 49,
+  "end": 81,
+  "name": "DialogContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dialog.tsx",
+  "line": 83,
+  "end": 91,
+  "name": "DialogHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dialog.tsx",
+  "line": 93,
+  "end": 104,
+  "name": "DialogFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dialog.tsx",
+  "line": 106,
+  "end": 117,
+  "name": "DialogTitle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dialog.tsx",
+  "line": 119,
+  "end": 130,
+  "name": "DialogDescription",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/drawer.tsx",
+  "line": 8,
+  "end": 12,
+  "name": "Drawer",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/drawer.tsx",
+  "line": 14,
+  "end": 18,
+  "name": "DrawerTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/drawer.tsx",
+  "line": 20,
+  "end": 24,
+  "name": "DrawerPortal",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/drawer.tsx",
+  "line": 26,
+  "end": 30,
+  "name": "DrawerClose",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/drawer.tsx",
+  "line": 32,
+  "end": 46,
+  "name": "DrawerOverlay",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/drawer.tsx",
+  "line": 48,
+  "end": 73,
+  "name": "DrawerContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/drawer.tsx",
+  "line": 75,
+  "end": 86,
+  "name": "DrawerHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/drawer.tsx",
+  "line": 88,
+  "end": 96,
+  "name": "DrawerFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/drawer.tsx",
+  "line": 98,
+  "end": 109,
+  "name": "DrawerTitle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/drawer.tsx",
+  "line": 111,
+  "end": 122,
+  "name": "DrawerDescription",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 9,
+  "end": 13,
+  "name": "DropdownMenu",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 15,
+  "end": 21,
+  "name": "DropdownMenuPortal",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 23,
+  "end": 32,
+  "name": "DropdownMenuTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 34,
+  "end": 52,
+  "name": "DropdownMenuContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 54,
+  "end": 60,
+  "name": "DropdownMenuGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 62,
+  "end": 83,
+  "name": "DropdownMenuItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 85,
+  "end": 109,
+  "name": "DropdownMenuCheckboxItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 111,
+  "end": 120,
+  "name": "DropdownMenuRadioGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 122,
+  "end": 144,
+  "name": "DropdownMenuRadioItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 146,
+  "end": 164,
+  "name": "DropdownMenuLabel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 166,
+  "end": 177,
+  "name": "DropdownMenuSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 179,
+  "end": 193,
+  "name": "DropdownMenuShortcut",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 195,
+  "end": 199,
+  "name": "DropdownMenuSub",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 201,
+  "end": 223,
+  "name": "DropdownMenuSubTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "line": 225,
+  "end": 239,
+  "name": "DropdownMenuSubContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/form.tsx",
+  "line": 32,
+  "end": 43,
+  "name": "FormField",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/form.tsx",
+  "line": 76,
+  "end": 88,
+  "name": "FormItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/form.tsx",
+  "line": 90,
+  "end": 105,
+  "name": "FormLabel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/form.tsx",
+  "line": 107,
+  "end": 123,
+  "name": "FormControl",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/form.tsx",
+  "line": 125,
+  "end": 136,
+  "name": "FormDescription",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/form.tsx",
+  "line": 138,
+  "end": 156,
+  "name": "FormMessage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/hover-card.tsx",
+  "line": 8,
+  "end": 12,
+  "name": "HoverCard",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/hover-card.tsx",
+  "line": 14,
+  "end": 20,
+  "name": "HoverCardTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/hover-card.tsx",
+  "line": 22,
+  "end": 42,
+  "name": "HoverCardContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/input-otp.tsx",
+  "line": 9,
+  "end": 27,
+  "name": "InputOTP",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/input-otp.tsx",
+  "line": 29,
+  "end": 37,
+  "name": "InputOTPGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/input-otp.tsx",
+  "line": 39,
+  "end": 67,
+  "name": "InputOTPSlot",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/input-otp.tsx",
+  "line": 69,
+  "end": 75,
+  "name": "InputOTPSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/input.tsx",
+  "line": 5,
+  "end": 19,
+  "name": "Input",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/label.tsx",
+  "line": 8,
+  "end": 22,
+  "name": "Label",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 9,
+  "end": 23,
+  "name": "Menubar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 25,
+  "end": 29,
+  "name": "MenubarMenu",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 31,
+  "end": 35,
+  "name": "MenubarGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 37,
+  "end": 41,
+  "name": "MenubarPortal",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 43,
+  "end": 49,
+  "name": "MenubarRadioGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 51,
+  "end": 65,
+  "name": "MenubarTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 67,
+  "end": 89,
+  "name": "MenubarContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 91,
+  "end": 112,
+  "name": "MenubarItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 114,
+  "end": 138,
+  "name": "MenubarCheckboxItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 140,
+  "end": 162,
+  "name": "MenubarRadioItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 164,
+  "end": 182,
+  "name": "MenubarLabel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 184,
+  "end": 195,
+  "name": "MenubarSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 197,
+  "end": 211,
+  "name": "MenubarShortcut",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 213,
+  "end": 217,
+  "name": "MenubarSub",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 219,
+  "end": 241,
+  "name": "MenubarSubTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "line": 243,
+  "end": 257,
+  "name": "MenubarSubContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/navigation-menu.tsx",
+  "line": 8,
+  "end": 30,
+  "name": "NavigationMenu",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/navigation-menu.tsx",
+  "line": 32,
+  "end": 46,
+  "name": "NavigationMenuList",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/navigation-menu.tsx",
+  "line": 48,
+  "end": 59,
+  "name": "NavigationMenuItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/navigation-menu.tsx",
+  "line": 65,
+  "end": 83,
+  "name": "NavigationMenuTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/navigation-menu.tsx",
+  "line": 85,
+  "end": 100,
+  "name": "NavigationMenuContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/navigation-menu.tsx",
+  "line": 102,
+  "end": 122,
+  "name": "NavigationMenuViewport",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/navigation-menu.tsx",
+  "line": 124,
+  "end": 138,
+  "name": "NavigationMenuLink",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/navigation-menu.tsx",
+  "line": 140,
+  "end": 156,
+  "name": "NavigationMenuIndicator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/pagination.tsx",
+  "line": 11,
+  "end": 21,
+  "name": "Pagination",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/pagination.tsx",
+  "line": 23,
+  "end": 34,
+  "name": "PaginationContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/pagination.tsx",
+  "line": 36,
+  "end": 38,
+  "name": "PaginationItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/pagination.tsx",
+  "line": 45,
+  "end": 66,
+  "name": "PaginationLink",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/pagination.tsx",
+  "line": 68,
+  "end": 83,
+  "name": "PaginationPrevious",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/pagination.tsx",
+  "line": 85,
+  "end": 100,
+  "name": "PaginationNext",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/pagination.tsx",
+  "line": 102,
+  "end": 117,
+  "name": "PaginationEllipsis",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/popover.tsx",
+  "line": 8,
+  "end": 12,
+  "name": "Popover",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/popover.tsx",
+  "line": 14,
+  "end": 18,
+  "name": "PopoverTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/popover.tsx",
+  "line": 20,
+  "end": 40,
+  "name": "PopoverContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/popover.tsx",
+  "line": 42,
+  "end": 46,
+  "name": "PopoverAnchor",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/progress.tsx",
+  "line": 8,
+  "end": 29,
+  "name": "Progress",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/radio-group.tsx",
+  "line": 9,
+  "end": 20,
+  "name": "RadioGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/radio-group.tsx",
+  "line": 22,
+  "end": 43,
+  "name": "RadioGroupItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/resizable.tsx",
+  "line": 9,
+  "end": 23,
+  "name": "ResizablePanelGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/resizable.tsx",
+  "line": 25,
+  "end": 29,
+  "name": "ResizablePanel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/resizable.tsx",
+  "line": 31,
+  "end": 54,
+  "name": "ResizableHandle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/scroll-area.tsx",
+  "line": 8,
+  "end": 29,
+  "name": "ScrollArea",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/scroll-area.tsx",
+  "line": 31,
+  "end": 56,
+  "name": "ScrollBar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/select.tsx",
+  "line": 9,
+  "end": 13,
+  "name": "Select",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/select.tsx",
+  "line": 15,
+  "end": 19,
+  "name": "SelectGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/select.tsx",
+  "line": 21,
+  "end": 25,
+  "name": "SelectValue",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/select.tsx",
+  "line": 27,
+  "end": 51,
+  "name": "SelectTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/select.tsx",
+  "line": 53,
+  "end": 86,
+  "name": "SelectContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/select.tsx",
+  "line": 88,
+  "end": 99,
+  "name": "SelectLabel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/select.tsx",
+  "line": 101,
+  "end": 123,
+  "name": "SelectItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/select.tsx",
+  "line": 125,
+  "end": 136,
+  "name": "SelectSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/select.tsx",
+  "line": 138,
+  "end": 154,
+  "name": "SelectScrollUpButton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/select.tsx",
+  "line": 156,
+  "end": 172,
+  "name": "SelectScrollDownButton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/separator.tsx",
+  "line": 8,
+  "end": 26,
+  "name": "Separator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sheet.tsx",
+  "line": 9,
+  "end": 11,
+  "name": "Sheet",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sheet.tsx",
+  "line": 13,
+  "end": 17,
+  "name": "SheetTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sheet.tsx",
+  "line": 19,
+  "end": 23,
+  "name": "SheetClose",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sheet.tsx",
+  "line": 25,
+  "end": 29,
+  "name": "SheetPortal",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sheet.tsx",
+  "line": 31,
+  "end": 45,
+  "name": "SheetOverlay",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sheet.tsx",
+  "line": 47,
+  "end": 82,
+  "name": "SheetContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sheet.tsx",
+  "line": 84,
+  "end": 92,
+  "name": "SheetHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sheet.tsx",
+  "line": 94,
+  "end": 102,
+  "name": "SheetFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sheet.tsx",
+  "line": 104,
+  "end": 115,
+  "name": "SheetTitle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sheet.tsx",
+  "line": 117,
+  "end": 128,
+  "name": "SheetDescription",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 56,
+  "end": 152,
+  "name": "SidebarProvider",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 154,
+  "end": 254,
+  "name": "Sidebar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 256,
+  "end": 280,
+  "name": "SidebarTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 282,
+  "end": 305,
+  "name": "SidebarRail",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 307,
+  "end": 319,
+  "name": "SidebarInset",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 321,
+  "end": 333,
+  "name": "SidebarInput",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 335,
+  "end": 344,
+  "name": "SidebarHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 346,
+  "end": 355,
+  "name": "SidebarFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 357,
+  "end": 369,
+  "name": "SidebarSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 371,
+  "end": 383,
+  "name": "SidebarContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 385,
+  "end": 394,
+  "name": "SidebarGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 396,
+  "end": 415,
+  "name": "SidebarGroupLabel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 417,
+  "end": 438,
+  "name": "SidebarGroupAction",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 440,
+  "end": 452,
+  "name": "SidebarGroupContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 454,
+  "end": 463,
+  "name": "SidebarMenu",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 465,
+  "end": 474,
+  "name": "SidebarMenuItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 498,
+  "end": 546,
+  "name": "SidebarMenuButton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 548,
+  "end": 578,
+  "name": "SidebarMenuAction",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 580,
+  "end": 600,
+  "name": "SidebarMenuBadge",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 602,
+  "end": 638,
+  "name": "SidebarMenuSkeleton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 640,
+  "end": 653,
+  "name": "SidebarMenuSub",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 655,
+  "end": 667,
+  "name": "SidebarMenuSubItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "line": 669,
+  "end": 699,
+  "name": "SidebarMenuSubButton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/skeleton.tsx",
+  "line": 3,
+  "end": 11,
+  "name": "Skeleton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/slider.tsx",
+  "line": 8,
+  "end": 61,
+  "name": "Slider",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sonner.tsx",
+  "line": 6,
+  "end": 23,
+  "name": "Toaster",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/switch.tsx",
+  "line": 8,
+  "end": 29,
+  "name": "Switch",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/table.tsx",
+  "line": 7,
+  "end": 20,
+  "name": "Table",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/table.tsx",
+  "line": 22,
+  "end": 30,
+  "name": "TableHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/table.tsx",
+  "line": 32,
+  "end": 40,
+  "name": "TableBody",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/table.tsx",
+  "line": 42,
+  "end": 53,
+  "name": "TableFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/table.tsx",
+  "line": 55,
+  "end": 66,
+  "name": "TableRow",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/table.tsx",
+  "line": 68,
+  "end": 79,
+  "name": "TableHead",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/table.tsx",
+  "line": 81,
+  "end": 92,
+  "name": "TableCell",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/table.tsx",
+  "line": 94,
+  "end": 105,
+  "name": "TableCaption",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/tabs.tsx",
+  "line": 8,
+  "end": 19,
+  "name": "Tabs",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/tabs.tsx",
+  "line": 21,
+  "end": 35,
+  "name": "TabsList",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/tabs.tsx",
+  "line": 37,
+  "end": 51,
+  "name": "TabsTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/tabs.tsx",
+  "line": 53,
+  "end": 64,
+  "name": "TabsContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/textarea.tsx",
+  "line": 5,
+  "end": 16,
+  "name": "Textarea",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/toaster.tsx",
+  "line": 13,
+  "end": 35,
+  "name": "Toaster",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/toggle-group.tsx",
+  "line": 17,
+  "end": 41,
+  "name": "ToggleGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/toggle-group.tsx",
+  "line": 43,
+  "end": 71,
+  "name": "ToggleGroupItem",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/toggle.tsx",
+  "line": 31,
+  "end": 45,
+  "name": "Toggle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/tooltip.tsx",
+  "line": 8,
+  "end": 19,
+  "name": "TooltipProvider",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/tooltip.tsx",
+  "line": 21,
+  "end": 29,
+  "name": "Tooltip",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/tooltip.tsx",
+  "line": 31,
+  "end": 35,
+  "name": "TooltipTrigger",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/tooltip.tsx",
+  "line": 37,
+  "end": 59,
+  "name": "TooltipContent",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "attached_assets/animated-group.tsx",
+  "line": 103,
+  "end": 124,
+  "name": "AnimatedGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "attached_assets/content-3.tsx",
+  "line": 6,
+  "end": 47,
+  "name": "ContentSection",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "attached_assets/features-8.tsx",
+  "line": 4,
+  "end": 234,
+  "name": "FeaturesSection",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "attached_assets/hero-section.tsx",
+  "line": 29,
+  "end": 278,
+  "name": "HeroSection",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "attached_assets/hero5-header.tsx",
+  "line": 16,
+  "end": 105,
+  "name": "HeroHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "attached_assets/logo.tsx",
+  "line": 3,
+  "end": 12,
+  "name": "Logo",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "attached_assets/logo.tsx",
+  "line": 14,
+  "end": 25,
+  "name": "LogoStroke",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "attached_assets/text-effect.tsx",
+  "line": 187,
+  "end": 267,
+  "name": "TextEffect",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/components/DocumentGenerator.tsx",
+  "line": 10,
+  "end": 158,
+  "name": "DocumentGenerator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/App.tsx",
+  "line": 21,
+  "end": 79,
+  "name": "ProtectedChatDashboard",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/App.tsx",
+  "line": 81,
+  "end": 93,
+  "name": "Router",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/App.tsx",
+  "line": 95,
+  "end": 139,
+  "name": "App",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/RivaTest.tsx",
+  "line": 3,
+  "end": 113,
+  "name": "RivaTest",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ThemeToggle.tsx",
+  "line": 24,
+  "end": 97,
+  "name": "ThemeToggle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/UserProfile.tsx",
+  "line": 28,
+  "end": 129,
+  "name": "UserProfile",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/VoiceInput.tsx",
+  "line": 9,
+  "end": 120,
+  "name": "VoiceInput",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/background-paths.tsx",
+  "line": 6,
+  "end": 188,
+  "name": "BackgroundPaths",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/beams-background.tsx",
+  "line": 40,
+  "end": 164,
+  "name": "BeamsBackground",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/content-section.tsx",
+  "line": 6,
+  "end": 62,
+  "name": "ContentSection",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/features-section.tsx",
+  "line": 3,
+  "end": 163,
+  "name": "Features",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/footer.tsx",
+  "line": 28,
+  "end": 96,
+  "name": "FooterSection",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/hero-section-skeleton.tsx",
+  "line": 3,
+  "end": 47,
+  "name": "HeroSectionSkeleton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/hero-section.tsx",
+  "line": 31,
+  "end": 154,
+  "name": "HeroSection",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/hero5-header.tsx",
+  "line": 11,
+  "end": 82,
+  "name": "HeroHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/logo.tsx",
+  "line": 4,
+  "end": 16,
+  "name": "Logo",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/theme-toggle.tsx",
+  "line": 4,
+  "end": 48,
+  "name": "ThemeToggle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/motion-primitives/animated-group.tsx",
+  "line": 114,
+  "end": 150,
+  "name": "AnimatedGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/motion-primitives/text-effect.tsx",
+  "line": 198,
+  "end": 293,
+  "name": "TextEffect",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/alert-dialog.tsx",
+  "line": 46,
+  "end": 57,
+  "name": "AlertDialogHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/alert-dialog.tsx",
+  "line": 60,
+  "end": 71,
+  "name": "AlertDialogFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/badge.tsx",
+  "line": 30,
+  "end": 34,
+  "name": "Badge",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/breadcrumb.tsx",
+  "line": 75,
+  "end": 88,
+  "name": "BreadcrumbSeparator",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/breadcrumb.tsx",
+  "line": 91,
+  "end": 104,
+  "name": "BreadcrumbEllipsis",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/calendar.tsx",
+  "line": 10,
+  "end": 61,
+  "name": "Calendar",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/calendar.tsx",
+  "line": 55,
+  "end": 55,
+  "name": "IconLeft",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/calendar.tsx",
+  "line": 56,
+  "end": 56,
+  "name": "IconRight",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/card-deal.tsx",
+  "line": 47,
+  "end": 102,
+  "name": "Face",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/card-deal.tsx",
+  "line": 105,
+  "end": 143,
+  "name": "Strip",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/card-deal.tsx",
+  "line": 152,
+  "end": 461,
+  "name": "CardDeal",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/chart.tsx",
+  "line": 68,
+  "end": 99,
+  "name": "ChartStyle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/command.tsx",
+  "line": 26,
+  "end": 36,
+  "name": "CommandDialog",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/command.tsx",
+  "line": 127,
+  "end": 140,
+  "name": "CommandShortcut",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/context-menu.tsx",
+  "line": 166,
+  "end": 179,
+  "name": "ContextMenuShortcut",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/dialog.tsx",
+  "line": 54,
+  "end": 65,
+  "name": "DialogHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/dialog.tsx",
+  "line": 68,
+  "end": 79,
+  "name": "DialogFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/drawer.tsx",
+  "line": 6,
+  "end": 14,
+  "name": "Drawer",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/drawer.tsx",
+  "line": 56,
+  "end": 64,
+  "name": "DrawerHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/drawer.tsx",
+  "line": 67,
+  "end": 75,
+  "name": "DrawerFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/dropdown-menu.tsx",
+  "line": 169,
+  "end": 179,
+  "name": "DropdownMenuShortcut",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/form.tsx",
+  "line": 29,
+  "end": 40,
+  "name": "FormField",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/menubar.tsx",
+  "line": 201,
+  "end": 214,
+  "name": "MenubarShortcut",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/pagination.tsx",
+  "line": 7,
+  "end": 14,
+  "name": "Pagination",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/pagination.tsx",
+  "line": 42,
+  "end": 59,
+  "name": "PaginationLink",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/pagination.tsx",
+  "line": 62,
+  "end": 75,
+  "name": "PaginationPrevious",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/pagination.tsx",
+  "line": 78,
+  "end": 91,
+  "name": "PaginationNext",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/pagination.tsx",
+  "line": 94,
+  "end": 106,
+  "name": "PaginationEllipsis",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/resizable.tsx",
+  "line": 6,
+  "end": 17,
+  "name": "ResizablePanelGroup",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/resizable.tsx",
+  "line": 21,
+  "end": 41,
+  "name": "ResizableHandle",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/sheet.tsx",
+  "line": 75,
+  "end": 86,
+  "name": "SheetHeader",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/sheet.tsx",
+  "line": 89,
+  "end": 100,
+  "name": "SheetFooter",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/skeleton.tsx",
+  "line": 5,
+  "end": 33,
+  "name": "Skeleton",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/text-generate-effect.tsx",
+  "line": 6,
+  "end": 62,
+  "name": "TextGenerateEffect",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/components/ui/toaster.tsx",
+  "line": 11,
+  "end": 33,
+  "name": "Toaster",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/contexts/ThemeProvider.tsx",
+  "line": 12,
+  "end": 74,
+  "name": "ThemeProvider",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "line": 47,
+  "end": 79,
+  "name": "PasswordField",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "line": 81,
+  "end": 324,
+  "name": "AuthPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/pages/auth-panel.tsx",
+  "line": 13,
+  "end": 49,
+  "name": "CircuitLines",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/pages/auth-panel.tsx",
+  "line": 56,
+  "end": 98,
+  "name": "AuthPanel",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/pages/chat-dashboard.tsx",
+  "line": 21,
+  "end": 297,
+  "name": "ChatDashboard",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/pages/home.tsx",
+  "line": 15,
+  "end": 115,
+  "name": "Home",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/pages/loading.tsx",
+  "line": 5,
+  "end": 49,
+  "name": "LoadingPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/pages/login.tsx",
+  "line": 3,
+  "end": 5,
+  "name": "LoginPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/pages/not-found.tsx",
+  "line": 4,
+  "end": 21,
+  "name": "NotFound",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ },
+ {
+  "source": "client/src/pages/sign-up.tsx",
+  "line": 3,
+  "end": 5,
+  "name": "SignUpPage",
+  "status": "discovered",
+  "explanation": null,
+  "verification": "syntax only"
+ }
+]

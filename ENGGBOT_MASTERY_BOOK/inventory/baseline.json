@@ -1,0 +1,4260 @@
+{
+  "commit": "8fba092816a1f37c5a10529ecd79b779ffc5c6b4",
+  "status": " M AI_UI/src/components/ui/chat-message-list.tsx",
+  "files": {
+    ".env": {
+      "type": ".env",
+      "priorLabel": "sensitive_config",
+      "size": 1420,
+      "private": true,
+      "mtime": 1797259570609974945
+    },
+    ".env-val": {
+      "type": ".env-val",
+      "priorLabel": "other",
+      "size": 141,
+      "private": true,
+      "mtime": 1794159153710318538
+    },
+    ".env.example": {
+      "type": ".example",
+      "priorLabel": "configuration",
+      "size": 579,
+      "private": true,
+      "mtime": 1797259080010210509
+    },
+    ".env.local": {
+      "type": ".local",
+      "priorLabel": "sensitive_config",
+      "size": 175,
+      "private": true,
+      "mtime": 1797259570610311445
+    },
+    ".gitignore": {
+      "type": ".gitignore",
+      "priorLabel": "configuration",
+      "size": 613,
+      "sha256": "f59fa982641f61d5f9efcdfbd50c13797dded6d00f950f43b6c276f967078dca",
+      "lines": 54
+    },
+    ".replit": {
+      "type": ".replit",
+      "priorLabel": "config_legacy_or_editor",
+      "size": 921,
+      "sha256": "1fc64d2f975ea5abdc2828f0921ef048538b0aa50bae683fcc3798d2a70a634e",
+      "lines": 50
+    },
+    ".vercelignore": {
+      "type": ".vercelignore",
+      "priorLabel": "configuration",
+      "size": 381,
+      "sha256": "a0395014e6430852045f9381088521013445ea20e729a5cbeda6c2cf19cb8114",
+      "lines": 11
+    },
+    "PROJECT_DESCRIPTION.md": {
+      "type": ".md",
+      "priorLabel": "documentation",
+      "size": 3354,
+      "sha256": "e28897a6a21cfc7a14edd28c3ef45b3af5f59463550e008255e51943d6274ecc",
+      "lines": 118
+    },
+    "PROJECT_KNOWLEDGE.md": {
+      "type": ".md",
+      "priorLabel": "documentation",
+      "size": 6676,
+      "sha256": "5a20fe6b8ba732cf1874d2b553f91b19f1542f1f8b4378e02b4a2e8ae59575ec",
+      "lines": 99
+    },
+    "README.md": {
+      "type": ".md",
+      "priorLabel": "documentation",
+      "size": 3405,
+      "sha256": "45c06a3cfb1e362b1370f647d0f8c351bbc6f856a64de4efd2f567b59395a3c6",
+      "lines": 141
+    },
+    "SETUP.md": {
+      "type": ".md",
+      "priorLabel": "documentation",
+      "size": 1257,
+      "sha256": "a33bce2a768346d7e4e92e904eb7c2a5bca2fb053a43bc54f4a2f5a9ebc6ab58",
+      "lines": 49
+    },
+    "ai-chat.tsx": {
+      "type": ".tsx",
+      "priorLabel": "root_duplicate_or_stray",
+      "size": 11987,
+      "sha256": "22804996a1b569df826654d70015bae99e0ef67a5e0abca01d60ff3fbfaaba90",
+      "lines": 389
+    },
+    "autogit.py": {
+      "type": ".py",
+      "priorLabel": "developer_tooling",
+      "size": 6288,
+      "sha256": "19f107550c168e4a70c9cb6c3c45fe6368d1c2958dec2c74dd61af32d66f2415",
+      "lines": 154
+    },
+    "background-paths.tsx": {
+      "type": ".tsx",
+      "priorLabel": "root_duplicate_or_stray",
+      "size": 2153,
+      "sha256": "2e57cf51fcd1163885f74854df0fc277c3d74dd9d6258196e327f9b631f5d3c6",
+      "lines": 71
+    },
+    "beams-background.tsx": {
+      "type": ".tsx",
+      "priorLabel": "root_duplicate_or_stray",
+      "size": 5701,
+      "sha256": "2fddbbbad59e841211eb5a310d1f1e75df504cb27d757566503dfaf6e12b3655",
+      "lines": 194
+    },
+    "create-function.js": {
+      "type": ".js",
+      "priorLabel": "tooling_or_test_experiment",
+      "size": 2100,
+      "sha256": "b087eac50a1c497df564d3012a1f8655587eaad1117454568ee2a1f8d3847b22",
+      "lines": 80
+    },
+    "create-team-tables.sql": {
+      "type": ".sql",
+      "priorLabel": "database_schema",
+      "size": 7156,
+      "sha256": "e036a5585b919d3d7bf295fd74f93e5f66aadc01db39a8009c6a2b26fa666acb",
+      "lines": 207
+    },
+    "drizzle.config.ts": {
+      "type": ".ts",
+      "priorLabel": "configuration",
+      "size": 325,
+      "sha256": "db80922910a890344195617c17acd664cd9b922973f607a5c6fdc0c749b4476a",
+      "lines": 14
+    },
+    "multimodal-input.tsx": {
+      "type": ".tsx",
+      "priorLabel": "root_duplicate_or_stray",
+      "size": 10666,
+      "sha256": "baeaa304ac65a810b1f3286a4ff81497944e7371c0e73b7a0e2a226e9fa2ec3a",
+      "lines": 337
+    },
+    "package-lock.json": {
+      "type": ".json",
+      "priorLabel": "generated_artifact",
+      "size": 1111899,
+      "sha256": "19cfb269fe14a07d15f56c527be0c02df00ab0d0691517169153fcc085cc4307",
+      "lines": 29664
+    },
+    "package.json": {
+      "type": ".json",
+      "priorLabel": "configuration",
+      "size": 5024,
+      "sha256": "c531aaa46317ba89f27c9bc5aaec5a9d5fc2a243bb7403db941d5abfaa253c65",
+      "lines": 147
+    },
+    "postcss.config.js": {
+      "type": ".js",
+      "priorLabel": "configuration",
+      "size": 80,
+      "sha256": "190c877db466995bf1482f4a16abd06e04a89ede3119341e2a86ff96e1737b27",
+      "lines": 6
+    },
+    "render.yaml": {
+      "type": ".yaml",
+      "priorLabel": "config_legacy_or_editor",
+      "size": 461,
+      "sha256": "1542b53c5968fda33fe9f12ea9f2373118cf888189f3ffa04842fa9a86d7d8a3",
+      "lines": 22
+    },
+    "replit.nix": {
+      "type": ".nix",
+      "priorLabel": "config_legacy_or_editor",
+      "size": 41,
+      "sha256": "75757f87b8dd3cc1deb166d153a198987d4525dae93160d923c1758e3d2c9bcc",
+      "lines": 5
+    },
+    "requirements_filtered.txt": {
+      "type": ".txt",
+      "priorLabel": "configuration",
+      "size": 679,
+      "sha256": "f6c5238c41e8e9128ddb37bc9a2a1eeb40aa51b622f68868863a6a8a92465b79",
+      "lines": 39
+    },
+    "setup-team-db.js": {
+      "type": ".js",
+      "priorLabel": "tooling_or_test_experiment",
+      "size": 2097,
+      "sha256": "5b210342fd5fc89f98ff92a0b6482845d5dbcf01f190458464a693e168658c61",
+      "lines": 76
+    },
+    "tailwind.config.ts": {
+      "type": ".ts",
+      "priorLabel": "configuration",
+      "size": 2848,
+      "sha256": "ab821771de18fcd7e386ed28e6fb895d6f147027805fb92117f4ad8777054c33",
+      "lines": 94
+    },
+    "test-riva.js": {
+      "type": ".js",
+      "priorLabel": "tooling_or_test_experiment",
+      "size": 3445,
+      "sha256": "7239ca4e46b50e0a52b4cf7b0efa9f0ecaeef31e6a5fc965a3a41b9d4feb8bec",
+      "lines": 101
+    },
+    "test.cpp": {
+      "type": ".cpp",
+      "priorLabel": "tooling_or_test_experiment",
+      "size": 696,
+      "sha256": "a9accf62411ecfe50c233bbc05228c9f8625b9c7ab0101327d5027ff798e9b07",
+      "lines": 30
+    },
+    "test.txt": {
+      "type": ".txt",
+      "priorLabel": "tooling_or_test_experiment",
+      "size": 37,
+      "sha256": "18f59e2d22ada732ce9e2b31a8b1cce11215db0a29ed606e5c869114c0e4682f",
+      "lines": 1
+    },
+    "theme.json": {
+      "type": ".json",
+      "priorLabel": "configuration",
+      "size": 109,
+      "sha256": "079e2523c5ea3e1d24134975206e018b26d8af16f9d24687bc7c9ce27db02f8c",
+      "lines": 6
+    },
+    "tsconfig.json": {
+      "type": ".json",
+      "priorLabel": "configuration",
+      "size": 657,
+      "sha256": "4bea0e0003e3c943f455346abc4854d1666d604adbaa6aa8eda11f94fb8f1396",
+      "lines": 23
+    },
+    "vercel.json": {
+      "type": ".json",
+      "priorLabel": "configuration",
+      "size": 2980,
+      "sha256": "8fd066fbef6076e2d775188e72b7c7555c9ed9e1e0089c3c0f5229412b9da8e0",
+      "lines": 130
+    },
+    "vite.config.ts": {
+      "type": ".ts",
+      "priorLabel": "configuration",
+      "size": 1351,
+      "sha256": "e51da31ae60b6e603bfab478a8648ee410100419b0b540f942b3f0b9a3ab1b0f",
+      "lines": 47
+    },
+    ".cursor/mcp.json": {
+      "type": ".json",
+      "priorLabel": "config_legacy_or_editor",
+      "size": 108,
+      "private": true,
+      "mtime": 1747237074000000000
+    },
+    ".vscode/settings.json": {
+      "type": ".json",
+      "priorLabel": "config_legacy_or_editor",
+      "size": 38,
+      "sha256": "048f53e6ca01ac583b48784cd2f6f7d248e0534849955b144e75f017f73188a3",
+      "lines": 3
+    },
+    "AI_UI/.env.example": {
+      "type": ".example",
+      "priorLabel": "configuration",
+      "size": 657,
+      "private": true,
+      "mtime": 1797324008561796820
+    },
+    "AI_UI/.env.local": {
+      "type": ".local",
+      "priorLabel": "sensitive_config",
+      "size": 1127,
+      "private": true,
+      "mtime": 1797324908184637687
+    },
+    "AI_UI/.eslintrc.json": {
+      "type": ".json",
+      "priorLabel": "configuration",
+      "size": 40,
+      "sha256": "1589a15e55fbebc6519c95d91d8f0a090618f20dc78e479858b9c27552484961",
+      "lines": 3
+    },
+    "AI_UI/.gitignore": {
+      "type": ".gitignore",
+      "priorLabel": "configuration",
+      "size": 499,
+      "sha256": "07e6fa79988abbdae4f00e91646204594a176ce972994022c38a86c205ee88a9",
+      "lines": 42
+    },
+    "AI_UI/README.md": {
+      "type": ".md",
+      "priorLabel": "documentation",
+      "size": 1659,
+      "sha256": "1b4bab4cb8e7bbbb2c2939350fe63a164450d01f5f17ecc55d2ef72d68820167",
+      "lines": 38
+    },
+    "AI_UI/components.json": {
+      "type": ".json",
+      "priorLabel": "configuration",
+      "size": 430,
+      "sha256": "b8be06c49cf44d97a973a6f7ad38a6bc78ab04f78a2614d407738de9aa900983",
+      "lines": 21
+    },
+    "AI_UI/eslint.config.mjs": {
+      "type": ".mjs",
+      "priorLabel": "configuration",
+      "size": 438,
+      "sha256": "075924861775a2c44857ac8f40fc811e60decc44cd5d0dae8cc89ab76c0fe76f",
+      "lines": 17
+    },
+    "AI_UI/index.html": {
+      "type": ".html",
+      "priorLabel": "legacy_or_unused_html",
+      "size": 1794,
+      "sha256": "13f344c9d4882114bac9774860a5b304c92b229e0aa039026247b974bf1c0ade",
+      "lines": 64
+    },
+    "AI_UI/nav-user.tsx.bak": {
+      "type": ".bak",
+      "priorLabel": "backup_file",
+      "size": 3384,
+      "sha256": "1c806987725c9cdcac635a3667c25bcf4f87f284714c0972d5ab064cf3976ccd",
+      "lines": 98
+    },
+    "AI_UI/next-env.d.ts": {
+      "type": ".ts",
+      "priorLabel": "configuration",
+      "size": 217,
+      "sha256": "e16be724b1fcee2fafb608f015d7c2460e9bc7b7c5956bd017c38c608d4f85c2",
+      "lines": 5
+    },
+    "AI_UI/next.config.js": {
+      "type": ".js",
+      "priorLabel": "configuration",
+      "size": 1553,
+      "sha256": "034077914d941049b55b17a8504facf84fa4ead49a6ca392616601dbc20b575e",
+      "lines": 86
+    },
+    "AI_UI/package-lock.json": {
+      "type": ".json",
+      "priorLabel": "generated_artifact",
+      "size": 621706,
+      "sha256": "98360a67c128a91a661e68e5c2ba0badfff781225ca958e4fce1acf20ef24dde",
+      "lines": 16504
+    },
+    "AI_UI/package.json": {
+      "type": ".json",
+      "priorLabel": "configuration",
+      "size": 3029,
+      "sha256": "972bc5bf1349257a5886ba612440e1e2cba0954bb3b1acef26c98a3c0d004bca",
+      "lines": 98
+    },
+    "AI_UI/postcss.config.mjs": {
+      "type": ".mjs",
+      "priorLabel": "configuration",
+      "size": 81,
+      "sha256": "141ef24ca27a99d08962210fdf20212d3435fdcfa21b46cd88b44d22f751dfae",
+      "lines": 5
+    },
+    "AI_UI/speech_recognition.py": {
+      "type": ".py",
+      "priorLabel": "tooling_or_test_experiment",
+      "size": 7746,
+      "sha256": "763cf56a043265e401e74414adde9fe8242a6f9d8eaf089c710e65bc6fdcaeca",
+      "lines": 198
+    },
+    "AI_UI/test.java": {
+      "type": ".java",
+      "priorLabel": "tooling_or_test_experiment",
+      "size": 118,
+      "sha256": "14a201989ee34b7019d13a9a616dda06fa967c54aaf2e93730eeea81d421bfe2",
+      "lines": 5
+    },
+    "AI_UI/tsconfig.json": {
+      "type": ".json",
+      "priorLabel": "configuration",
+      "size": 643,
+      "sha256": "4a32ffc24cee3e4ed69b5153b73afd51f4512096a9c84c2236cef56a08996c0a",
+      "lines": 27
+    },
+    "AI_UI/tsconfig.tsbuildinfo": {
+      "type": ".tsbuildinfo",
+      "priorLabel": "generated_artifact",
+      "size": 338838,
+      "sha256": "f5e49c334b9165acaf5479dc1242373ebbe1fad5c1a74b07c2ec34ce8fec58ce",
+      "lines": 1
+    },
+    "AI_UI/vercel.json": {
+      "type": ".json",
+      "priorLabel": "configuration",
+      "size": 116,
+      "sha256": "711b2efadb703ebd54d78c1210428518f4a222ae43d12d97025b430e4fd9a120",
+      "lines": 6
+    },
+    "AI_UI/java-runner/build/com/enggbot/Bridge.class": {
+      "type": ".class",
+      "priorLabel": "generated_binary",
+      "size": 332,
+      "sha256": "f15e3a6a18c4e9326284eafbb045418832a26401577667f979aa36150f56dee9"
+    },
+    "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$BridgeInputStream.class": {
+      "type": ".class",
+      "priorLabel": "generated_binary",
+      "size": 2270,
+      "sha256": "3cada19ea810e917decbd251933c95c467af641d4fc346ea59c53694060973c1"
+    },
+    "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$BridgeOutputStream.class": {
+      "type": ".class",
+      "priorLabel": "generated_binary",
+      "size": 2510,
+      "sha256": "bc967b174a7e93f2bd154f2c863f63de4b8ea0ecfab662cea5024317604bfc70"
+    },
+    "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$ByteArrayClassLoader.class": {
+      "type": ".class",
+      "priorLabel": "generated_binary",
+      "size": 1054,
+      "sha256": "38874780e105bde7fbe4d363bc7dfe6dcb339f38a6642d0baba2dff1fe4aa176"
+    },
+    "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$ByteArrayOutputObject.class": {
+      "type": ".class",
+      "priorLabel": "generated_binary",
+      "size": 1109,
+      "sha256": "c26ff1d5de198c8b07c44e6ff4297823d20aff02be965877bbd2a82c0b2e3989"
+    },
+    "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$InMemoryFileManager.class": {
+      "type": ".class",
+      "priorLabel": "generated_binary",
+      "size": 1538,
+      "sha256": "07428f03db877d1ab724507fa98760e4a7bd2515da97bfef3cd83ff5d9c6cc51"
+    },
+    "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$SourceSpec.class": {
+      "type": ".class",
+      "priorLabel": "generated_binary",
+      "size": 1182,
+      "sha256": "25734836be9a4e72b0891bfd40cb8024ffdaba3c899b87fdd39201a5677e9b19"
+    },
+    "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$StringSourceObject.class": {
+      "type": ".class",
+      "priorLabel": "generated_binary",
+      "size": 981,
+      "sha256": "0acb9b3bf0aada57123f3076c5402c5504b7a3921943b1fe2465c05bf7fa0053"
+    },
+    "AI_UI/java-runner/build/com/enggbot/InMemoryRunner.class": {
+      "type": ".class",
+      "priorLabel": "generated_binary",
+      "size": 16948,
+      "sha256": "d7f51fda916f31469df6545b563efb12f888a3d02ecd4e30fd14e26a7010a707"
+    },
+    "AI_UI/java-runner/src/com/enggbot/Bridge.java": {
+      "type": ".java",
+      "priorLabel": "active_core_java_runner",
+      "size": 724,
+      "sha256": "f18f4162d27b6091d589bdd843d5d269a8e990cfddaf0726ec26c91af2d35d09",
+      "lines": 22
+    },
+    "AI_UI/java-runner/src/com/enggbot/InMemoryRunner.java": {
+      "type": ".java",
+      "priorLabel": "active_core_java_runner",
+      "size": 32906,
+      "sha256": "88aca6fec18da1d6478dc6fc43622475cb0eac22c2304d207b574e763debe5e7",
+      "lines": 870
+    },
+    "AI_UI/public/JSCPP.min.js": {
+      "type": ".js",
+      "priorLabel": "vendored_third_party",
+      "size": 65,
+      "sha256": "825f08f212fe529ab4c4541c2f60e053af64e35084665054fa5e6c03ee3e6501",
+      "lines": 1
+    },
+    "AI_UI/public/file.svg": {
+      "type": ".svg",
+      "priorLabel": "static_public_ai_ui",
+      "size": 391,
+      "sha256": "2b67812c325c199a02536cdbeea0c593a72f707d323b72ee3e08dbab06753bd4",
+      "lines": 1
+    },
+    "AI_UI/public/globe.svg": {
+      "type": ".svg",
+      "priorLabel": "static_public_ai_ui",
+      "size": 1035,
+      "sha256": "b614b9bf183925957661ac851498fe1d8029fd43a62fbfed86f9e2624a57e7cf",
+      "lines": 1
+    },
+    "AI_UI/public/icon.svg": {
+      "type": ".svg",
+      "priorLabel": "static_public_ai_ui",
+      "size": 318,
+      "sha256": "4a05689046f531edc26c481a02fc6ff1e9fd61e27d4703c11c9e45b7851ea177",
+      "lines": 11
+    },
+    "AI_UI/public/next.svg": {
+      "type": ".svg",
+      "priorLabel": "static_public_ai_ui",
+      "size": 1375,
+      "sha256": "55995dfad6ecb4945a1e856ddca03c5e16aa5bf13fd21b4df6a74ae79357bcfc",
+      "lines": 1
+    },
+    "AI_UI/public/sw.js": {
+      "type": ".js",
+      "priorLabel": "active_supporting_sw",
+      "size": 1893,
+      "sha256": "72499fecf81e41eaacd41f34776ef99355bdc30206563223a568b64dfa7934d3",
+      "lines": 70
+    },
+    "AI_UI/public/vercel.svg": {
+      "type": ".svg",
+      "priorLabel": "static_public_ai_ui",
+      "size": 128,
+      "sha256": "f081337b2fee635b455b63275406a3e7f39d6a014e25ad90dab5a67e62a12ac4",
+      "lines": 1
+    },
+    "AI_UI/public/window.svg": {
+      "type": ".svg",
+      "priorLabel": "static_public_ai_ui",
+      "size": 385,
+      "sha256": "644768c4aaeb4767bce293344eeb0c125fb804a94d801440424072202d85e3a1",
+      "lines": 1
+    },
+    "AI_UI/public/workers/cWorker.js": {
+      "type": ".js",
+      "priorLabel": "legacy_or_experiment_worker",
+      "size": 6380,
+      "sha256": "0d2e7f4b88858730869f13924683309ddce84b05ef64088241805780e9a8c403",
+      "lines": 244
+    },
+    "AI_UI/public/workers/cWorkerInteractive.js": {
+      "type": ".js",
+      "priorLabel": "legacy_or_experiment_worker",
+      "size": 4962,
+      "sha256": "5bdba3038a328a2da6583c790adb87f364b021656822a767e1a50099d0f6a8ed",
+      "lines": 180
+    },
+    "AI_UI/public/workers/java-runner.jar": {
+      "type": ".jar",
+      "priorLabel": "generated_binary",
+      "size": 16746,
+      "sha256": "df6fce6542d25502ff621eb85b6e54548ae32a650d69fc81fe5ceb5efa39abcd"
+    },
+    "AI_UI/public/workers/javaWorker.js": {
+      "type": ".js",
+      "priorLabel": "active_core_worker",
+      "size": 7175,
+      "sha256": "5c43f6fbe3d098c0639084dc1a5ee62100e6eacbbc67401f0af98fd6a07da500",
+      "lines": 266
+    },
+    "AI_UI/public/workers/pythonWorker.js": {
+      "type": ".js",
+      "priorLabel": "active_core_worker",
+      "size": 13079,
+      "sha256": "64e0185755f21ab21cc9e33ac49e85ae8d39ba2b873779faaea021398f245d01",
+      "lines": 460
+    },
+    "AI_UI/public/workers/tinyasr/tinyasr-helper.js": {
+      "type": ".js",
+      "priorLabel": "active_core_tinyasr",
+      "size": 1023,
+      "sha256": "6267cdf72c91120d49a76f9d34dd817d21380efc35e43f98d4af367e2c125763",
+      "lines": 39
+    },
+    "AI_UI/public/workers/tinyasr/tinyasr-mt-relaxed.wasm": {
+      "type": ".wasm",
+      "priorLabel": "vendored_binary_wasm",
+      "size": 935138,
+      "sha256": "a129bb4e1eb5beabd3bdf544fc0491c7d3231d2f01aad5d1273eeb960dc4923f"
+    },
+    "AI_UI/public/workers/tinyasr/tinyasr-mt.wasm": {
+      "type": ".wasm",
+      "priorLabel": "vendored_binary_wasm",
+      "size": 940066,
+      "sha256": "80207fee72bef4b7302531f47707c33529e33c2d49f2e6cb9b9f227e8c91676e"
+    },
+    "AI_UI/public/workers/tinyasr/tinyasr-pcm-worklet.js": {
+      "type": ".js",
+      "priorLabel": "active_core_tinyasr",
+      "size": 1503,
+      "sha256": "b400f640cdd7dbf0000b2ea4d8b9e7ec245f630cc9c40b552cf9d65b99221311",
+      "lines": 51
+    },
+    "AI_UI/public/workers/tinyasr/tinyasr-relaxed.wasm": {
+      "type": ".wasm",
+      "priorLabel": "vendored_binary_wasm",
+      "size": 881201,
+      "sha256": "02f5b68c069a71596817992adfdfeb1657e979b39fdb9463c48ecbef7acf1e1d"
+    },
+    "AI_UI/public/workers/tinyasr/tinyasr-worker.js": {
+      "type": ".js",
+      "priorLabel": "active_core_tinyasr",
+      "size": 7163,
+      "sha256": "a3505b83fadbd04978f6e9b1969bb5918a4cd6dc0351447b0d15c09a3a9327b8",
+      "lines": 267
+    },
+    "AI_UI/public/workers/tinyasr/tinyasr.wasm": {
+      "type": ".wasm",
+      "priorLabel": "vendored_binary_wasm",
+      "size": 885977,
+      "sha256": "feaf674f85b66ff80243397f3c10f103d5eef92ffae277490601ea45af2eb0e7"
+    },
+    "AI_UI/reports/nlp_progress_results.json": {
+      "type": ".json",
+      "priorLabel": "generated_or_test_report",
+      "size": 4299,
+      "sha256": "3dd32c9519cca70fc5d404b3775eb60a068d0387492491f5e5231f07da68f5a4",
+      "lines": 185
+    },
+    "AI_UI/scripts/build-java-runner.sh": {
+      "type": ".sh",
+      "priorLabel": "developer_tooling",
+      "size": 749,
+      "sha256": "0446afc31f72bda2af44040b84224cf89819e92378a339018844a725899973b6",
+      "lines": 20
+    },
+    "AI_UI/scripts/nlp_progress_demo.mjs": {
+      "type": ".mjs",
+      "priorLabel": "developer_tooling",
+      "size": 7961,
+      "sha256": "e28e7639c8023ab2fccb6d7f6382df3a7a72dc62b8d3c1d90ff1887d4b072391",
+      "lines": 244
+    },
+    "AI_UI/scripts/verify_engineering.js": {
+      "type": ".js",
+      "priorLabel": "developer_tooling",
+      "size": 2437,
+      "sha256": "39b0ae0b3559b8d3905d14ee0d57c1986fdf0188ba9e281fad7c6a5bed4452f2",
+      "lines": 69
+    },
+    "AI_UI/scripts/verify_plotly.js": {
+      "type": ".js",
+      "priorLabel": "developer_tooling",
+      "size": 2231,
+      "sha256": "534537aaa778e40ab54771d973b4cd08d771e8a9afd1c404a471c98eda6b1861",
+      "lines": 69
+    },
+    "AI_UI/src/app/favicon.ico": {
+      "type": ".ico",
+      "priorLabel": "binary_asset",
+      "size": 4616,
+      "sha256": "f6cede9e0a84d07537b4630e5016e628381b04ed7d751f3f1ea4219b2d55dd4a"
+    },
+    "AI_UI/src/app/globals.css": {
+      "type": ".css",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 12249,
+      "sha256": "00f96c23b038594e62eaa6a37776c45d403b139d1e90803d2f0fbe442d36e408",
+      "lines": 490
+    },
+    "AI_UI/src/app/layout.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 3730,
+      "sha256": "8b1ba74b5246b1028ac0921594a7e8f0e790b2557e239cd239ae62bda6fac00e",
+      "lines": 86
+    },
+    "AI_UI/src/app/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 1401,
+      "sha256": "7183edb4f6bf64c8ff85ac8718f3f16a5c200f82ed36408301dbab2d1eb950d3",
+      "lines": 54
+    },
+    "AI_UI/src/app/sidebar-fixes.css": {
+      "type": ".css",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 2024,
+      "sha256": "d6811b0f0e2e4d87ad3fc7d83833357a3959517818b2acab24401b280301f07c",
+      "lines": 111
+    },
+    "AI_UI/src/app/AI_UI/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 2605,
+      "sha256": "b4ea9094a66384e3fd1fb58ae89e4d32f09ca70e780112c2e47ba9f0e01b0a6a",
+      "lines": 70
+    },
+    "AI_UI/src/app/api/auth/google/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 1525,
+      "sha256": "a3525d6ba9a917fe2ba2c80d1e1f09963cd8d607f757f92da85397b64b48b187",
+      "lines": 51
+    },
+    "AI_UI/src/app/api/auth/google/callback/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 3506,
+      "sha256": "fe321fca5f716767df951abbb4275d52ee8be42b758855ba3525df30d5104ce3",
+      "lines": 101
+    },
+    "AI_UI/src/app/api/auth/login-password/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 2298,
+      "sha256": "49e6a70fc588f8bd1c47dae7ead96b209d3c2564f130a77ad23101f2af5e54d1",
+      "lines": 69
+    },
+    "AI_UI/src/app/api/auth/otp/send/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 1658,
+      "sha256": "ab4bfcdad23d75fdd48b964421558af050f48840d8455ad48e5b6011f1ca7065",
+      "lines": 57
+    },
+    "AI_UI/src/app/api/auth/otp/verify/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 4948,
+      "sha256": "f9d568fa4c872f6128edd5841120db8216ee80b27b18ad3e289bcca36edfc9c2",
+      "lines": 149
+    },
+    "AI_UI/src/app/api/auth/reset-password/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 3098,
+      "sha256": "b748416e6ae3f554e68a01e4864e0da5a8258c674158c1b0f4f6cf0b21e8b082",
+      "lines": 101
+    },
+    "AI_UI/src/app/api/auth/status/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 195,
+      "sha256": "2ad1216531979b94c258793a6bb9c3fa5f07ffaa645bc2e44b9809ceffc82d8d",
+      "lines": 7
+    },
+    "AI_UI/src/app/api/chat/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 3949,
+      "sha256": "badd4707885f729ceb0f839442a7793c6ef8f35f26ac78b0c00b6963f101c105",
+      "lines": 142
+    },
+    "AI_UI/src/app/api/chat/stream/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 14163,
+      "sha256": "561a3664c786e7ad2690097b2d33ce0a11d3ba4c578e0c6d98a600b012a942e4",
+      "lines": 432
+    },
+    "AI_UI/src/app/api/compile/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 584,
+      "sha256": "bc47194419e32f23fbf4b8c989a35933ba27d7ec451c6c8864225e8523435ae8",
+      "lines": 16
+    },
+    "AI_UI/src/app/api/conversations/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 3660,
+      "sha256": "3ef69e14c62d78bfb732b9ae5e7023d8efb29888111c6e92f3e5ea5a7c0b0da3",
+      "lines": 104
+    },
+    "AI_UI/src/app/api/conversations/[id]/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 7072,
+      "sha256": "1afa4e02c5d5627891816363c87cbf96fa01180a3acbef2aa0c33434f35b304a",
+      "lines": 198
+    },
+    "AI_UI/src/app/api/conversations/[id]/messages/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 3561,
+      "sha256": "0c7d870cbc39b4225d60c7b7c01ffea88e7e3cbf8abde6a23b5fd281696d495b",
+      "lines": 108
+    },
+    "AI_UI/src/app/api/document-generation/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 298,
+      "sha256": "32d509398863a708a4338178642da08a0220607a41062894f474d41bfe4f4188",
+      "lines": 14
+    },
+    "AI_UI/src/app/api/files/process/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 12890,
+      "sha256": "b6f42d76c1dbcf94e3209e531ac2086c8096544902278289f438a6eb20380c11",
+      "lines": 424
+    },
+    "AI_UI/src/app/api/health/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 201,
+      "sha256": "93360929072e73967a421002635adec2408fa46325dd3f7483f5bbb4e41e68f6",
+      "lines": 8
+    },
+    "AI_UI/src/app/api/invites/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 1584,
+      "sha256": "b06e0b765ff99526080afaaefab3a29522bc18bcc327c1f841fc9bb5d89fd778",
+      "lines": 46
+    },
+    "AI_UI/src/app/api/invites/[inviteId]/accept/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 1892,
+      "sha256": "425ac4abd8af0f7318ad067816cb3455e1ed69220da5f3547310244f4587fc2f",
+      "lines": 57
+    },
+    "AI_UI/src/app/api/invites/[inviteId]/decline/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 1261,
+      "sha256": "e24a322e7848cbb65bb35929fa641ae99f362bf59615e9f7d1697aedbb86118a",
+      "lines": 43
+    },
+    "AI_UI/src/app/api/projects/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 4031,
+      "sha256": "c5b031336d9a3b284b121343884e26915172cf89a223b4901e231d942976f6e1",
+      "lines": 120
+    },
+    "AI_UI/src/app/api/projects/[id]/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 5195,
+      "sha256": "3211bcb0f13dc43eba1964f6bc55dcddc282a37f48bb09ea2fa62611b9732f31",
+      "lines": 162
+    },
+    "AI_UI/src/app/api/projects/[id]/conversations/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 3726,
+      "sha256": "1d67c0b8fd1bf0ee2f5c95b38cc43ba03188cdf434c853d3b0ca221552268048",
+      "lines": 118
+    },
+    "AI_UI/src/app/api/projects/[id]/conversations/[convId]/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 6027,
+      "sha256": "197591775b7aa229296f8c8e10ac12e46c9d89a2f5d419644f74c668dfbb29b4",
+      "lines": 172
+    },
+    "AI_UI/src/app/api/projects/[id]/conversations/[convId]/messages/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 3872,
+      "sha256": "5bc49363b7ad4069382785372e370e0f6c2f28b8c3001f5a86640e52d2360c3c",
+      "lines": 109
+    },
+    "AI_UI/src/app/api/settings/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 2922,
+      "sha256": "dca8c8310aac8331b27161c5240788188b057a991c3be94b65a7525fefaa27a8",
+      "lines": 101
+    },
+    "AI_UI/src/app/api/teams/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 2422,
+      "sha256": "f52cf02f253aca83021496bc538f169bf46d68f5a908ff4217228143468fe97f",
+      "lines": 82
+    },
+    "AI_UI/src/app/api/teams/[id]/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 1033,
+      "sha256": "f2bc58ebfbdb2fa8c665077c3adc9fdd3cf802dcfcf835e916d1968cfb8452cf",
+      "lines": 36
+    },
+    "AI_UI/src/app/api/teams/[id]/archive/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 1176,
+      "sha256": "7bba77c726079daf2042a834b00cb8a0ddbca81fa849318b951e4216a9d62c1d",
+      "lines": 36
+    },
+    "AI_UI/src/app/api/teams/[id]/invites/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 2007,
+      "sha256": "d8cb118bc0d413b9325bfe469d45ece5d5b87a57bed2c70ce32f69ff0aa9de22",
+      "lines": 64
+    },
+    "AI_UI/src/app/api/teams/[id]/members/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 1662,
+      "sha256": "457fcb5db22c06952c833e4438f829c246ad43e4d748de50f769a270cba05fbe",
+      "lines": 55
+    },
+    "AI_UI/src/app/api/teams/[id]/members/[email]/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 1995,
+      "sha256": "c91a3ba3edd4778abae2c9b14274532aaf6c7957cf33764f0242794819c4408d",
+      "lines": 60
+    },
+    "AI_UI/src/app/api/teams/[id]/messages/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 2490,
+      "sha256": "8e6299025b46859008ac6584d8fad2e44ea4250cae1fba396733043c78335f53",
+      "lines": 80
+    },
+    "AI_UI/src/app/api/teams/[id]/messages/[messageId]/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 1722,
+      "sha256": "3ac56a53716053a9bafdac9598ee16a25b69d0bd6555942b6475e934084504ff",
+      "lines": 58
+    },
+    "AI_UI/src/app/api/teams/[id]/stream/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 2146,
+      "sha256": "ff1d1edcd3e830f612b6a02d168d7a07aa8efdf7a2fdd5fd6c081b0317750adc",
+      "lines": 76
+    },
+    "AI_UI/src/app/api/teams/[id]/unarchive/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 1179,
+      "sha256": "3556bb440e0d76cbe3f5a70657528a731982da426e3e25abcb60d6ca7bdb3b2d",
+      "lines": 36
+    },
+    "AI_UI/src/app/api/teams/archived/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 1543,
+      "sha256": "4072284be99b1ba0a0329e36d253dc98a10c16acb04f7fbb5d54d35e79256245",
+      "lines": 45
+    },
+    "AI_UI/src/app/api/transcribe/route.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_api_route",
+      "size": 4018,
+      "sha256": "fa597627f5c6cf5b460381751bbcacce457eb3c793e3b3e121853d5ee301a996",
+      "lines": 132
+    },
+    "AI_UI/src/app/compiler/metadata.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 199,
+      "sha256": "cbc97daab614db30d2c81c76e0d42fced8c71bba052b2e19395c33c2e81548a3",
+      "lines": 7
+    },
+    "AI_UI/src/app/compiler/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 225,
+      "sha256": "0214ade7620d56dbc7e629e356a03bcd1b40dfb1c0f66e685019340bf85d72f0",
+      "lines": 11
+    },
+    "AI_UI/src/app/examples/forms/layout.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 435,
+      "sha256": "280cff5b8f641343e5be7b8cfd4d43ecb56186f37fef50bb7cf956c62a975ebb",
+      "lines": 15
+    },
+    "AI_UI/src/app/examples/forms/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 473,
+      "sha256": "4f40a40442af384baed6660804df9f2e9e09d246f889af5c83e70db02901400b",
+      "lines": 17
+    },
+    "AI_UI/src/app/examples/forms/profile-form.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 7740,
+      "sha256": "88f66c263537a4482fbcca5a7ece83796a8444d6b76d0582d1ab36991ec3b284",
+      "lines": 280
+    },
+    "AI_UI/src/app/examples/forms/settings-layout-content.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 1820,
+      "sha256": "234d158988f619461cdf0eaeb4106e892c771a5f67d2eda20be557fe458121a2",
+      "lines": 56
+    },
+    "AI_UI/src/app/examples/forms/account/account-form.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 11298,
+      "sha256": "f4844333ebde489bbe38d4732bffe0b49a2329333096ea598836be5072d35df2",
+      "lines": 364
+    },
+    "AI_UI/src/app/examples/forms/account/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 9637,
+      "sha256": "160fdd2ed0810778b3c9b17b33d0aa267d18e3180aaf6a48bf45de31fd7c1eab",
+      "lines": 290
+    },
+    "AI_UI/src/app/examples/forms/appearance/appearance-form.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 18661,
+      "sha256": "0a29a05d52498aef5d446b512e28a0cd9e4a4db3409d29e8bcf4c8d49595dad2",
+      "lines": 482
+    },
+    "AI_UI/src/app/examples/forms/appearance/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 552,
+      "sha256": "cac5e2f6b41f495b99770a80fae610af533e4e61c4b335a94df524e78f45c73f",
+      "lines": 18
+    },
+    "AI_UI/src/app/examples/forms/components/sidebar-nav.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 1190,
+      "sha256": "fecb9bbc4ed0cf1d8071d0170c22a7a03d0cbf4780780b2558ccba56ee614596",
+      "lines": 44
+    },
+    "AI_UI/src/app/examples/forms/display/display-form.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 6432,
+      "sha256": "265cf17405518f04f4d1d96f91f351e921c5d5bb2f8bafaf4065041c7fdf41b6",
+      "lines": 231
+    },
+    "AI_UI/src/app/examples/forms/display/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 502,
+      "sha256": "85a3c9c07d91c0f3ebd695b341c41a64d3c8dacafdf25a2c9d372bcc5e03be79",
+      "lines": 17
+    },
+    "AI_UI/src/app/examples/forms/notifications/notifications-form.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 11856,
+      "sha256": "07abe2866854effb14c1ce1563f1f652addbe4dde7b592199f6b573869465b99",
+      "lines": 338
+    },
+    "AI_UI/src/app/examples/forms/notifications/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 513,
+      "sha256": "fa187738ea8b5f8b13bae528a82914f57da3fd3e2600d39fafcf4b3911897b8f",
+      "lines": 17
+    },
+    "AI_UI/src/app/project/[projectId]/client-page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 15369,
+      "sha256": "6bcaf23e1199fbe008dce596cd0cdf2a57ab0c7e0e8a3432428678a581e521ff",
+      "lines": 360
+    },
+    "AI_UI/src/app/project/[projectId]/loading.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 1097,
+      "sha256": "4943b16287648383fe2e7116c52c27061691c6a80d2cdb720c07e350e7ef11ec",
+      "lines": 27
+    },
+    "AI_UI/src/app/project/[projectId]/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 474,
+      "sha256": "6496948e9b93e8d9b3f45c114b1a76d34afd306ada54b7132026e7c4eb9c1a11",
+      "lines": 19
+    },
+    "AI_UI/src/app/project/[projectId]/c/[conversationId]/client-page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 4516,
+      "sha256": "32044e96af37e4dbfaace6815f7bbbfe087a893856b4e28cdece4fc02b803944",
+      "lines": 138
+    },
+    "AI_UI/src/app/project/[projectId]/c/[conversationId]/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 472,
+      "sha256": "28b4b2844741da51f0c656904ac3cf11d5f3b6771c586eb37178000e464f50c0",
+      "lines": 21
+    },
+    "AI_UI/src/app/team/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 231,
+      "sha256": "897fa06dcd0f06d27220fa563a09684bd401fb40fbaa943988a7b7094129f21c",
+      "lines": 9
+    },
+    "AI_UI/src/app/terms/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 13162,
+      "sha256": "ab598426d8c96fc455f462f6b5498d27996377937991bf946b1b1efcae428fc2",
+      "lines": 256
+    },
+    "AI_UI/src/app/test-dynamic/[id]/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 351,
+      "sha256": "a997cef76d299f1289297c365918493215db7012f7f2c1589f71e434552aecd2",
+      "lines": 14
+    },
+    "AI_UI/src/app/test-popover/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_nextjs_app",
+      "size": 1773,
+      "sha256": "fcf42d5ae7dc34e87de7504c69a92654013d1d86ddea9209630c579ea71ee274",
+      "lines": 53
+    },
+    "AI_UI/src/components/calendar-22.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 1631,
+      "sha256": "b9ef7657922772888549ee291b74de17bae0a8d7e9b9464330d9598e85a4e5b6",
+      "lines": 49
+    },
+    "AI_UI/src/components/calendar-demo.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 386,
+      "sha256": "45b6335c074dd34ed87d8f33a068a8e44b9b138bc60a38ea4dcd36ff5619fa54",
+      "lines": 19
+    },
+    "AI_UI/src/components/chat-interface.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 10664,
+      "sha256": "676ca952b0e1e9fd0237a40a390cb154ea3fd841af13528e0cef2216edcb7124",
+      "lines": 354
+    },
+    "AI_UI/src/components/client-code-editor.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 2379,
+      "sha256": "076627c7f5b6e8d2d9fd84f355e40f610558d26806b6ac0a043ad96d3bb67f0c",
+      "lines": 99
+    },
+    "AI_UI/src/components/client-compiler.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 1274,
+      "sha256": "af4df2243e0e148d51cbc811654ef4e04a4bfc3d11dcfe9088b716e338e093cc",
+      "lines": 39
+    },
+    "AI_UI/src/components/code-editor.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 4277,
+      "sha256": "ce2e00acfdee7ebe11a0b02be69ed4f9f58ae494b452c2c4d41834fe6224b0cc",
+      "lines": 147
+    },
+    "AI_UI/src/components/compiler.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 29531,
+      "sha256": "d6372dd6fb3c6d2c5294a48e8133201058212606309bea11f96d8095b87bb35c",
+      "lines": 812
+    },
+    "AI_UI/src/components/conversation-sidebar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 13407,
+      "sha256": "9c36c266dfb52f4f48478f68620b5481de7a6029ef156f01a86f956e09f63010",
+      "lines": 449
+    },
+    "AI_UI/src/components/background/background-renderer.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 1544,
+      "sha256": "2ff49817bb9498d3eb40feb3f3357e1946f7cc6126db5afe120b22d8d22730ea",
+      "lines": 52
+    },
+    "AI_UI/src/components/blocks/sidebar-wrapper.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 429,
+      "sha256": "245fc1e2befcfebad6f8c82fa351aa2ca7b3786a76cd03c3f253e351c45a0c49",
+      "lines": 13
+    },
+    "AI_UI/src/components/blocks/sidebar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 22741,
+      "sha256": "a6cfb7843257407d0c36d9b9b962532d20ff6f7769dedf5805c6e2c11add6b18",
+      "lines": 762
+    },
+    "AI_UI/src/components/dialogs/add-team-member-dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 3200,
+      "sha256": "0b7cdf090f40cd0b5533b48b021c287b7449367fa84795fe4fa746c2ffce050a",
+      "lines": 107
+    },
+    "AI_UI/src/components/layout/app-sidebar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 53036,
+      "sha256": "07aabfd5b8e52dc1f53b46ae799f23dbfd7833ac120dd82641ea3d5c17a580bd",
+      "lines": 1468
+    },
+    "AI_UI/src/components/layout/nav-documents.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 1092,
+      "sha256": "7739e205fd3a7ad1712d0db44dc89b05d14d6834bafe657cadf3c50a911ab6d8",
+      "lines": 39
+    },
+    "AI_UI/src/components/layout/nav-main.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 899,
+      "sha256": "afdb7b1e8ec1e853ea3e9ec6a2ff3f5fcd45c9253d6e2860415324d7c4a3c122",
+      "lines": 36
+    },
+    "AI_UI/src/components/layout/nav-secondary.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 1542,
+      "sha256": "2f3d38ca7868b46045ac5e5719862d1f14ec0ba8f293e5a9162a3d0c604236a7",
+      "lines": 42
+    },
+    "AI_UI/src/components/layout/nav-team.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 2772,
+      "sha256": "dc64f41fb7bb5b2639ece12e790c39794f7006ed885409a41f62abe113b14f3f",
+      "lines": 80
+    },
+    "AI_UI/src/components/layout/nav-user.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 4555,
+      "sha256": "5a605b3ca44b163d0441a9a62e74e225ff81c8f371e897a6604b195492157212",
+      "lines": 131
+    },
+    "AI_UI/src/components/layout/nav-user.tsx.bak": {
+      "type": ".bak",
+      "priorLabel": "backup_file",
+      "size": 4001,
+      "sha256": "9c63084054c19d2f767d5c1e5bd67271efc214b94e20a1bc4d315cbc5c3d2c16",
+      "lines": 119
+    },
+    "AI_UI/src/components/layout/profile-visibility-fixer.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 3498,
+      "sha256": "a481feaeb809e19ff5ff3a5cfa9567909ffdadd71b8977987bbe8bcbac5395a3",
+      "lines": 105
+    },
+    "AI_UI/src/components/liquid-glass/glass-menu.module.css": {
+      "type": ".css",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 2582,
+      "sha256": "9c9c7542577eb86b41db12379ae312f56dd8cd8ae0397a69fed0de35f1ac395a",
+      "lines": 123
+    },
+    "AI_UI/src/components/liquid-glass/glass-menu.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_ai_ui_component",
+      "size": 2086,
+      "sha256": "2d1373a80fa81ada1ccdc67d2840ca2fe55669d7d284c13a3b631dde0ff5aefb",
+      "lines": 65
+    },
+    "AI_UI/src/components/teams/add-people-dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_teams_ui",
+      "size": 4011,
+      "sha256": "1ef59d58684cc4d61f089af0d31081dff3312fccdb2fcbf7bf1616e8aedc033b",
+      "lines": 121
+    },
+    "AI_UI/src/components/teams/archived-teams-dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_teams_ui",
+      "size": 5593,
+      "sha256": "a63f1aabf320880106a3bebb238919c53db69fbc505a5e80330f9412fcb465bc",
+      "lines": 126
+    },
+    "AI_UI/src/components/teams/chat-interface.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_teams_ui",
+      "size": 32169,
+      "sha256": "e0bda9dd3f6ecd53bded84a083f9b24496aed7fd1f4ec6399be7329a4ea45a7e",
+      "lines": 824
+    },
+    "AI_UI/src/components/teams/desktop-teams-layout.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_teams_ui",
+      "size": 5619,
+      "sha256": "5c1779a964e289b293769bbbdff9c341a3275d4485bb1802b87dac4cfb3cb658",
+      "lines": 192
+    },
+    "AI_UI/src/components/teams/image-crop-dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_teams_ui",
+      "size": 8060,
+      "sha256": "e708c15d483b95a4eccc8d14b15df42a07f8302837385446ea12b7d9e043a7d7",
+      "lines": 238
+    },
+    "AI_UI/src/components/teams/team-management-dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_teams_ui",
+      "size": 20404,
+      "sha256": "5a63b0d8915bc9b18b9112e59f14271777d96ec8e5b3156b8f5567e23d46c34f",
+      "lines": 606
+    },
+    "AI_UI/src/components/teams/teams-section.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_teams_ui",
+      "size": 4762,
+      "sha256": "83a3858f0d2473e9047b5a58761334a512b9e0771555abb96050053ae5af3597",
+      "lines": 152
+    },
+    "AI_UI/src/components/teams/teams-sidebar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_teams_ui",
+      "size": 18475,
+      "sha256": "e03672f4b1c9d84ef30e3f03d5945928d7d64175592808bb5aa54475925ed674",
+      "lines": 482
+    },
+    "AI_UI/src/components/ui/ai-text-loading.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 2509,
+      "sha256": "eedd4293187445004db59c1770eaaa3ce78e641adabee816066deaba8e40d48e",
+      "lines": 74
+    },
+    "AI_UI/src/components/ui/ai-voice-input.tsx.bak": {
+      "type": ".bak",
+      "priorLabel": "backup_file",
+      "size": 3926,
+      "sha256": "e48462ebfac4161d7edb2857a0f72b3595fb6f6fb76a193ba9bcbaa6180c929b",
+      "lines": 145
+    },
+    "AI_UI/src/components/ui/alert-dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 4418,
+      "sha256": "4151a6e297410360ec42dca981c5c87942a3c4130a9f4ade440ac3c55ac71bc2",
+      "lines": 138
+    },
+    "AI_UI/src/components/ui/avatar-group.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 3780,
+      "sha256": "458d3d058e47434387494a38a50af2425c797d2825f2ebdb411121bfbfa7ba92",
+      "lines": 149
+    },
+    "AI_UI/src/components/ui/avatar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 1097,
+      "sha256": "e8672934f1c315f36cdae39380454ba8c2da62aca420dfb827d96693091419c4",
+      "lines": 53
+    },
+    "AI_UI/src/components/ui/badge.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 1128,
+      "sha256": "04d4cba5b13a85f08a66fbbf7a7f5fa577a17c0781ea21bc40dc26dfdce34652",
+      "lines": 36
+    },
+    "AI_UI/src/components/ui/button.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 2241,
+      "sha256": "55ed689817bbb4b38468867f951d666fff6fecd32be72b1631ad2323632f2193",
+      "lines": 61
+    },
+    "AI_UI/src/components/ui/calendar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 3280,
+      "sha256": "035405b813b13bd5e77ed7620929035f6982f684bd3d8e49ab8b824f6b4ba6fc",
+      "lines": 87
+    },
+    "AI_UI/src/components/ui/card.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 1989,
+      "sha256": "78cdb63dff3ec7ef074ada630ff20a5d8004768b6cbe24ed134a8bfba12bafbb",
+      "lines": 92
+    },
+    "AI_UI/src/components/ui/chat-input.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 26621,
+      "sha256": "016aee091e6da1bb2141139c209b6d6f7ed9c81677f4de8d112a0772518d8456",
+      "lines": 730
+    },
+    "AI_UI/src/components/ui/chat-message-list.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 2704,
+      "sha256": "9ec91c7ba05b952d1a3db6eca19be496aa4370c8fba2e7bc3bc5819e7960f404",
+      "lines": 103
+    },
+    "AI_UI/src/components/ui/chat-message.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 18689,
+      "sha256": "7ffb4b913a5a681df4bb85134de1d81589925105c536452e790db5c13a5dab07",
+      "lines": 578
+    },
+    "AI_UI/src/components/ui/checkbox.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 1070,
+      "sha256": "870e9819040c04fe40dd869b1076f908c63661fae5c627d657d759e4532c2334",
+      "lines": 30
+    },
+    "AI_UI/src/components/ui/code-block.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 16150,
+      "sha256": "1559fd16376c96bd3a09df8557cb5f512e5fac38fd33d4a557692aaad55ed5fc",
+      "lines": 519
+    },
+    "AI_UI/src/components/ui/command.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 4656,
+      "sha256": "8bbb8ca040ac59ef47ba6138c8a7fe280452bde1ddd0dca001ad4c061bcff671",
+      "lines": 177
+    },
+    "AI_UI/src/components/ui/dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 3848,
+      "sha256": "a05efdc836f6e5ef7fd1cbea08409c0632383560c81122ba2bdfa37e9fd9aadc",
+      "lines": 122
+    },
+    "AI_UI/src/components/ui/dropdown-menu.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 8419,
+      "sha256": "d0c816fe49c919ac6ef992a1d21a70b3e8f9658a45fa1b9812c83380a39abab4",
+      "lines": 258
+    },
+    "AI_UI/src/components/ui/enggbot-logo.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 470,
+      "sha256": "3ccdd923ee72475275d599b597833db252fe9bc558165aa658be9640e1d32a10",
+      "lines": 25
+    },
+    "AI_UI/src/components/ui/flickering-grid.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 5114,
+      "sha256": "7361c84eb34b145f2827e8b4ebcfac0f69c27b3dfda6b5366d986db12824ac13",
+      "lines": 196
+    },
+    "AI_UI/src/components/ui/form.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 3543,
+      "sha256": "3a2bc1f60caf7ce303b200e15c459fc1289c9232ba9dca94ea0c40727d574e00",
+      "lines": 154
+    },
+    "AI_UI/src/components/ui/input.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 968,
+      "sha256": "8afc33b606abf59d74e52327aaf5e2e5ae71e62ca95a2875edf35f3b28345ab2",
+      "lines": 21
+    },
+    "AI_UI/src/components/ui/label.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 611,
+      "sha256": "9ec42c8a57e82311118b794318409ee02b2cebfa49ba6cce8457cff6448cd471",
+      "lines": 24
+    },
+    "AI_UI/src/components/ui/loader.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 7976,
+      "sha256": "abb6a24735e4dbff83525c26e3e7f1497bf9416b6db918b5c2f31b35996e63eb",
+      "lines": 242
+    },
+    "AI_UI/src/components/ui/loading.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 6865,
+      "sha256": "05508cd61b28e26b480de0d8027ee59a743763b9e625411938d260c1620b1bc0",
+      "lines": 184
+    },
+    "AI_UI/src/components/ui/message.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 2027,
+      "sha256": "739e553d8a679bb8f8f7673b3f9f093c5b9b1db827b5ebde66488dc2ed7c799f",
+      "lines": 94
+    },
+    "AI_UI/src/components/ui/popover.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 1555,
+      "sha256": "dd39075f8c5f04b709e91f21207f7333e79a4ea65f4eef6d5784bd68044aa3d4",
+      "lines": 40
+    },
+    "AI_UI/src/components/ui/profile-card.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 7297,
+      "sha256": "d32a318033f3015f94e1b663f02ce1930c23747e6904fb3f6273f695117459aa",
+      "lines": 200
+    },
+    "AI_UI/src/components/ui/radio-group.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 1466,
+      "sha256": "b12ca5cef859dd75b274337234bae66e413b0f97845243254a1dedcb2d7a7237",
+      "lines": 45
+    },
+    "AI_UI/src/components/ui/scroll-area.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 1633,
+      "sha256": "1cdc9f73d0cdf8974051a66cb7179405e02b7ba66546c0c525f0a4d554d930fc",
+      "lines": 46
+    },
+    "AI_UI/src/components/ui/scroll-progress.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 995,
+      "sha256": "d1ea37a10afa05dc2832e4e655e8f4b8af40f70cca35864d3ac166eb2aeb7f14",
+      "lines": 49
+    },
+    "AI_UI/src/components/ui/select.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 6253,
+      "sha256": "8795c9fac7c48d565ff6c47cbf4cca8bfefe25d8cb3d7e7aeba36855739a76ab",
+      "lines": 185
+    },
+    "AI_UI/src/components/ui/separator.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 699,
+      "sha256": "e9dddbd8dbbc0eccd683306481b0f0bbc8e2b60ea97817416ebb9fe7fbbbdca8",
+      "lines": 28
+    },
+    "AI_UI/src/components/ui/sheet.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 4285,
+      "sha256": "681f9c38ae04ca8ecd2efd795befba5479d9e631878ca8124d2b34528a5108d8",
+      "lines": 140
+    },
+    "AI_UI/src/components/ui/skeleton.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 287,
+      "sha256": "f344d86dcdc600b892bc3aaffa444f1e6a7f58bd1e16f824489d7cc7f04d8013",
+      "lines": 15
+    },
+    "AI_UI/src/components/ui/slider.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 2001,
+      "sha256": "55140ef92c201c82d530dede076603611fbfb2cdc899e4d8459b58f6cbb2b235",
+      "lines": 63
+    },
+    "AI_UI/src/components/ui/switch.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 1049,
+      "sha256": "1f2cf4cfebce03894545adca46b82a7ca3f75b826e480e0e10d64d15aede9de7",
+      "lines": 26
+    },
+    "AI_UI/src/components/ui/tabs.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 1883,
+      "sha256": "7862cdf38453d4a5bf692386b9444c7295a29597709c752b98125861d183f7e3",
+      "lines": 53
+    },
+    "AI_UI/src/components/ui/text-generate-effect.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 4381,
+      "sha256": "5d84caaae1c2c64f7bfe9eaa083604ce6b99895f805d93f7b03247e4b7ffead2",
+      "lines": 198
+    },
+    "AI_UI/src/components/ui/textarea.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 546,
+      "sha256": "1df93dc92503169d4f5deafe8d843779dc14136cba04d142043084ae430b4e10",
+      "lines": 17
+    },
+    "AI_UI/src/components/ui/theme-switch.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 4206,
+      "sha256": "debaf98eca98d8847b1ceab9287b0b3aa8e099d88bf574916ce5600edf1b8112",
+      "lines": 136
+    },
+    "AI_UI/src/components/ui/theme-toggle.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 1277,
+      "sha256": "bdfa800f52bbe92d8fa9fa4ca64fc1fbc8c412de3994f37868c51e0c451d913e",
+      "lines": 40
+    },
+    "AI_UI/src/components/ui/toast.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 4832,
+      "sha256": "3a1c1fb2a277c079acb4cbf6f37c03acad1df39c76c456354b755fd21cddbb1d",
+      "lines": 129
+    },
+    "AI_UI/src/components/ui/toaster.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 589,
+      "sha256": "a516de4d5c971371ce4fd75671e9d78cf28e956b9e49501dfa81ae8f70e965c5",
+      "lines": 26
+    },
+    "AI_UI/src/components/ui/tooltip.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 1501,
+      "sha256": "681b6fd6411d78b616a58310e22c1f54f6d9a36dc41280513afe909f7166dd7b",
+      "lines": 39
+    },
+    "AI_UI/src/components/ui/voice-input-modal.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_ai_ui",
+      "size": 2495,
+      "sha256": "785eb3598569912e1582977cf0aa3118906812bfae2ef367c312fdf1545621c4",
+      "lines": 80
+    },
+    "AI_UI/src/context/avatar-context.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_context",
+      "size": 4810,
+      "sha256": "3146692d228be155d6218f784453cf96ea164df9e34cb8a6beefa069020a5b3f",
+      "lines": 146
+    },
+    "AI_UI/src/context/background-context.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_context",
+      "size": 4923,
+      "sha256": "810029956fc326e6e36c950ab21cbb3e70c34a2ab96fd4f39d9b1152ab533623",
+      "lines": 178
+    },
+    "AI_UI/src/context/chat-context.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_context",
+      "size": 26965,
+      "sha256": "d07058f9b68d47fbfc14efc546c7e4e48bb5f46dfc17eafcd1fcf6ade0caf1e5",
+      "lines": 1009
+    },
+    "AI_UI/src/context/font-context.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_context",
+      "size": 5266,
+      "sha256": "335804d63645abbad4f7f41bb2083de3c159279d42b27b5a4cd5f1324728361b",
+      "lines": 169
+    },
+    "AI_UI/src/context/language-context.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_context",
+      "size": 2158,
+      "sha256": "21f072fb4e5d3adf63dc1a21ccf255a676a93b223650c0d9a9e9b95c120a2c42",
+      "lines": 75
+    },
+    "AI_UI/src/fonts/Geist-Variable.woff2": {
+      "type": ".woff2",
+      "priorLabel": "binary_asset",
+      "size": 58512,
+      "sha256": "46525b05bbf4527d263f8624ca7024c7d0dce3c64430267d30c31c6dd3821e4d"
+    },
+    "AI_UI/src/fonts/GeistMono-Variable.woff2": {
+      "type": ".woff2",
+      "priorLabel": "binary_asset",
+      "size": 58092,
+      "sha256": "3ef2c50dc1042ebfa89ca66bb6901e9dde5737970547c21b4de7a44dfb2ab948"
+    },
+    "AI_UI/src/hooks/use-auto-scroll.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_supporting_ai_ui",
+      "size": 3517,
+      "sha256": "417a86d52d147afad7e5298e493b4cb303903a584a3da08ea1f272b076ca7b19",
+      "lines": 134
+    },
+    "AI_UI/src/hooks/use-mobile.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_supporting_ai_ui",
+      "size": 565,
+      "sha256": "ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+      "lines": 19
+    },
+    "AI_UI/src/hooks/use-toast.ts": {
+      "type": ".ts",
+      "priorLabel": "active_supporting_ai_ui",
+      "size": 3799,
+      "sha256": "4e5108efbb38f72cb63e76494cbdc9a41078ff05b3b708b1ec1f74fdb3d416a2",
+      "lines": 194
+    },
+    "AI_UI/src/lib/auth-helpers.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 6636,
+      "sha256": "94207d75af22b3847033a812325b0f5a70485a4fa909c25af65767a949aa8a31",
+      "lines": 212
+    },
+    "AI_UI/src/lib/bundler.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 5441,
+      "sha256": "2b51f3ad1613d3557a4550efdde40a2a7cd3bbd14c312ee4f3bbd9d086a5eb37",
+      "lines": 206
+    },
+    "AI_UI/src/lib/image-utils.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 1292,
+      "sha256": "83e3b3b8074704faa05a8b4235b8015e679e784b73c15edf2be43d329910a364",
+      "lines": 39
+    },
+    "AI_UI/src/lib/judge0.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 6920,
+      "sha256": "8e914a60089dc27778f8023acf1e96b99ef5df2626ba71d37c0b02651a84c88d",
+      "lines": 274
+    },
+    "AI_UI/src/lib/password-reset-token.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 2524,
+      "sha256": "0464f895ce129a03525f6528879a8d1241bfffcf529c0b63f28c92bd1306d294",
+      "lines": 82
+    },
+    "AI_UI/src/lib/storage.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 41639,
+      "sha256": "b6ec8a1092542cd59c81164cd16f47cd9a6f9500dd89b1b09cd79a7d7d2262f1",
+      "lines": 1424
+    },
+    "AI_UI/src/lib/supabase-admin.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 1296,
+      "sha256": "bddbe2b425683caebe193369552d011a2ad1a9faeb11687bfbe7e864302d5199",
+      "lines": 53
+    },
+    "AI_UI/src/lib/supabase-client.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 619,
+      "sha256": "1299887a50afb05a84f289a68fa2ff5df6f5645914521189538fd453512c9fdf",
+      "lines": 19
+    },
+    "AI_UI/src/lib/supabase.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 935,
+      "sha256": "6ea9bb69516ab375f49f9f43674c7eefb64e089adb7c13532c004a20bb311e6d",
+      "lines": 39
+    },
+    "AI_UI/src/lib/teams-api.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 4901,
+      "sha256": "6662eaa26a050b0b2f950e93fbac78fb2912f50f0cd05c370f6d3cd57cef02f7",
+      "lines": 147
+    },
+    "AI_UI/src/lib/theme-animations.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 2774,
+      "sha256": "f44b48a698678090592a34c0ea31f6f2a106679df06e88671700fd14e0ef4773",
+      "lines": 108
+    },
+    "AI_UI/src/lib/tinyasr.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 22535,
+      "sha256": "3961f3c1f4f44c4ec081730299829239f6f61eb0d441e2fc086b7e96d174b3e9",
+      "lines": 677
+    },
+    "AI_UI/src/lib/translations.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 6045,
+      "sha256": "eb737547b47bcbccee4a65d8635cb21000dda6763a9ee0c8c2389182fddb0bf7",
+      "lines": 139
+    },
+    "AI_UI/src/lib/user.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 822,
+      "sha256": "4f25307315e469e818df35b91ac7c48ce884f0d0cb6cab3ded9b5eef3f273389",
+      "lines": 28
+    },
+    "AI_UI/src/lib/utils.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 1195,
+      "sha256": "fb6dedda52412ade394af2e4aa54271a12d867244b54ee5fa362ee3f173d43b6",
+      "lines": 54
+    },
+    "AI_UI/src/lib/wandbox.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 5288,
+      "sha256": "56fdd3e4299a3094d6180521791700dbe0d7c1b032067f874db6a460807f335c",
+      "lines": 185
+    },
+    "AI_UI/src/lib/web-search.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 1201,
+      "sha256": "0be020ce5ab3272eb39048ccf704f16d664db6d5c583d04a11599ff4bccda7a3",
+      "lines": 46
+    },
+    "AI_UI/src/lib/whisper-preloader.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_lib",
+      "size": 2995,
+      "sha256": "c029e702af629f929930065cee5283285dc7df7fcdba553a8ec1e5dc57dc134a",
+      "lines": 119
+    },
+    "AI_UI/src/lib/ai/openrouter-client.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_ai_lib",
+      "size": 14280,
+      "sha256": "1b9eed6cd1d6033a301a52c083f81532067d7a5df0fbbc3e453b544de6d2bb5c",
+      "lines": 368
+    },
+    "AI_UI/src/lib/ai/predefined-answers.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_ai_lib",
+      "size": 10325,
+      "sha256": "97682ba0e80ffaf79d457fe20b1bed172cb78a10e27ca991f165452870625ada",
+      "lines": 520
+    },
+    "AI_UI/src/lib/ai/preload-client.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_ai_lib",
+      "size": 1813,
+      "sha256": "b75a6aa67aab030156d601589c5736e5ed551ebd5ba3061531da0103e8ac54f8",
+      "lines": 83
+    },
+    "AI_UI/src/lib/ai/response-middleware.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_ai_lib",
+      "size": 9192,
+      "sha256": "43a9677e46fa68319d9cde81b134464aff8ed228563c28414bf0800ac18599fe",
+      "lines": 230
+    },
+    "AI_UI/src/lib/executors/cExecutor.js": {
+      "type": ".js",
+      "priorLabel": "active_core_lib",
+      "size": 5987,
+      "sha256": "8857b7d0b87bef2e5881dd0a3495606ab98890a8cde4fb98e0ff4efcf04cb484",
+      "lines": 229
+    },
+    "AI_UI/src/lib/executors/javaExecutor.js": {
+      "type": ".js",
+      "priorLabel": "active_core_lib",
+      "size": 13541,
+      "sha256": "af63ceab61166b7d0502148467f2bf40383f070cf3c1a76caa248f1ed27ce0a5",
+      "lines": 450
+    },
+    "AI_UI/src/lib/executors/javascriptExecutor.js": {
+      "type": ".js",
+      "priorLabel": "active_core_lib",
+      "size": 6048,
+      "sha256": "2349a3c41d37a3481f47f63934161a3752fbd34186849caed59857ff9ff71ed0",
+      "lines": 232
+    },
+    "AI_UI/src/lib/executors/pythonExecutor.js": {
+      "type": ".js",
+      "priorLabel": "active_core_lib",
+      "size": 11773,
+      "sha256": "43f3027acc0f9606ebd02bc981409e65c24dd7e4c7d199f69d05c989413b9351",
+      "lines": 394
+    },
+    "AI_UI/src/lib/executors/rustExecutor.js": {
+      "type": ".js",
+      "priorLabel": "active_core_lib",
+      "size": 832,
+      "sha256": "5ed00a2aeb338c98c84aff18c30c4a1b25192a381f609a860ff3f07fda0ff801",
+      "lines": 39
+    },
+    "AI_UI/src/lib/prompts/engineering-prompt.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_ai_lib",
+      "size": 2855,
+      "sha256": "6cedf798f8862e2540eace414f9961afc876d763cdda358015476d3a8e80a648",
+      "lines": 52
+    },
+    "AI_UI/src/pages/_document.js": {
+      "type": ".js",
+      "priorLabel": "active_supporting_ai_ui",
+      "size": 859,
+      "sha256": "f2f1f3c1d02f61e73b194381cf3d8dcec3643dcee89ca6bbf986b6f908de03f3",
+      "lines": 33
+    },
+    "AI_UI/src/providers/theme-provider.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_supporting_ai_ui",
+      "size": 481,
+      "sha256": "165b0619b6b75637c434912f6aebfa34f5b2fcdf1b93744e7876cc96d8c7bb4f",
+      "lines": 21
+    },
+    "AI_UI/src/registry/new-york/hooks/use-toast.ts": {
+      "type": ".ts",
+      "priorLabel": "active_supporting_ai_ui",
+      "size": 3645,
+      "sha256": "98423c7f5adcc9046a3bf261880f20eeae0ee8c12a97b05b83de1571077840a0",
+      "lines": 188
+    },
+    "AI_UI/src/styles/chatgpt-theme.css": {
+      "type": ".css",
+      "priorLabel": "active_supporting_ai_ui",
+      "size": 16123,
+      "sha256": "8c90c91729dcfb921824ac623c1b7800d74bcf0bf8d67b4ef1b1fe03c9dc09d3",
+      "lines": 914
+    },
+    "AI_UI/src/types/blob-stream.d.ts": {
+      "type": ".ts",
+      "priorLabel": "active_supporting_ai_ui",
+      "size": 30,
+      "sha256": "124afe92303c73f3c652956db16de165e65b5d094d1e4fdf114624fc3ee88a39",
+      "lines": 1
+    },
+    "AI_UI/src/types/pdf-parse.d.ts": {
+      "type": ".ts",
+      "priorLabel": "active_supporting_ai_ui",
+      "size": 346,
+      "sha256": "8f316cb752f2b6282f721c85c8ec6ff7022e51d574994a78e8ccde300d250a8c",
+      "lines": 16
+    },
+    "AI_UI/src/types/react-plotly.d.ts": {
+      "type": ".ts",
+      "priorLabel": "active_supporting_ai_ui",
+      "size": 743,
+      "sha256": "f8c763dca694e0e38c1e0d3156e9a1c873233d1472fb14336f64275400b6ed2b",
+      "lines": 22
+    },
+    "AI_UI/src/types/tesseract.d.ts": {
+      "type": ".ts",
+      "priorLabel": "active_supporting_ai_ui",
+      "size": 36,
+      "sha256": "5b5136c4356bf57f7263377224a58e70130fab46f0f45aa0a5dc3cfeb5e7e002",
+      "lines": 1
+    },
+    "AI_UI/supabase/conversations_schema.sql": {
+      "type": ".sql",
+      "priorLabel": "database_schema",
+      "size": 3442,
+      "sha256": "16333e5072af9eb3364e17a9d1b5ba8542bb9a14a43f5d16a2c7c5d65b774b0b",
+      "lines": 76
+    },
+    "AI_UI/supabase/email_auth_migration.sql": {
+      "type": ".sql",
+      "priorLabel": "database_schema",
+      "size": 537,
+      "sha256": "df2e51c3dd8eb2d2bc478ac185d708f05492c97265f74ffafb4e3c2d720eae15",
+      "lines": 16
+    },
+    "AI_UI/supabase/projects_schema.sql": {
+      "type": ".sql",
+      "priorLabel": "database_schema",
+      "size": 3893,
+      "sha256": "1d5ae7904e099a06f89d7459aaf56bb129fe7ab937f871dacd61fa66730a426d",
+      "lines": 105
+    },
+    "AI_UI/supabase/teams_schema.sql": {
+      "type": ".sql",
+      "priorLabel": "database_schema",
+      "size": 6915,
+      "sha256": "64234788e229358efcabc07864d0c6d0eb72e9b204c47a5a83c6fa8646e50107",
+      "lines": 182
+    },
+    "AI_UI/supabase/user_settings_schema.sql": {
+      "type": ".sql",
+      "priorLabel": "database_schema",
+      "size": 1652,
+      "sha256": "3e7d86683c385027fc29feabd9f0533401a237478798c96437f8ad7a03558ba4",
+      "lines": 48
+    },
+    "AI_UI/supabase/migrations/20240101000000_create_profiles.sql": {
+      "type": ".sql",
+      "priorLabel": "database_schema",
+      "size": 1381,
+      "sha256": "854722d559d22f182ff104b8e0d96368bf394291da062877d1c78e0210698fb5",
+      "lines": 42
+    },
+    "AI_UI/supabase/migrations/20260725000000_add_conversation_pinning.sql": {
+      "type": ".sql",
+      "priorLabel": "database_schema",
+      "size": 312,
+      "sha256": "b39aa624de4787afdda8d9debe4f2e5828814b06fadb7f5d8694ed4d22bc568c",
+      "lines": 6
+    },
+    "AI_UI/whatsapp-teams/.gitignore": {
+      "type": ".gitignore",
+      "priorLabel": "unused_subapp",
+      "size": 313,
+      "sha256": "b2cc815c63108dd2667ca97838e46b138886ddaa8564b3a143c7e60f48d8580a",
+      "lines": 27
+    },
+    "AI_UI/whatsapp-teams/ENV_EXAMPLE.txt": {
+      "type": ".txt",
+      "priorLabel": "unused_subapp",
+      "size": 170,
+      "private": true,
+      "mtime": 1765731033846414322
+    },
+    "AI_UI/whatsapp-teams/components.json": {
+      "type": ".json",
+      "priorLabel": "unused_subapp",
+      "size": 426,
+      "sha256": "14fa3cd5351177123b96afcb9b74fb38df977cc8bbf1defccfefaa4b69af3002",
+      "lines": 21
+    },
+    "AI_UI/whatsapp-teams/next-env.d.ts": {
+      "type": ".ts",
+      "priorLabel": "unused_subapp",
+      "size": 9,
+      "sha256": "3772e25a7793b7f373ed90d594577355de5c0a7e02a908afed3140e8683f58b7",
+      "lines": 5
+    },
+    "AI_UI/whatsapp-teams/next.config.mjs": {
+      "type": ".mjs",
+      "priorLabel": "unused_subapp",
+      "size": 228,
+      "sha256": "4e84b5540695dca759bf2c478d2066794e4db470e8f104a00c92c4ceacf7e346",
+      "lines": 14
+    },
+    "AI_UI/whatsapp-teams/package-lock.json": {
+      "type": ".json",
+      "priorLabel": "generated_artifact",
+      "size": 145012,
+      "sha256": "67d027fee6908ca132702c6ab6baae7094befdb2aca1370d70801b46d6e8fb34",
+      "lines": 4021
+    },
+    "AI_UI/whatsapp-teams/package.json": {
+      "type": ".json",
+      "priorLabel": "unused_subapp",
+      "size": 2253,
+      "sha256": "8fd5e131524a634288c0dc640f7c8c3c70927e64232addce8f701200a11991d0",
+      "lines": 73
+    },
+    "AI_UI/whatsapp-teams/pnpm-lock.yaml": {
+      "type": ".yaml",
+      "priorLabel": "unused_subapp",
+      "size": 92,
+      "sha256": "82ec0ef5f42a03e9ec68bb84a85223e87c046ffc3efb38ff34a96228e02f5199",
+      "lines": 5
+    },
+    "AI_UI/whatsapp-teams/postcss.config.mjs": {
+      "type": ".mjs",
+      "priorLabel": "unused_subapp",
+      "size": 144,
+      "sha256": "54b5708e687b8c9ecc8dbeebf29801dbec1213f890c5e018d7ca9c1541a6f7e3",
+      "lines": 8
+    },
+    "AI_UI/whatsapp-teams/tsconfig.json": {
+      "type": ".json",
+      "priorLabel": "unused_subapp",
+      "size": 595,
+      "sha256": "50522e3b10d408c6ee79fe48de9918459ac5a9693dab2b97ee88e37cb070bb63",
+      "lines": 27
+    },
+    "AI_UI/whatsapp-teams/tsconfig.tsbuildinfo": {
+      "type": ".tsbuildinfo",
+      "priorLabel": "generated_artifact",
+      "size": 251022,
+      "sha256": "11fdf1eaf6a03aa1a5ae4bb885e0680c918f04de2b446c57463d34c9595d35d6",
+      "lines": 1
+    },
+    "AI_UI/whatsapp-teams/app/globals.css": {
+      "type": ".css",
+      "priorLabel": "unused_subapp",
+      "size": 4343,
+      "sha256": "9dff5965491ba32500f3e760d41b211c11681049a73b0de24956931c22503d63",
+      "lines": 127
+    },
+    "AI_UI/whatsapp-teams/app/layout.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1122,
+      "sha256": "f41aad6f4d79d1322e58f5e392bace26f72f74f272af4a927aa5ec31b001296b",
+      "lines": 41
+    },
+    "AI_UI/whatsapp-teams/app/page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 195,
+      "sha256": "e58a9945b610ec9d067f22d16b789481eb587e2ea6fc0d6b50d79f8d4a71c7a6",
+      "lines": 9
+    },
+    "AI_UI/whatsapp-teams/app/api/transcribe/route.ts": {
+      "type": ".ts",
+      "priorLabel": "unused_subapp",
+      "size": 3221,
+      "sha256": "835146c44c0c54661640f13efa14cbea0d70e5157597d9e1f9a0e2c3664135b8",
+      "lines": 101
+    },
+    "AI_UI/whatsapp-teams/components/add-people-dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 9404,
+      "sha256": "35d68a6c1b8723d08641c82a2f42e717b9cd8df261c7f9ea7cfb2ee05a0ff001",
+      "lines": 237
+    },
+    "AI_UI/whatsapp-teams/components/chat-interface.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 13933,
+      "sha256": "63d3763b15ab4a227e0982d7197b2eb93ab77ec60b32423bc72ddc664c78d5f4",
+      "lines": 399
+    },
+    "AI_UI/whatsapp-teams/components/desktop-teams-layout.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 2635,
+      "sha256": "b698efe4491b15a43928f20033c322c30a4cfbbfbcd096e3722cb14e76cee538",
+      "lines": 100
+    },
+    "AI_UI/whatsapp-teams/components/image-crop-dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 8056,
+      "sha256": "7a35fc5d8e2292207bbc8cc17a1ad7f5bba5123fb5674aa64f5ec3a83f176bea",
+      "lines": 236
+    },
+    "AI_UI/whatsapp-teams/components/team-management-dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 13939,
+      "sha256": "4e26f481244b5622ec6b9a8a233e4592803423188a8244a5206357a701db15e8",
+      "lines": 396
+    },
+    "AI_UI/whatsapp-teams/components/teams-flicker-background.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 463,
+      "sha256": "ade8ecdfa0a9eae85381a15fa682cf7e66553c95363d84355d0c543bb8856a36",
+      "lines": 23
+    },
+    "AI_UI/whatsapp-teams/components/teams-section.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 3396,
+      "sha256": "34b53784da69a6b845ae57b8d1bf98ddabac64f5a1899f3620b99c82cd1a982b",
+      "lines": 117
+    },
+    "AI_UI/whatsapp-teams/components/teams-sidebar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 4805,
+      "sha256": "459a49a76c1faf72740e71c102d8a8e204d4890184f105590d29db9f4103beac",
+      "lines": 134
+    },
+    "AI_UI/whatsapp-teams/components/theme-provider.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 292,
+      "sha256": "7c1edcfa7a0614bfc279aeb8ce3e60e0642b1c24a6ff3d4d03d3e256efc95b20",
+      "lines": 11
+    },
+    "AI_UI/whatsapp-teams/components/ui/accordion.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 2053,
+      "sha256": "7251e973cc6896411e3348c1e9cd10bb359934b0e766055c9a3439b07b775edc",
+      "lines": 66
+    },
+    "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 3884,
+      "sha256": "9c19abae489efac4730696a7a881cd5a518611659f6de3a37ee3fbc99a18ebc8",
+      "lines": 157
+    },
+    "AI_UI/whatsapp-teams/components/ui/alert.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1614,
+      "sha256": "49d8311589b810b106aada8ef7b13f70b2b1f68cfce4e1458b7f31a191f420e9",
+      "lines": 66
+    },
+    "AI_UI/whatsapp-teams/components/ui/aspect-ratio.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 280,
+      "sha256": "6a75117416aa89200cf31e8d61643b428e812f479caea857c80004b26d893e79",
+      "lines": 11
+    },
+    "AI_UI/whatsapp-teams/components/ui/avatar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1097,
+      "sha256": "e8672934f1c315f36cdae39380454ba8c2da62aca420dfb827d96693091419c4",
+      "lines": 53
+    },
+    "AI_UI/whatsapp-teams/components/ui/badge.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1631,
+      "sha256": "f41c11fc13e9a1f1b849349cb51b137ddd27de0a17c5339675c789d58f556cc4",
+      "lines": 46
+    },
+    "AI_UI/whatsapp-teams/components/ui/breadcrumb.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 2357,
+      "sha256": "22f3f4c13ed1085c4131379bfccc6fb173a474f861636bc2736506820153aa08",
+      "lines": 109
+    },
+    "AI_UI/whatsapp-teams/components/ui/button.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 2123,
+      "sha256": "82403231e33fd3d45b111e5e819df194cdfa7cef9a726770185724a60bd20932",
+      "lines": 59
+    },
+    "AI_UI/whatsapp-teams/components/ui/calendar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 7660,
+      "sha256": "fe832b1ba33bd42a41cd2b66c7e156f5f421af87f8ceb799eea5db48bab6d294",
+      "lines": 213
+    },
+    "AI_UI/whatsapp-teams/components/ui/card.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1989,
+      "sha256": "78cdb63dff3ec7ef074ada630ff20a5d8004768b6cbe24ed134a8bfba12bafbb",
+      "lines": 92
+    },
+    "AI_UI/whatsapp-teams/components/ui/carousel.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 5556,
+      "sha256": "b7ea0dda3903d972c186f739e23da61f547bc83b5a0bf13b16856577846d5fc3",
+      "lines": 241
+    },
+    "AI_UI/whatsapp-teams/components/ui/chart.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 9696,
+      "sha256": "ba07857504cd205f8a4777894b203677e220336278808e76757b6b46777e3cdd",
+      "lines": 353
+    },
+    "AI_UI/whatsapp-teams/components/ui/checkbox.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1226,
+      "sha256": "4c395ef15549e46068eb3b32a2a10fb5bfdb01f6834a3c0231a218a529015c83",
+      "lines": 32
+    },
+    "AI_UI/whatsapp-teams/components/ui/collapsible.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 800,
+      "sha256": "c2c74dc3e99482d00a57de673b56920860c2ff4b330373d783843f505dc11dae",
+      "lines": 33
+    },
+    "AI_UI/whatsapp-teams/components/ui/command.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 4818,
+      "sha256": "4fb4f8f95dfbe884ae598661b80e541d62eacdfe2101beab58819ab58b96c2ea",
+      "lines": 184
+    },
+    "AI_UI/whatsapp-teams/components/ui/context-menu.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 8222,
+      "sha256": "6573f8ed4232ae9801a3098a5cd4549b43a1e0ac1fd2c495e552a862d81fba22",
+      "lines": 252
+    },
+    "AI_UI/whatsapp-teams/components/ui/dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 4002,
+      "sha256": "c36959cace8ee01d7702e386cf2061c4f2a9533684b6c03b2d33d1a3b8f4bb97",
+      "lines": 143
+    },
+    "AI_UI/whatsapp-teams/components/ui/drawer.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 4275,
+      "sha256": "3502f03626b4fa0240e9fdd3be38707763bcdd2197c8145fb1c28fc77b0caf7d",
+      "lines": 135
+    },
+    "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 8284,
+      "sha256": "9b346378821ba06f9501e4571fd7678cd8819d6833f833daff72bec699565c06",
+      "lines": 257
+    },
+    "AI_UI/whatsapp-teams/components/ui/form.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 3759,
+      "sha256": "b41b4b10f5e11b2acc1accb7b027eba0581b5cdd549d3ccef92e30d1f4efcf54",
+      "lines": 167
+    },
+    "AI_UI/whatsapp-teams/components/ui/hover-card.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1532,
+      "sha256": "031f6a309d87c8e42a2282fccc277dde75e373de8c93dad881582c9dc13e05d0",
+      "lines": 44
+    },
+    "AI_UI/whatsapp-teams/components/ui/input-otp.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 2254,
+      "sha256": "35d561c352fde4e34fc3481839649728300c01cfadac62aa84c375d6d812f4de",
+      "lines": 77
+    },
+    "AI_UI/whatsapp-teams/components/ui/input.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 967,
+      "sha256": "6628e8fde207857b9ba08910d386eeea8213d7d745b4e0ae8b95332b52730db9",
+      "lines": 21
+    },
+    "AI_UI/whatsapp-teams/components/ui/label.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 611,
+      "sha256": "9ec42c8a57e82311118b794318409ee02b2cebfa49ba6cce8457cff6448cd471",
+      "lines": 24
+    },
+    "AI_UI/whatsapp-teams/components/ui/menubar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 8394,
+      "sha256": "d3c5b6060323b78aef1b32650e22d3d951d1b125404f76ffb967ed80446a3ddd",
+      "lines": 276
+    },
+    "AI_UI/whatsapp-teams/components/ui/navigation-menu.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 6664,
+      "sha256": "d71f57fe0f365541fbf5d00196b0b78a461d8c4f38d35293e5754680d93b9245",
+      "lines": 168
+    },
+    "AI_UI/whatsapp-teams/components/ui/pagination.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 2712,
+      "sha256": "53ffa0474d07dbfe1fb67f043a0ad7e7d24feecf950e65da8b929a90179c6ad4",
+      "lines": 127
+    },
+    "AI_UI/whatsapp-teams/components/ui/popover.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1635,
+      "sha256": "29a217781737bbf5c430859b3de46097a44ada81c4143c2d05543d2167de0ee1",
+      "lines": 48
+    },
+    "AI_UI/whatsapp-teams/components/ui/progress.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 740,
+      "sha256": "e7a89220fb49e18d6613956781cfd5eb38d5da36379e93f5fc90ccec127dc871",
+      "lines": 31
+    },
+    "AI_UI/whatsapp-teams/components/ui/radio-group.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1466,
+      "sha256": "b12ca5cef859dd75b274337234bae66e413b0f97845243254a1dedcb2d7a7237",
+      "lines": 45
+    },
+    "AI_UI/whatsapp-teams/components/ui/resizable.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 2028,
+      "sha256": "41043c0f3dec3a41e163fcfbba4ed8138eeafcedd1aa40c007c3e195f34d37df",
+      "lines": 56
+    },
+    "AI_UI/whatsapp-teams/components/ui/scroll-area.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1645,
+      "sha256": "1c5d0b242d0513848f4bfa9b57ba7f438d9b1120617029941bfaa137196ecead",
+      "lines": 58
+    },
+    "AI_UI/whatsapp-teams/components/ui/select.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 6253,
+      "sha256": "8795c9fac7c48d565ff6c47cbf4cca8bfefe25d8cb3d7e7aeba36855739a76ab",
+      "lines": 185
+    },
+    "AI_UI/whatsapp-teams/components/ui/separator.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 699,
+      "sha256": "e9dddbd8dbbc0eccd683306481b0f0bbc8e2b60ea97817416ebb9fe7fbbbdca8",
+      "lines": 28
+    },
+    "AI_UI/whatsapp-teams/components/ui/sheet.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 4110,
+      "sha256": "aef04f41eed495e118681b5cde018519d6fff0839ee02c5749da3f17d870143c",
+      "lines": 139
+    },
+    "AI_UI/whatsapp-teams/components/ui/sidebar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 21014,
+      "sha256": "965deafa991b30a81b3fef4e9d483c6ea7fb6ecd2ce05bd15509bd3542b16fa8",
+      "lines": 726
+    },
+    "AI_UI/whatsapp-teams/components/ui/skeleton.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 276,
+      "sha256": "f2aea81d8baf2b621945382aabac150e3db40f20d19ac1abea7aff805f1dc33c",
+      "lines": 13
+    },
+    "AI_UI/whatsapp-teams/components/ui/slider.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 2001,
+      "sha256": "55140ef92c201c82d530dede076603611fbfb2cdc899e4d8459b58f6cbb2b235",
+      "lines": 63
+    },
+    "AI_UI/whatsapp-teams/components/ui/sonner.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 564,
+      "sha256": "958d33cd8a85293728acad21c1f3881da56b805bc11a3ec862d6aa355c152d90",
+      "lines": 25
+    },
+    "AI_UI/whatsapp-teams/components/ui/switch.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1177,
+      "sha256": "17f2390d98e8ce4d9e90155eac1918266914d6a9ada7c276b5d1c917cef0e969",
+      "lines": 31
+    },
+    "AI_UI/whatsapp-teams/components/ui/table.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 2448,
+      "sha256": "7b8c7a952cf49e78aafe5f628c3bd90f7e01bd5602eb5d3650bef5727a8186d7",
+      "lines": 116
+    },
+    "AI_UI/whatsapp-teams/components/ui/tabs.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1969,
+      "sha256": "e8469e599381cf021ce751c27cca3d8cb06440a45665ca9c2ef2efb0acef1fd9",
+      "lines": 66
+    },
+    "AI_UI/whatsapp-teams/components/ui/textarea.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 759,
+      "sha256": "de4e9fb0fd8e8ed10ea2e475ffe202a922ffe77e3f3edb2c517b0781447ad1b4",
+      "lines": 18
+    },
+    "AI_UI/whatsapp-teams/components/ui/toast.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 4859,
+      "sha256": "45f9af4bf527ecf86501fedcf1559b8338f9ad923e7ec817ba590a006a4a610d",
+      "lines": 129
+    },
+    "AI_UI/whatsapp-teams/components/ui/toaster.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 786,
+      "sha256": "05e5b3eb44dce90b44e42ca3b4bdc582c5f4bf1652e38237ff7276aa6bd66d8f",
+      "lines": 35
+    },
+    "AI_UI/whatsapp-teams/components/ui/toggle-group.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1925,
+      "sha256": "09eebce0dcbac76f860d4b6df5261c4f385f5ba233f88a0cd8dde91b1772abeb",
+      "lines": 73
+    },
+    "AI_UI/whatsapp-teams/components/ui/toggle.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1570,
+      "sha256": "b201563ea8cdef3680a3d9bf272cfc5918a5ab6e1079d7ff8d6273df7fce2849",
+      "lines": 47
+    },
+    "AI_UI/whatsapp-teams/components/ui/tooltip.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 1891,
+      "sha256": "8d8a3645f547334b759341daf94a20b12a8ba17e8de4ad6e4e1c64b38842c1e3",
+      "lines": 61
+    },
+    "AI_UI/whatsapp-teams/components/ui/use-mobile.tsx": {
+      "type": ".tsx",
+      "priorLabel": "unused_subapp",
+      "size": 565,
+      "sha256": "ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+      "lines": 19
+    },
+    "AI_UI/whatsapp-teams/components/ui/use-toast.ts": {
+      "type": ".ts",
+      "priorLabel": "unused_subapp",
+      "size": 3799,
+      "sha256": "4e5108efbb38f72cb63e76494cbdc9a41078ff05b3b708b1ec1f74fdb3d416a2",
+      "lines": 194
+    },
+    "AI_UI/whatsapp-teams/hooks/use-mobile.ts": {
+      "type": ".ts",
+      "priorLabel": "unused_subapp",
+      "size": 565,
+      "sha256": "ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+      "lines": 19
+    },
+    "AI_UI/whatsapp-teams/hooks/use-toast.ts": {
+      "type": ".ts",
+      "priorLabel": "unused_subapp",
+      "size": 3754,
+      "sha256": "8c26ce8c2aea9ffffd2df6255447de16f6371a7591b88b0cb79225b383872623",
+      "lines": 194
+    },
+    "AI_UI/whatsapp-teams/lib/utils.ts": {
+      "type": ".ts",
+      "priorLabel": "unused_subapp",
+      "size": 166,
+      "sha256": "7c8c3dfc0cdd370d44932828eb067ef771c8fe7996693221d5d4b90af6d54f2d",
+      "lines": 6
+    },
+    "AI_UI/whatsapp-teams/public/placeholder-logo.png": {
+      "type": ".png",
+      "priorLabel": "unused_subapp",
+      "size": 568,
+      "sha256": "d7c39d978af643ba9525de6fb8171e0f834882db4110c82ecad0df3f4f69551a"
+    },
+    "AI_UI/whatsapp-teams/public/placeholder-logo.svg": {
+      "type": ".svg",
+      "priorLabel": "unused_subapp",
+      "size": 3208,
+      "sha256": "19a9e968f4656d52a4c249b4056117ad109370ba9da51cdc630ddded74cec73b",
+      "lines": 1
+    },
+    "AI_UI/whatsapp-teams/public/placeholder-user.jpg": {
+      "type": ".jpg",
+      "priorLabel": "unused_subapp",
+      "size": 1635,
+      "sha256": "22be067d748175598a5e00123902f5c8332dd7f101de03dfb92ec08d85bb5e53"
+    },
+    "AI_UI/whatsapp-teams/public/placeholder.jpg": {
+      "type": ".jpg",
+      "priorLabel": "unused_subapp",
+      "size": 1064,
+      "sha256": "14be0c7aa11cca1e78f0966176b286a6d36d00ec64be027775dfeb33d8e2dfdf"
+    },
+    "AI_UI/whatsapp-teams/public/placeholder.svg": {
+      "type": ".svg",
+      "priorLabel": "unused_subapp",
+      "size": 3253,
+      "sha256": "64badf7aabda0b9630b87020ffb6095cb858ccbcf66b355c2aa08b1063954d3b",
+      "lines": 1
+    },
+    "AI_UI/whatsapp-teams/styles/globals.css": {
+      "type": ".css",
+      "priorLabel": "unused_subapp",
+      "size": 4259,
+      "sha256": "679ee4df07597d571731d245f3e5b453f74c5a027ab2dd9999caf6b68933aa16",
+      "lines": 123
+    },
+    "ENGGBOT/data/documents/.gitkeep": {
+      "type": ".gitkeep",
+      "priorLabel": "generated_or_data_artifact",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "ENGGBOT/data/processed/.gitkeep": {
+      "type": ".gitkeep",
+      "priorLabel": "generated_or_data_artifact",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "ENGGBOT/data/vectordb/.gitkeep": {
+      "type": ".gitkeep",
+      "priorLabel": "generated_or_data_artifact",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "api/.env": {
+      "type": ".env",
+      "priorLabel": "sensitive_config",
+      "size": 716,
+      "private": true,
+      "mtime": 1798280783805504146
+    },
+    "api/.env copy": {
+      "type": ".env copy",
+      "priorLabel": "express_backend",
+      "size": 1091,
+      "private": true,
+      "mtime": 1763225252190081395
+    },
+    "api/.env.example": {
+      "type": ".example",
+      "priorLabel": "configuration",
+      "size": 63,
+      "private": true,
+      "mtime": 1765722350812240802
+    },
+    "api/.env.fixed": {
+      "type": ".fixed",
+      "priorLabel": "sensitive_config",
+      "size": 748,
+      "private": true,
+      "mtime": 1778310518141734973
+    },
+    "api/.env.local": {
+      "type": ".local",
+      "priorLabel": "sensitive_config",
+      "size": 1409,
+      "private": true,
+      "mtime": 1797259570611352404
+    },
+    "api/api-auth.js": {
+      "type": ".js",
+      "priorLabel": "express_backend",
+      "size": 2260,
+      "sha256": "291f46b16f82b8beef33d112a044315cb59f685364ff76c84a51f3abaafe7498",
+      "lines": 57
+    },
+    "api/api-main.js": {
+      "type": ".js",
+      "priorLabel": "express_backend",
+      "size": 1622,
+      "sha256": "e6aca66f3e36cab95df0e3847adef5b39508ef01f685e7d36ccb68275570b448",
+      "lines": 48
+    },
+    "api/check_db.ts": {
+      "type": ".ts",
+      "priorLabel": "tooling_or_test_experiment",
+      "size": 948,
+      "sha256": "451078987f329a63a9c3b6b130c709c3404807a3cc5f0cc618171971a9bbc67a",
+      "lines": 29
+    },
+    "api/index.ts": {
+      "type": ".ts",
+      "priorLabel": "express_backend",
+      "size": 7777,
+      "sha256": "45de7ae731860f8a2e49058fc99a71539d82dfc756d4fb365dd3c92a050a84a2",
+      "lines": 236
+    },
+    "api/package-lock.json": {
+      "type": ".json",
+      "priorLabel": "generated_artifact",
+      "size": 80935,
+      "sha256": "f8bfd158be21a7c05e5cedd32c7ff3d3e64a7b62297e9b42502eafdec8659463",
+      "lines": 2196
+    },
+    "api/package.json": {
+      "type": ".json",
+      "priorLabel": "configuration",
+      "size": 1029,
+      "sha256": "eaeedd851c84c170cca892faf1dc59e5b33a51ecba7df965e5c9c0d42974fbeb",
+      "lines": 39
+    },
+    "api/tsconfig.json": {
+      "type": ".json",
+      "priorLabel": "configuration",
+      "size": 480,
+      "sha256": "d01cedb69158cb80d922f152b86122cb2967ed017f8d36a82ecc6792fade0992",
+      "lines": 24
+    },
+    "api/user.ts": {
+      "type": ".ts",
+      "priorLabel": "express_backend",
+      "size": 893,
+      "sha256": "3f60fb95f774d79ddfda57798f2e65f7775d5683da894c37ea0b2609293f0392",
+      "lines": 32
+    },
+    "api/auth/email.ts": {
+      "type": ".ts",
+      "priorLabel": "express_backend",
+      "size": 9546,
+      "sha256": "c8b632e0e01c57e6b5b85d6733ad499e2c04bf4daf41391d38278dc7f4a79fd8",
+      "lines": 257
+    },
+    "api/auth/google.ts": {
+      "type": ".ts",
+      "priorLabel": "express_backend",
+      "size": 12698,
+      "sha256": "a61ce1d8d018fbf670b5b48fe1e3cb4b63615df1d9545abe5a68eb881872b978",
+      "lines": 391
+    },
+    "api/auth/password.ts": {
+      "type": ".ts",
+      "priorLabel": "express_backend",
+      "size": 10069,
+      "sha256": "e216f62c751c1b3abb02007d63daf6a2c5a53f37fb881d88e64a7754861dadfd",
+      "lines": 268
+    },
+    "api/auth/status.ts": {
+      "type": ".ts",
+      "priorLabel": "express_backend",
+      "size": 929,
+      "sha256": "48e00ba9c9b1797b57a614dcedb4a93774ef5c1838e025c38b5fcb27d116435d",
+      "lines": 43
+    },
+    "api/auth/test.ts": {
+      "type": ".ts",
+      "priorLabel": "express_backend",
+      "size": 1602,
+      "sha256": "be1ee9594f47bca1f72afe00fc56a4b57fc77b0adb10f3a8aab6c19134e6ad33",
+      "lines": 47
+    },
+    "api/db/schema.ts": {
+      "type": ".ts",
+      "priorLabel": "express_backend",
+      "size": 522,
+      "sha256": "46cb4b66b90bf77e1dbb3b213c66f60b2f4ed799a58b4d6bc78a53ba111ec105",
+      "lines": 12
+    },
+    "api/lib/supabase.ts": {
+      "type": ".ts",
+      "priorLabel": "express_backend",
+      "size": 1060,
+      "sha256": "2c12fd80e23926b071b2d261daa7ab64585daa9faa3d040ef005eeca0f569de3",
+      "lines": 31
+    },
+    "attached_assets/animated-group.tsx": {
+      "type": ".tsx",
+      "priorLabel": "reference_asset",
+      "size": 2972,
+      "sha256": "66527db6980299a599db60a4be13d12624329c207ad3c7611c5e6ee22dcabfa7",
+      "lines": 127
+    },
+    "attached_assets/content-3.tsx": {
+      "type": ".tsx",
+      "priorLabel": "reference_asset",
+      "size": 1764,
+      "sha256": "dd4e4dbf4ce1d4f4f5ed4e2eb535ef56b2a93b5443a7f920a85c209e02c1a667",
+      "lines": 47
+    },
+    "attached_assets/features-8.tsx": {
+      "type": ".tsx",
+      "priorLabel": "reference_asset",
+      "size": 37432,
+      "sha256": "5cce50627d9e36ef1d5ee698bf6fefccb9e472b8c5f1e2364ae08170b3aa672d",
+      "lines": 235
+    },
+    "attached_assets/hero-section.tsx": {
+      "type": ".tsx",
+      "priorLabel": "reference_asset",
+      "size": 11369,
+      "sha256": "fdf7a89397e0bb80cb948e45149e132b966298d903fe49e49b4c0d8d262395a4",
+      "lines": 279
+    },
+    "attached_assets/hero5-header.tsx": {
+      "type": ".tsx",
+      "priorLabel": "reference_asset",
+      "size": 4503,
+      "sha256": "996262010ec14c0277011f59d2045edad272cf53aee685694aee2544c02d3f79",
+      "lines": 106
+    },
+    "attached_assets/image_1742147223374.png": {
+      "type": ".png",
+      "priorLabel": "reference_asset",
+      "size": 1904984,
+      "sha256": "5bda122033e2257fc5b22b80523ce5476fa6a612e0a5cfbe17a8c12995379df5"
+    },
+    "attached_assets/logo.tsx": {
+      "type": ".tsx",
+      "priorLabel": "reference_asset",
+      "size": 2556,
+      "sha256": "cb3309c6ad9fa2a04bda13b638a1018a21d9b072a104064c7de39822dc3d7923",
+      "lines": 26
+    },
+    "attached_assets/text-effect.tsx": {
+      "type": ".tsx",
+      "priorLabel": "reference_asset",
+      "size": 7042,
+      "sha256": "5ea8ed99c343003fdf0882ab984c471f7a139cfd220d7234fed482ecf64568bb",
+      "lines": 268
+    },
+    "client/.env": {
+      "type": ".env",
+      "priorLabel": "sensitive_config",
+      "size": 82,
+      "private": true,
+      "mtime": 1797259570610640529
+    },
+    "client/.env.example": {
+      "type": ".example",
+      "priorLabel": "configuration",
+      "size": 239,
+      "private": true,
+      "mtime": 1797259080015593847
+    },
+    "client/chat.html": {
+      "type": ".html",
+      "priorLabel": "active_core_client",
+      "size": 586,
+      "sha256": "b1cda583f99f7d6f3eb0b250d1b9fdaf4760b828577e46335d409795a14707f7",
+      "lines": 22
+    },
+    "client/index.html": {
+      "type": ".html",
+      "priorLabel": "active_core_client",
+      "size": 5407,
+      "sha256": "af0c8a4be98cdbc3a0018714ed2ca9f9c0a3ced8abd86fb888021f43f9ca08ba",
+      "lines": 155
+    },
+    "client/components/DocumentGenerator.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 5365,
+      "sha256": "49f37cc1c6182292b654aeaa7da399cf8497f92385b3cc6d9cbfd0c667b03bea",
+      "lines": 160
+    },
+    "client/public/200.html": {
+      "type": ".html",
+      "priorLabel": "static_public_client",
+      "size": 512,
+      "sha256": "adda992dffb9053b1ef2f148ddcc133c9a15f12b51dccd928e349c11233c0a75",
+      "lines": 21
+    },
+    "client/public/404.html": {
+      "type": ".html",
+      "priorLabel": "static_public_client",
+      "size": 2838,
+      "sha256": "69badf76796b5e1da10adf471b72db0a5353e84a0735247d51ddf1a31d03e9c0",
+      "lines": 99
+    },
+    "client/public/_redirects": {
+      "type": "_redirects",
+      "priorLabel": "static_public_client",
+      "size": 19,
+      "sha256": "7974c3ab4eb55bbb2330e56001869724fd97050863f1e5e0d056e913fa82c528",
+      "lines": 1
+    },
+    "client/public/chat.html": {
+      "type": ".html",
+      "priorLabel": "static_public_client",
+      "size": 2126,
+      "sha256": "eb93735147a7d2cbe9b6d759065e3a36e9e3e0e32d640cb2eea14527943eb847",
+      "lines": 84
+    },
+    "client/public/favicon.ico": {
+      "type": ".ico",
+      "priorLabel": "binary_asset",
+      "size": 4616,
+      "sha256": "f6cede9e0a84d07537b4630e5016e628381b04ed7d751f3f1ea4219b2d55dd4a"
+    },
+    "client/public/google-auth.html": {
+      "type": ".html",
+      "priorLabel": "static_public_client",
+      "size": 3228,
+      "sha256": "0b67a213d5f0039a678b40a070b28c3f138eda8aa529456d0e54bb5960f41035",
+      "lines": 96
+    },
+    "client/public/icon.svg": {
+      "type": ".svg",
+      "priorLabel": "static_public_client",
+      "size": 318,
+      "sha256": "4a05689046f531edc26c481a02fc6ff1e9fd61e27d4703c11c9e45b7851ea177",
+      "lines": 11
+    },
+    "client/public/api/hello.html": {
+      "type": ".html",
+      "priorLabel": "static_public_client",
+      "size": 486,
+      "sha256": "7b923c2e293ac28ad624113491a8d3a0b1a40fd6f4d3690c976b9fb3accd5507",
+      "lines": 21
+    },
+    "client/public/api/auth/google.html": {
+      "type": ".html",
+      "priorLabel": "static_public_client",
+      "size": 384,
+      "sha256": "fbdd25649fb8fb36959d2597e93748896546906688009106512d96a1955e4fbf",
+      "lines": 16
+    },
+    "client/public/api/auth/status.html": {
+      "type": ".html",
+      "priorLabel": "static_public_client",
+      "size": 507,
+      "sha256": "d977a3f69bd17ad83ccb095998f9f4a13ef3a0dcb91a153c496f5dc558208812",
+      "lines": 21
+    },
+    "client/public/api/auth/google/callback.html": {
+      "type": ".html",
+      "priorLabel": "static_public_client",
+      "size": 398,
+      "sha256": "1e3e312c47cc1ac3a0659921cdbf31e69067436405659c044fdc06621b9b6a6d",
+      "lines": 16
+    },
+    "client/public/chat/index.html": {
+      "type": ".html",
+      "priorLabel": "static_public_client",
+      "size": 2303,
+      "sha256": "d8564909ac6a4c53079a21a4428f2bd57de76a5104ca6c15010684320ef49f40",
+      "lines": 82
+    },
+    "client/src/App.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 4563,
+      "sha256": "0147fe564d945afbcb943bec13d5584caf2c3b59b20a50ec9ad1f2fa9b84c096",
+      "lines": 141
+    },
+    "client/src/index.css": {
+      "type": ".css",
+      "priorLabel": "active_core_client",
+      "size": 2082,
+      "sha256": "e0311ae5663964f7c17f1160e2ec5e7e5e3db5397847a50098e5352d974237e3",
+      "lines": 74
+    },
+    "client/src/main.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 258,
+      "sha256": "7a3234c4dee535d56b01b53d0741160596dd4e38b682235361b080e9f4b4b45e",
+      "lines": 10
+    },
+    "client/src/assets/auth/OFL.txt": {
+      "type": ".txt",
+      "priorLabel": "active_core_client",
+      "size": 4488,
+      "sha256": "2b75ef20f13d83a7514aee452c4782c20cdc9ff2dee17600f44d37a06d4fb958",
+      "lines": 93
+    },
+    "client/src/assets/auth/google-sans.woff2": {
+      "type": ".woff2",
+      "priorLabel": "binary_asset",
+      "size": 35700,
+      "sha256": "1bd65d8b86a12809807804ac47f2b0c6d4a5e71eb9cbc7f056ae2ca1ad0ecd88"
+    },
+    "client/src/assets/auth/icon-github-white.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 1422,
+      "sha256": "b6c8d3766029cc4a9ecde9f79cb313d216266bc20ebb99d17a0432e7bfbfd753",
+      "lines": 10
+    },
+    "client/src/assets/auth/icon-github.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 1425,
+      "sha256": "3ff801c6ab2623d0c2b6ced19550e9fbe77e027c0d02b7c3e9f05bac1f2bcee9",
+      "lines": 10
+    },
+    "client/src/assets/auth/icon-google.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 2992,
+      "sha256": "de69ec0d4c74e6af4a9a7b84e8aff231c9759001a28b9dd00eef6a1d7bdca993",
+      "lines": 14
+    },
+    "client/src/assets/auth/logoipsum-muted-1.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 5180,
+      "sha256": "06b923e801ddc120d59ea319f883b9e7c6393206d3a19efb8b1b0cc3e69b0726",
+      "lines": 17
+    },
+    "client/src/assets/auth/logoipsum-muted-2.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 6064,
+      "sha256": "1cae4f7b5e3c17d538fa82d1a5d364a147b33ceeb676bfb7df9928b18c97915b",
+      "lines": 13
+    },
+    "client/src/assets/auth/logoipsum-muted-3.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 5273,
+      "sha256": "f5b89f822fb43fb4ff08063a07f6747db47b2ede5af4baa5e9b1a3a36f366073",
+      "lines": 12
+    },
+    "client/src/assets/auth/logoipsum-muted-4.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 12754,
+      "sha256": "a09ab47a557260b047a09b5a525ab77938ae8f63372d8cf736c9bbea35ea45e2",
+      "lines": 15
+    },
+    "client/src/assets/auth/logoipsum-muted-5.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 10539,
+      "sha256": "46ae0ae90e5b7703a37a5a0bf835f0ffc07c0ded408fc35f5d899f33ad000872",
+      "lines": 21
+    },
+    "client/src/assets/auth/logoipsum-muted-white-1.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 5193,
+      "sha256": "e2595ac3105497eea778b085f6011b1ffce03a484dd36d8a0e56c8a194051de8",
+      "lines": 17
+    },
+    "client/src/assets/auth/logoipsum-muted-white-2.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 6063,
+      "sha256": "348896643843e76455068d47a9ff48e4ad2d2d1e16431274e60b081f211d3658",
+      "lines": 13
+    },
+    "client/src/assets/auth/logoipsum-muted-white-3.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 5272,
+      "sha256": "46753cadec5f27c33cde1879234dd7543529955915365f4fd5e09d483161e1cb",
+      "lines": 12
+    },
+    "client/src/assets/auth/logoipsum-muted-white-4.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 12754,
+      "sha256": "8e6b3409f8d84aa92a109d2fb5658e85744ddf8ebaaa0f927822bbad1c107714",
+      "lines": 15
+    },
+    "client/src/assets/auth/logoipsum-muted-white-5.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 10541,
+      "sha256": "7df328938f41858f52bf617bc37a6a396240799cd6908d832e4cd13e19c4d5e8",
+      "lines": 21
+    },
+    "client/src/assets/auth/shadcn-space.svg": {
+      "type": ".svg",
+      "priorLabel": "active_core_client",
+      "size": 12500,
+      "sha256": "74d944bddb1bb88ce46119a51cfe9baa39819ee57c55d553532858164f6d20b9",
+      "lines": 7
+    },
+    "client/src/components/RivaTest.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 4698,
+      "sha256": "0234bb454460357ab8bdc03c63d5ae0aa0c31cc051b016ced640e50b7d2106e9",
+      "lines": 113
+    },
+    "client/src/components/ThemeToggle.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 3133,
+      "sha256": "a244f9201bc121931477d0b7d021614c398896eec8383bd5edc9453e5be96148",
+      "lines": 97
+    },
+    "client/src/components/UserProfile.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 4270,
+      "sha256": "f67b53b1afc1ba3aa5e15dd80174378ae843ffe9dfc869339799ecbb21bd07da",
+      "lines": 129
+    },
+    "client/src/components/VoiceInput.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 3762,
+      "sha256": "f6704a73019e94e38599566e68584a118b783e44490dd2ce1ae8fc1cc8cd76a3",
+      "lines": 122
+    },
+    "client/src/components/background-paths.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 6133,
+      "sha256": "a9505768c3e756ac839272cfd12b28c6af02f6b035a1166a7161b98c52701ce2",
+      "lines": 190
+    },
+    "client/src/components/beams-background.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 4876,
+      "sha256": "00e2d8a23cb6c017b6f2544a276cab92d2b876dfdb5384e4f21742a28d536fd4",
+      "lines": 164
+    },
+    "client/src/components/content-section.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 3033,
+      "sha256": "2a7badc2db0ad9186fea3a63448685f0f6e3eccb9bdc455677ce680980e99af2",
+      "lines": 62
+    },
+    "client/src/components/features-section.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 10444,
+      "sha256": "b5414cc443b739c48e2d2566c1447f9b4955347de6e459314e44504107289fb7",
+      "lines": 163
+    },
+    "client/src/components/footer.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 3811,
+      "sha256": "cf3de34d9ea5b7852661a5dc859faa2471fba2fc76f305522318363d2e4ce94b",
+      "lines": 96
+    },
+    "client/src/components/hero-section-skeleton.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 1674,
+      "sha256": "decb4441d9c80eca2907692703c0cda810ce6382a1184c3b16b2561c9f96bf1c",
+      "lines": 47
+    },
+    "client/src/components/hero-section.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 6746,
+      "sha256": "107df3eeff1403676ae44895f00fb4696c4dfd24d1e9393c4b6a2a866398c5af",
+      "lines": 154
+    },
+    "client/src/components/hero5-header.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 3363,
+      "sha256": "425c49d696c034b3009ac10bb16dbbfe473b7a543040e6c9246aba3fbca860bc",
+      "lines": 82
+    },
+    "client/src/components/logo.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 451,
+      "sha256": "29479ae776903d074fe6f5ab763c531f9df7ea0dca504a62e7e9d7eb6ecdf462",
+      "lines": 16
+    },
+    "client/src/components/theme-toggle.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 1697,
+      "sha256": "d8f3322346ce4bfbadc9e5f0f4b39a948cc96c2c9fe7729c65849607bdb597c9",
+      "lines": 48
+    },
+    "client/src/components/motion-primitives/animated-group.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 3871,
+      "sha256": "15c1dc5160fb691fce512d087c7b65963a1c3db4920e571fd26dbda1275c4e23",
+      "lines": 152
+    },
+    "client/src/components/motion-primitives/text-effect.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 7799,
+      "sha256": "6586a59c560f20be6a6d79fc2374f4aee706be3f3f1e4340b2a3997b362ad659",
+      "lines": 293
+    },
+    "client/src/components/ui/accordion.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1977,
+      "sha256": "6b84cb28b5c8e2129d854cffb8c5ba0161758d577db6db30a380cf593a8c0705",
+      "lines": 56
+    },
+    "client/src/components/ui/alert-dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 4420,
+      "sha256": "5ab57317c19d0edd8e2d6d9c98992bcefa1e023a4f90072e40364451dc18456f",
+      "lines": 139
+    },
+    "client/src/components/ui/alert.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1584,
+      "sha256": "ed78a053a9db783f48d5dfab7398b630f87c17ed2e237b6f30a3eb153675960c",
+      "lines": 59
+    },
+    "client/src/components/ui/aspect-ratio.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 140,
+      "sha256": "08b0aa0b05efc573c7d63363c03e83d4b101bfeb54140764e96ddea30659cfcc",
+      "lines": 5
+    },
+    "client/src/components/ui/avatar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1405,
+      "sha256": "fb33bc4865b74d1f0239b1782dbdc4cc2d38690ba6e245e9e3b024c256b14c2b",
+      "lines": 48
+    },
+    "client/src/components/ui/badge.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1128,
+      "sha256": "db977d821af56ae3fb7952182d9c0a076a10c75c38bc2d2b000827e720423d32",
+      "lines": 36
+    },
+    "client/src/components/ui/breadcrumb.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 2712,
+      "sha256": "c3d3dcb0d82fc5e91d8830bac7fead905686fe876f1f42c3ed872bb0a6b6584e",
+      "lines": 115
+    },
+    "client/src/components/ui/button.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1901,
+      "sha256": "415ccc47cf69a2a87db699cc6da7f1fdcb799a1f40dab3a6220d91ac8da8abbe",
+      "lines": 56
+    },
+    "client/src/components/ui/calendar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 2609,
+      "sha256": "8f005905936ceb93b3ebdd6b40413bb31313141725ad7ba2aafa1dec7813b48a",
+      "lines": 64
+    },
+    "client/src/components/ui/card-deal.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 18250,
+      "sha256": "6a7c4791234e4d9749cf9d8e8205bce0bcdccd7fa4798f5b05cf1c363cea6c10",
+      "lines": 463
+    },
+    "client/src/components/ui/card.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1877,
+      "sha256": "8bad317eca5b74899d868688a339a16f54995e36810c0fdfe214c057755535e0",
+      "lines": 79
+    },
+    "client/src/components/ui/carousel.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 6210,
+      "sha256": "5a4ff73c804e86c873382da80c453f1399006326ef042fb984c24162ec86666e",
+      "lines": 260
+    },
+    "client/src/components/ui/chart.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 10466,
+      "sha256": "f5165c9a1c2a74597731eb620208406bef38a86735c376f2c4c09073f40643c4",
+      "lines": 363
+    },
+    "client/src/components/ui/checkbox.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1056,
+      "sha256": "60a0084cbdfcb96e54c9f6438e9066dfe7ed0a7e421b33985d5eb57975d110a4",
+      "lines": 28
+    },
+    "client/src/components/ui/collapsible.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 315,
+      "sha256": "6f5be8ba164c177759bf63cc25ad4d49391f162f6784ba624d72e5d5c0c0dde2",
+      "lines": 9
+    },
+    "client/src/components/ui/command.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 4879,
+      "sha256": "d42b4af5129db2eba8b63253a30ccb862a0933ed42addbf277b7a2d398602334",
+      "lines": 153
+    },
+    "client/src/components/ui/context-menu.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 7246,
+      "sha256": "83de8ae175e3a154960abf1bc92e1032d13e42b02b4aa4469929fa46cdec42a4",
+      "lines": 198
+    },
+    "client/src/components/ui/dialog.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 3835,
+      "sha256": "27f3faad6d4ef2168889c0ed091db17a8c49ed7e1f5a2b3e83aa6f1725770c21",
+      "lines": 120
+    },
+    "client/src/components/ui/drawer.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 3007,
+      "sha256": "47ff6248307a4ac09bf7e00181a2a29f9f846691092e04cad03e15d749bc249b",
+      "lines": 116
+    },
+    "client/src/components/ui/dropdown-menu.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 7361,
+      "sha256": "572f58d68bf3905eeef2ae5ac756b7aa575e3e7a87a46ca16d68105a9b9e5455",
+      "lines": 198
+    },
+    "client/src/components/ui/form.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 4085,
+      "sha256": "ecd23ee5851218879bdc33e8474c1298ed724fdbafb276e6e3a819b9681abc5b",
+      "lines": 176
+    },
+    "client/src/components/ui/hover-card.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1184,
+      "sha256": "f877605d6ca646301df880f38796980bd62594cd3d0089c689e17399fbf0cb14",
+      "lines": 27
+    },
+    "client/src/components/ui/input-otp.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 2168,
+      "sha256": "6bd87d79f93679b469b00eda027a7a37d841ad76ca40fa45d5b4639805e50aca",
+      "lines": 71
+    },
+    "client/src/components/ui/input.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 845,
+      "sha256": "f4dcacaf3a55a424210aa94b3cfa28f4412e5a7861b419d02a3a7487b66616d4",
+      "lines": 25
+    },
+    "client/src/components/ui/label.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 710,
+      "sha256": "e69cfc27d78c9ef31b248ab8ea4fa54327c1038843f70efb5cd85d54c0bf1e0e",
+      "lines": 24
+    },
+    "client/src/components/ui/menubar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 7974,
+      "sha256": "dcf6ae1f54565c610fa5c80ed58550fe28e75c236592d21e655da1357ef10e5a",
+      "lines": 234
+    },
+    "client/src/components/ui/navigation-menu.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 5046,
+      "sha256": "c07f503f41162b190bef100ba0ad31a8eaa9c790f3f782ba7df220e26f23b93a",
+      "lines": 128
+    },
+    "client/src/components/ui/pagination.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 2751,
+      "sha256": "6d66283fc04f3901772f15f3108bda732efc75ce878e0d8ecf8f9fc3b0c63c26",
+      "lines": 117
+    },
+    "client/src/components/ui/popover.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1230,
+      "sha256": "d86882a36b2b0f92a0031f20814f6b9137b5ca484816776495ffb763fd5b0219",
+      "lines": 29
+    },
+    "client/src/components/ui/progress.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 777,
+      "sha256": "fd25bcba572b7c28af99c6a61af8a92d74bec9811872883c7fb0f67884182b71",
+      "lines": 26
+    },
+    "client/src/components/ui/radio-group.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1467,
+      "sha256": "74f87531da1fde8d3c07dbd7b380ee6508a70d5c0af1c22e2d2c33d66cc79f10",
+      "lines": 42
+    },
+    "client/src/components/ui/resizable.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1709,
+      "sha256": "be7df63b7584141a34dcf86648e2528bbd56125661ef0f31850bb961a8e6f9a3",
+      "lines": 43
+    },
+    "client/src/components/ui/scroll-area.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1642,
+      "sha256": "d7d02600effca55d0dcadce8c09c97ebddda3a19c5fa1d52dc9f6f727b26c6b1",
+      "lines": 46
+    },
+    "client/src/components/ui/select.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 5615,
+      "sha256": "779226bcf9db1de4b1337647d517555c0584d5492c932f420e18688bf0c0aab4",
+      "lines": 158
+    },
+    "client/src/components/ui/separator.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 756,
+      "sha256": "c956c4cca4b8442fa9314d6079b9f975e1ee39d5804aaf2966990f6258ac342a",
+      "lines": 29
+    },
+    "client/src/components/ui/sheet.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 4267,
+      "sha256": "f5190b30b4190cb153e7a1fae72fc94b2effebaa5f507722c857e7c7c01ef34c",
+      "lines": 138
+    },
+    "client/src/components/ui/sidebar.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 23337,
+      "sha256": "43bd324b2067d92de176d95b39cb5cac73b3747d47d34d91e9c03685f96065fc",
+      "lines": 762
+    },
+    "client/src/components/ui/skeleton.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 838,
+      "sha256": "a6572ae03c30519dd044c286efa1b62e3835f5081579543a88d90ce888001ee0",
+      "lines": 35
+    },
+    "client/src/components/ui/slider.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1077,
+      "sha256": "61e959d046f72e295d73a822b9afc7cc87ec6d1007905f2572e6117d7b2067b6",
+      "lines": 26
+    },
+    "client/src/components/ui/switch.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1139,
+      "sha256": "bd29ce723e952bc7f8fab367320347ca82fbb933f4da9872c7120d6765662ebe",
+      "lines": 27
+    },
+    "client/src/components/ui/table.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 2765,
+      "sha256": "1da243956282c040db49d5718d2f0093a705fbbdfa3a25f51c1a31a069c45093",
+      "lines": 117
+    },
+    "client/src/components/ui/tabs.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1883,
+      "sha256": "d9958fd005db42bcca4f2c12ede63500e74f1a9bd82ddc3a6bf6fcb369706f07",
+      "lines": 53
+    },
+    "client/src/components/ui/text-generate-effect.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1386,
+      "sha256": "2f0dc56a50affceaa69e2cde8989358a461481c32ee2173f4c08d8a95adacab0",
+      "lines": 62
+    },
+    "client/src/components/ui/textarea.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 772,
+      "sha256": "e988ed61d99caee435886f508920e5bf3fa04bd196b652aa2b84acae16268f09",
+      "lines": 24
+    },
+    "client/src/components/ui/toast.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 4845,
+      "sha256": "99f9f4a3e897f71d89b01c6772b2f5db51b888cecb2c8214fb2c2dbb2b3e6356",
+      "lines": 127
+    },
+    "client/src/components/ui/toaster.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 772,
+      "sha256": "1348f1a1f9820e2f1394b93cecc156a7e22f03636ab9270753985549aae2be74",
+      "lines": 33
+    },
+    "client/src/components/ui/toggle-group.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1739,
+      "sha256": "11592e3f7673ef518e2f82b939dc4752fe5ef7953f487f35595931c3d16fc37d",
+      "lines": 59
+    },
+    "client/src/components/ui/toggle.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1435,
+      "sha256": "44b2261c0779ea69bc5e14efc6b2756c1469165b2c445cb3c6c52f98d9c23571",
+      "lines": 43
+    },
+    "client/src/components/ui/tooltip.tsx": {
+      "type": ".tsx",
+      "priorLabel": "ui_primitive_client",
+      "size": 1145,
+      "sha256": "955e81c757a7cf51e1dc591d663c797b5ef8f0bb5fcc26778ca673e2284686cd",
+      "lines": 28
+    },
+    "client/src/contexts/ThemeProvider.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 2499,
+      "sha256": "4a2419cf254cd17835061c2301413aa7b92995939bdc926660445ed0b434fe47",
+      "lines": 83
+    },
+    "client/src/hooks/use-mobile.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 565,
+      "sha256": "ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+      "lines": 19
+    },
+    "client/src/hooks/use-toast.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_client",
+      "size": 3895,
+      "sha256": "5aab0623ee24bddf9420c259a23a06996292e38ea70eccbac2715516f6d01a0b",
+      "lines": 191
+    },
+    "client/src/lib/auth-storage.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_client",
+      "size": 2681,
+      "sha256": "5d3866d230cc159af94606cab6313fe09c61d22796218f2b741e74ebe92ae699",
+      "lines": 101
+    },
+    "client/src/lib/queryClient.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_client",
+      "size": 1376,
+      "sha256": "4e2607b2af0da26b57a3bbeb400fe167d133dfb24d73cadeb452e6f7addd1e4c",
+      "lines": 57
+    },
+    "client/src/lib/theme-animations.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_client",
+      "size": 2671,
+      "sha256": "46c8d7aa80ce7e770a2b8bb83008da015f1d1b85a4678c39a9bcc2ef09685705",
+      "lines": 106
+    },
+    "client/src/lib/utils.ts": {
+      "type": ".ts",
+      "priorLabel": "active_core_client",
+      "size": 166,
+      "sha256": "7c8c3dfc0cdd370d44932828eb067ef771c8fe7996693221d5d4b90af6d54f2d",
+      "lines": 6
+    },
+    "client/src/pages/auth-page.css": {
+      "type": ".css",
+      "priorLabel": "active_core_client",
+      "size": 5528,
+      "sha256": "355ebe65fd80769423857ecd6e52a6fc7b31b632e121b6f09e9bf3b50bebde43",
+      "lines": 320
+    },
+    "client/src/pages/auth-page.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 14319,
+      "sha256": "ab44537cc51752e6b2e277c92f559447d87b5ccde5a2df57f9bc6d0e85ef9124",
+      "lines": 324
+    },
+    "client/src/pages/auth-panel.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 4685,
+      "sha256": "30c2715549da6d478a7053b4411fc0838bf71599f76f269917414f3b9119af33",
+      "lines": 98
+    },
+    "client/src/pages/chat-dashboard.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 10966,
+      "sha256": "7676d1fb06077d5d7d256235b6742b404892feb7325def26e343799dfb893571",
+      "lines": 297
+    },
+    "client/src/pages/home.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 3858,
+      "sha256": "031d0b204e9c8ee1f5123f898e5fdaf9e4fb875c3a304f7b52c0ed2a3d6a2e81",
+      "lines": 115
+    },
+    "client/src/pages/loading.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 1471,
+      "sha256": "c48dac0142d033b33cdedfd958e1618ac6182844ace714e3674098a537942766",
+      "lines": 49
+    },
+    "client/src/pages/login.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 104,
+      "sha256": "bd076955ed8e3d442bd5a280be80265b012d5215359b05db656b19b1e758cd79",
+      "lines": 5
+    },
+    "client/src/pages/not-found.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 711,
+      "sha256": "718a41bd05a163d1db32480aba013f5fe754894e656b6542a8e4b302275b172e",
+      "lines": 21
+    },
+    "client/src/pages/sign-up.tsx": {
+      "type": ".tsx",
+      "priorLabel": "active_core_client",
+      "size": 112,
+      "sha256": "69d6a289c8e9b0920087782ab34dc84389beb02028828d060c5e3cbcfce01616",
+      "lines": 5
+    },
+    "python-clients/.gitignore": {
+      "type": ".gitignore",
+      "priorLabel": "vendored_third_party",
+      "size": 2568,
+      "sha256": "f085ed42f06bfa8f7fd02bec82eaf413043f87a8d4bc0be22aef349cd5aa4ed5",
+      "lines": 188
+    },
+    "python-clients/.gitmodules": {
+      "type": ".gitmodules",
+      "priorLabel": "vendored_third_party",
+      "size": 100,
+      "sha256": "4fd26ae266bca3b291bc42e5399aeb67461d39df8a72a9bcdbaf933a0342397d",
+      "lines": 4
+    },
+    "python-clients/Acknowledgments.txt": {
+      "type": ".txt",
+      "priorLabel": "vendored_third_party",
+      "size": 35040,
+      "sha256": "6b818cc1cf8d6d6d2dcf1f965ce746f25184a5b2ef45c598bdbe501442d896c3",
+      "lines": 663
+    },
+    "python-clients/LICENSE": {
+      "type": "LICENSE",
+      "priorLabel": "vendored_third_party",
+      "size": 1096,
+      "sha256": "9c0bb53336319c13d061a2246eea4f3f216bad31cdeb1fc9ff0fd8d8308dd543",
+      "lines": 19
+    },
+    "python-clients/MANIFEST.in": {
+      "type": ".in",
+      "priorLabel": "vendored_third_party",
+      "size": 64,
+      "sha256": "9f6097b029b4686aad47e74f2c78fe2a0f5393416443dcf4d56da8aef839effb",
+      "lines": 3
+    },
+    "python-clients/README.md": {
+      "type": ".md",
+      "priorLabel": "vendored_third_party",
+      "size": 7366,
+      "sha256": "19839750f1f8e8b2ee341b2b242fb5d355464f88f2739d3cebb2093f3b442276",
+      "lines": 213
+    },
+    "python-clients/SECURITY.md": {
+      "type": ".md",
+      "priorLabel": "vendored_third_party",
+      "size": 1704,
+      "sha256": "7f892076602456f86424ccbcfbfe8296c49435949ebbfb5819249fd872034307",
+      "lines": 24
+    },
+    "python-clients/requirements.txt": {
+      "type": ".txt",
+      "priorLabel": "vendored_third_party",
+      "size": 55,
+      "sha256": "8f5c72a6b7f027ba2f3597fa4612862f84ffbb5cb4cc3ac761135bf04dfb8e98",
+      "lines": 3
+    },
+    "python-clients/setup.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 6031,
+      "sha256": "3556974348824f2824ef4ddbebb51c074ce5850e92541c3ca33a177cc3774f88",
+      "lines": 152
+    },
+    "python-clients/data/examples/de-DE_sample.wav": {
+      "type": ".wav",
+      "priorLabel": "vendored_third_party",
+      "size": 284588,
+      "sha256": "45647906a48466b50f24fa699a4e29cc220f15c89f0b58aa0e035af885e70323"
+    },
+    "python-clients/data/examples/en-US_AntiBERTa_for_word_boosting_testing.wav": {
+      "type": ".wav",
+      "priorLabel": "vendored_third_party",
+      "size": 1417294,
+      "sha256": "e45881c3cbc036c3e451c8a672e4aa9b408f8b102d26987eb069b664d0a1433e"
+    },
+    "python-clients/data/examples/en-US_percent.wav": {
+      "type": ".wav",
+      "priorLabel": "vendored_third_party",
+      "size": 219246,
+      "sha256": "ff9d1832caa7fdecb86de6a617631cb7137ffb24cac8b70d93aae04a926288c6"
+    },
+    "python-clients/data/examples/en-US_sample.wav": {
+      "type": ".wav",
+      "priorLabel": "vendored_third_party",
+      "size": 132942,
+      "sha256": "4979eb3ccce0f2baf5a287d7d2d444284b32560fcb0771829b4c096022265ec3"
+    },
+    "python-clients/data/examples/es-US_sample.wav": {
+      "type": ".wav",
+      "priorLabel": "vendored_third_party",
+      "size": 321068,
+      "sha256": "b88c8c1724ae1a0085b3e8c47f446cdb75b8c11612a5df0a63b0dd885ff7661a"
+    },
+    "python-clients/data/examples/punctuation_queries.txt": {
+      "type": ".txt",
+      "priorLabel": "vendored_third_party",
+      "size": 158,
+      "sha256": "5d9ea3ecae075404a63297d10237a45fb7b0b55e90396b28e082578b3e94afa4",
+      "lines": 3
+    },
+    "python-clients/data/examples/qa_contexts.txt": {
+      "type": ".txt",
+      "priorLabel": "vendored_third_party",
+      "size": 1019,
+      "sha256": "3b898d324cee7e7d8ebb9607e2c466066806522a6da09a54de15544cb5a71db8",
+      "lines": 2
+    },
+    "python-clients/data/examples/qa_questions.txt": {
+      "type": ".txt",
+      "priorLabel": "vendored_third_party",
+      "size": 84,
+      "sha256": "6c2f739cb9e8e7d57320a458d2dabe498a8bc0f358e042a51a64765e1422fc6c",
+      "lines": 2
+    },
+    "python-clients/data/examples/ru-RU_sample.wav": {
+      "type": ".wav",
+      "priorLabel": "vendored_third_party",
+      "size": 244268,
+      "sha256": "f515c82df36554fad3af536896192c994e746513a64564e13ab36751d75c54a3"
+    },
+    "python-clients/data/examples/token_queries.txt": {
+      "type": ".txt",
+      "priorLabel": "vendored_third_party",
+      "size": 83,
+      "sha256": "da0500c5e260296ecd29ace6802219067b1193e60df45d1ca243097b456d43f3",
+      "lines": 1
+    },
+    "python-clients/data/nlp_test_metrics/flatCar.eval.tsv": {
+      "type": ".tsv",
+      "priorLabel": "vendored_third_party",
+      "size": 4867181,
+      "sha256": "20157693706df7be46ae6b10eee50c0542090f4d91b8f7a4fa0b514b028219c6",
+      "lines": 41320
+    },
+    "python-clients/data/nlp_test_metrics/flatPOI.eval.tsv": {
+      "type": ".tsv",
+      "priorLabel": "vendored_third_party",
+      "size": 116069,
+      "sha256": "5ce78e1b887a7fc9f42d8520e4c7825b8666740c87991651a163eea3be202061",
+      "lines": 760
+    },
+    "python-clients/data/nlp_test_metrics/weather.eval.tsv": {
+      "type": ".tsv",
+      "priorLabel": "vendored_third_party",
+      "size": 981672,
+      "sha256": "27901f36e596badf0907ecf2214bfa4e1e829c13bb2c2facfa1debfe2dc700cd",
+      "lines": 6500
+    },
+    "python-clients/data/nlp_test_metrics/weather.fixed.eval.small.tsv": {
+      "type": ".tsv",
+      "priorLabel": "vendored_third_party",
+      "size": 5684,
+      "sha256": "9612a71351c55ae562cfb32e434c0ba142ece57c6340a03bd60a990eebe834fa",
+      "lines": 50
+    },
+    "python-clients/data/nlp_test_metrics/weather.fixed.eval.tsv": {
+      "type": ".tsv",
+      "priorLabel": "vendored_third_party",
+      "size": 843277,
+      "sha256": "598aeffba117542ef64df5818286ea906c3ea0df0d550d4d41146d1deaf7cdd3",
+      "lines": 6500
+    },
+    "python-clients/riva/client/__init__.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 1551,
+      "sha256": "926bbb912ec3ed58dbf8708d743d3f7ec7c1089f88edcd1c8edd9ae9b7f56e68",
+      "lines": 43
+    },
+    "python-clients/riva/client/argparse_utils.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 4276,
+      "sha256": "394e2c6bc187c55a13d947032741329fb097e2dd5fc7f9f7346c20040224d297",
+      "lines": 110
+    },
+    "python-clients/riva/client/asr.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 21045,
+      "sha256": "2a877437df77607dd4c782509ec846de30f339613e6e237f31a4e7afd847dc23",
+      "lines": 445
+    },
+    "python-clients/riva/client/audio_io.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 4080,
+      "sha256": "2316ab32fcd86971598daa3eacf689237d41a705b84449fc8dceda43bd68fc28",
+      "lines": 143
+    },
+    "python-clients/riva/client/auth.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 2909,
+      "sha256": "4658af6678cb793f1bc96ac207eacab3938f35661c3ec9d37b75ef84928e0796",
+      "lines": 71
+    },
+    "python-clients/riva/client/health.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "python-clients/riva/client/nlp.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 20537,
+      "sha256": "2d7b04cd53303bba9614c1f878e1504e6b577afb822b1cd146cdbc2ad58859d0",
+      "lines": 402
+    },
+    "python-clients/riva/client/nmt.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 9797,
+      "sha256": "4b79c04c910086f78c4c9027ad5dfc530e334ffab419111b24e6a318e1d447b4",
+      "lines": 184
+    },
+    "python-clients/riva/client/package_info.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 1021,
+      "sha256": "07715f355762e55a0d8eac305095a900761ad7558faf49a03161b4d80d78a2a2",
+      "lines": 26
+    },
+    "python-clients/riva/client/tts.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 8048,
+      "sha256": "2b90594c89b395f1f0401c3c1a80fa5486f3e9af1af53e91949f4eb20e5c4117",
+      "lines": 152
+    },
+    "python-clients/riva/client/proto/__init__.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "lines": 0
+    },
+    "python-clients/scripts/__init__.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 129,
+      "sha256": "3b29d754fc883b2cf98ef868560d84dac7ede92aafaa8fdc500e0745efb4618b",
+      "lines": 2
+    },
+    "python-clients/scripts/asr/__init__.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 129,
+      "sha256": "3b29d754fc883b2cf98ef868560d84dac7ede92aafaa8fdc500e0745efb4618b",
+      "lines": 2
+    },
+    "python-clients/scripts/asr/riva_streaming_asr_client.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 5749,
+      "sha256": "2591b14046b25e28295495775066dccb1e60686792a1edd771252ebe656c2943",
+      "lines": 135
+    },
+    "python-clients/scripts/asr/transcribe_file.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 6489,
+      "sha256": "fd697f77b9536a0d2d6b47122678d9e85e17a4e6a196f6ee7b4aedefe9df83e7",
+      "lines": 148
+    },
+    "python-clients/scripts/asr/transcribe_file_offline.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 3582,
+      "sha256": "f89d8fc0f7bdd040076c121be71255dc8b5f06108afd22003001d35bb4233141",
+      "lines": 91
+    },
+    "python-clients/scripts/asr/transcribe_mic.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 3440,
+      "sha256": "3d3dc8b8331c6a960ed749e786af49022adc377a240c0333a00572e5ec235ec7",
+      "lines": 93
+    },
+    "python-clients/scripts/nlp/__init__.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 129,
+      "sha256": "3b29d754fc883b2cf98ef868560d84dac7ede92aafaa8fdc500e0745efb4618b",
+      "lines": 2
+    },
+    "python-clients/scripts/nlp/punctuation_client.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 8961,
+      "sha256": "1f5f96f06191ef03afb95de24f64b6c90a2f8fc223a718e3226c8ee91dcb9bbb",
+      "lines": 170
+    },
+    "python-clients/scripts/nmt/__init__.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 131,
+      "sha256": "f1909428073e127c4c21acc3ea43fe2935b2e1d718f21a71531d36ea648cd37a",
+      "lines": 2
+    },
+    "python-clients/scripts/nmt/nmt.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 6444,
+      "sha256": "aa7eebc6e0712eb865d500d980140d7c2b03924ef746f489c78818319beb6c07",
+      "lines": 154
+    },
+    "python-clients/scripts/nmt/nmt_speech_to_speech.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 3817,
+      "sha256": "616abb3ff9ce6fbeb33d5986e74e0092a10e3eb39e8f98f33a5bf8c39bbe4de6",
+      "lines": 98
+    },
+    "python-clients/scripts/nmt/nmt_speech_to_text.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 3136,
+      "sha256": "28359222a3159f7805d59f1938f122356629f89ed6ea10c96bbcc4ca823f77d2",
+      "lines": 100
+    },
+    "python-clients/scripts/tts/__init__.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 129,
+      "sha256": "3b29d754fc883b2cf98ef868560d84dac7ede92aafaa8fdc500e0745efb4618b",
+      "lines": 2
+    },
+    "python-clients/scripts/tts/talk.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 8217,
+      "sha256": "605c920256cd1fac3d4e39757c00bf6281c76ef0fd3bb50214d907e409605261",
+      "lines": 192
+    },
+    "python-clients/tests/integration/README.md": {
+      "type": ".md",
+      "priorLabel": "vendored_third_party",
+      "size": 1215,
+      "sha256": "a788b36775d72f61b1e5786c5b0dfc19cb791ddaf1f8cd7d5c88d341ac1e69be",
+      "lines": 32
+    },
+    "python-clients/tests/integration/asr.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 1140,
+      "sha256": "52e34edd83711adab0e87315c470200ef2f1160773777f5e6471fca5cb92f0bf",
+      "lines": 33
+    },
+    "python-clients/tests/integration/export_server_vars.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 349,
+      "sha256": "102154368c195f664bfaf608cac12ec83cb297ea69c3e1998f3d76ae26710d20",
+      "lines": 14
+    },
+    "python-clients/tests/integration/helpers.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 407,
+      "sha256": "717df4f839446959f9762bbf4220343343bb82656b58e057854a4730b96e6cb0",
+      "lines": 13
+    },
+    "python-clients/tests/integration/init_server_cli_params.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 431,
+      "sha256": "e5e923491b266fd28a78be810e1f424e95281ead45fd7b49196de00b76cf6688",
+      "lines": 14
+    },
+    "python-clients/tests/integration/launch_all_scripts_testing.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 367,
+      "sha256": "d66fe7072ab228a3ceddfeea5a285abb3377b047a013a71e2877d09906da2859",
+      "lines": 16
+    },
+    "python-clients/tests/integration/nlp.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 1278,
+      "sha256": "729111a87ef19f4ab3248a5b8700da3b9a195e01846e46ab5065a5a7222fec3d",
+      "lines": 42
+    },
+    "python-clients/tests/integration/prepare_test_output_dir.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 261,
+      "sha256": "13671d3c2755de0fa1eb2d2ec55e162f13526cdcefbf8fcb51f4baa4708c73bc",
+      "lines": 7
+    },
+    "python-clients/tests/integration/test_functions.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 874,
+      "sha256": "d75b212d8e3a56e9d2f1697559bdcbec8999777805d893f177039fa9d32d39ba",
+      "lines": 26
+    },
+    "python-clients/tests/integration/tts.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 865,
+      "sha256": "41e239c4263ceb943c94d08d1420bb5edb4239d00ca736c4836315df43e04003",
+      "lines": 28
+    },
+    "python-clients/tests/integration/asr/define_test_control_vars.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 483,
+      "sha256": "b023cee7e08accc10837c42f9d484446ae5d4a53f4f4270ab96161462d050745",
+      "lines": 18
+    },
+    "python-clients/tests/integration/asr/test_functions.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 4869,
+      "sha256": "c81bbe108b233855a163f80ad68bde0a127ba5196575159c2181b4d147c4c9d1",
+      "lines": 135
+    },
+    "python-clients/tests/integration/asr/test_riva_streaming_asr_client.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 5013,
+      "sha256": "23c9c2084206dcd66589dc46f6b9412377ceb5a1b7fcaad97204fe69c1076717",
+      "lines": 126
+    },
+    "python-clients/tests/integration/asr/test_transcribe_file.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 2665,
+      "sha256": "81d75dac6d5133ef3894cd8b1f97842cf90b00472995b4e1c7e0e0acb7d234df",
+      "lines": 71
+    },
+    "python-clients/tests/integration/asr/test_transcribe_file_offline.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 668,
+      "sha256": "6ed166ea06bc9459d2f8520c0d016b371fe5faf81222089b09facec96699b4dd",
+      "lines": 18
+    },
+    "python-clients/tests/integration/asr/test_transcribe_mic.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 571,
+      "sha256": "d8795aaa0631677da52ee48d64d7b9822e9ca8924d85d2e484ef000997457de0",
+      "lines": 15
+    },
+    "python-clients/tests/integration/asr/reference_outputs/test_riva_streaming_asr_client/time_stamps_AntiBERTa.txt": {
+      "type": ".txt",
+      "priorLabel": "vendored_third_party",
+      "size": 1670,
+      "sha256": "05e2d8843560d61cd81f14785eb75fbc8fb47b3bf836b319f951539418db93da",
+      "lines": 28
+    },
+    "python-clients/tests/integration/nlp/test_eval_intent_slot.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 1804,
+      "sha256": "b8aa5f0d153f0eafe2701a50b52d453ba9017878924572020f0220c3101d250a",
+      "lines": 50
+    },
+    "python-clients/tests/integration/nlp/test_functions.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 1429,
+      "sha256": "01f6af6b7b62a929ce0bfa780ab9220fd9827c0df0e5e929c52931fcb748411f",
+      "lines": 43
+    },
+    "python-clients/tests/integration/nlp/test_intentslot_client.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 4569,
+      "sha256": "24b478f1dea0df5b23deb9e5737f16b7b59abfc572362e6120b3f0473394de03",
+      "lines": 143
+    },
+    "python-clients/tests/integration/nlp/test_ner_client.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 1502,
+      "sha256": "cf7fc970072262148fc6b9aee92c3bfc39f374a45593e33ca2fbeec8ab9bbf7e",
+      "lines": 53
+    },
+    "python-clients/tests/integration/nlp/test_punctuation_client.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 3623,
+      "sha256": "8700881c231cb9783202c417c4fd22c7bd3af4399931cf580e87b570159fef1a",
+      "lines": 101
+    },
+    "python-clients/tests/integration/nlp/test_qa_client.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 459,
+      "sha256": "25901ecfeac41ce1aca9dabce946636270944c25bbb0e4e64319b4599b273494",
+      "lines": 14
+    },
+    "python-clients/tests/integration/nlp/test_text_classify_client.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 642,
+      "sha256": "0d614101f97934bff53d48706c5cf0bb32ee847506da49df5ac2b1022d8ec20f",
+      "lines": 18
+    },
+    "python-clients/tests/integration/nlp/reference_outputs/eval_intent_slot_small_metrics.txt": {
+      "type": ".txt",
+      "priorLabel": "vendored_third_party",
+      "size": 930,
+      "sha256": "5883399688db5a42725e1edb31059d312753fae8f24c9e45bbdd960d95afcf26",
+      "lines": 20
+    },
+    "python-clients/tests/integration/tts/test_talk.sh": {
+      "type": ".sh",
+      "priorLabel": "vendored_third_party",
+      "size": 2910,
+      "sha256": "cf8f17d7d90ad856b6eee4601ee2a089a21cc296e7195e9c571aa80fdb766add",
+      "lines": 88
+    },
+    "python-clients/tests/integration/tts/reference_outputs/2_phrases.wav": {
+      "type": ".wav",
+      "priorLabel": "vendored_third_party",
+      "size": 279084,
+      "sha256": "1383e2e435efab5247c62e4b0601a511dbd60ef855d820ae9b61e20882982b47"
+    },
+    "python-clients/tests/unit/__init__.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 129,
+      "sha256": "3b29d754fc883b2cf98ef868560d84dac7ede92aafaa8fdc500e0745efb4618b",
+      "lines": 2
+    },
+    "python-clients/tests/unit/helpers.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 457,
+      "sha256": "a8bf58fee2f009d5c058dd0963289730dedc2aa24b3ea810befe659fd3fcfa2c",
+      "lines": 12
+    },
+    "python-clients/tests/unit/test_asr.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 3750,
+      "sha256": "108a67563f6c6748f10e6706f7b47b9ad2397da2a2ef1481602b2824a4e497cf",
+      "lines": 94
+    },
+    "python-clients/tests/unit/test_auth.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 764,
+      "sha256": "7e83411876adfb4c103ac52774374dddedf890354a678fdec87041c315291121",
+      "lines": 26
+    },
+    "python-clients/tests/unit/test_nlp.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 10576,
+      "sha256": "35250fa68c4caf3abc4d67c87b8aeb46e072c84b4cd0b0018eb6b6b06c834503",
+      "lines": 218
+    },
+    "python-clients/tests/unit/test_tts.py": {
+      "type": ".py",
+      "priorLabel": "vendored_third_party",
+      "size": 4307,
+      "sha256": "8dd071a0c690a8ecd510cc1013e74fffb082ec48f68db0d7a5e3c8bf14d47ead",
+      "lines": 117
+    },
+    "python-clients/tutorials/ASR.ipynb": {
+      "type": ".ipynb",
+      "priorLabel": "vendored_third_party",
+      "size": 15971,
+      "sha256": "cca67fbc14524ff12cc2e7140bfaa1591229428f1f1b34203e35342e60df7676",
+      "lines": 609
+    },
+    "python-clients/tutorials/NLP.ipynb": {
+      "type": ".ipynb",
+      "priorLabel": "vendored_third_party",
+      "size": 19747,
+      "sha256": "ec27501a713cb8498da0e66822dd14a23d091fd281580609d0be83c2eb10f157",
+      "lines": 651
+    },
+    "python-clients/tutorials/TTS.ipynb": {
+      "type": ".ipynb",
+      "priorLabel": "vendored_third_party",
+      "size": 9516,
+      "sha256": "83594719b47e0f5de53c60b0b15dda658cf2662b85b6f96f82354d690e9589a9",
+      "lines": 380
+    },
+    "scripts/commit_changes_to_github.sh": {
+      "type": ".sh",
+      "priorLabel": "developer_tooling",
+      "size": 6107,
+      "sha256": "b5c7b5949da25c5da6007e27513b6d16bf7b0d9944b8859c55dc0db8989cf81c",
+      "lines": 172
+    },
+    "server/.env.example": {
+      "type": ".example",
+      "priorLabel": "configuration",
+      "size": 0,
+      "private": true,
+      "mtime": 1764500542429113768
+    },
+    "server/index.ts": {
+      "type": ".ts",
+      "priorLabel": "legacy_backend",
+      "size": 1943,
+      "sha256": "c61d44125c53fe67cc4fdafc8efedcac59cc07c653faf4222b1864d8b93737e0",
+      "lines": 69
+    },
+    "server/routes.ts": {
+      "type": ".ts",
+      "priorLabel": "legacy_backend",
+      "size": 12661,
+      "sha256": "d990f243cf6335bf20a264545d227a0099fbfca5f78986a40b287ec668fa421a",
+      "lines": 378
+    },
+    "server/storage.ts": {
+      "type": ".ts",
+      "priorLabel": "legacy_backend",
+      "size": 949,
+      "sha256": "71d58b753a5ce72214b771c1fd2d6d8ce84a58293a97c8f5f5a898215e839556",
+      "lines": 38
+    },
+    "server/vite.ts": {
+      "type": ".ts",
+      "priorLabel": "legacy_backend",
+      "size": 2378,
+      "sha256": "829fd28ad0e7303ee52be8734b23e962a797d790e73f14bc45be4fbda83f6845",
+      "lines": 94
+    },
+    "shared/schema.ts": {
+      "type": ".ts",
+      "priorLabel": "shared_code",
+      "size": 533,
+      "sha256": "50a2d794c50fbb1790c2e3f17be3aadc3954700204b582c91322cf03ff528b4c",
+      "lines": 17
+    },
+    "shared/services/document-service.ts": {
+      "type": ".ts",
+      "priorLabel": "shared_code",
+      "size": 11905,
+      "sha256": "21fcb3162176e409880d67c44d52719bef1100374144d70a50214b20a54b3846",
+      "lines": 409
+    },
+    "shared/types/blob-stream.d.ts": {
+      "type": ".ts",
+      "priorLabel": "shared_code",
+      "size": 270,
+      "sha256": "09603f66a4509091b3070c58dca83c83350e171316018018181bcf1ef53480be",
+      "lines": 11
+    },
+    "shared/types/next.d.ts": {
+      "type": ".ts",
+      "priorLabel": "shared_code",
+      "size": 480,
+      "sha256": "abcc9cdcc8e30a7842d5bf37f6b082819705f2bb5cbe77dcb9c36ca284376098",
+      "lines": 23
+    }
+  }
+}

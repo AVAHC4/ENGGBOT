@@ -1,0 +1,3 @@
+# Acceptance gates
+
+Pass A compares paths, exact excerpt text, ranges, versions and branch conditions against the pinned working tree. Mark live outcomes unknown. Pass B walks through as a first-time learner, checking vocabulary, diagram keys, reasoning, counterexamples, prediction tasks and answers. Correct both before approval. Record reviews independently in reviews/. A verified chapter never promotes an entire source file. Keep pending intervals on either side of each partial explanation. Excluded bytes may still need an integration explanation. Maintain the register even when a new chapter covers an old concept.

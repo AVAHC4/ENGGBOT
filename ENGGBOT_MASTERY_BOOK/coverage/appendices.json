@@ -1,0 +1,219 @@
+[
+ {
+  "source": "MASTER_PROMPT.md#1682",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Complete technical glossary."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1683",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "HTML cheat sheet."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1684",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "CSS cheat sheet."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1685",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "JavaScript cheat sheet."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1686",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "TypeScript cheat sheet."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1687",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "React cheat sheet."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1688",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "SQL cheat sheet."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1689",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Java cheat sheet."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1690",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Python cheat sheet."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1691",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "C/C++ cheat sheet relevant to the project."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1692",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Bash cheat sheet."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1693",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Git cheat sheet."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1694",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "npm command reference."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1695",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "HTTP status code reference."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1696",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Complete API endpoint reference."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1697",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Complete database reference."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1698",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Environment variable reference using names only."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1699",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Complete dependency inventory."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1700",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "File and folder index."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1701",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Function and class index."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1702",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "React component index."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1703",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Custom hook index."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1704",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Browser API reference."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1705",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Architecture decision register."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1706",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Legacy code register."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1707",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Technical debt register."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1708",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Security review register."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1709",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Troubleshooting guide."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1710",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Project interview questions and answers."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1711",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Learning roadmap."
+ },
+ {
+  "source": "MASTER_PROMPT.md#1712",
+  "status": "planned",
+  "verification": "pending",
+  "explanation": null,
+  "name": "Recommended practice projects."
+ }
+]

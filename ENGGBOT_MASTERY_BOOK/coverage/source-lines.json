@@ -1,0 +1,7865 @@
+[
+ {
+  "source": ".env",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": ".env-val",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": ".env.example",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": ".env.local",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": ".gitignore",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 11,
+  "reason": null
+ },
+ {
+  "source": ".gitignore",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.10.md",
+  "first": 12,
+  "last": 15,
+  "reason": null,
+  "lessons": [
+   "00.10"
+  ]
+ },
+ {
+  "source": ".gitignore",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 16,
+  "last": 54,
+  "reason": null
+ },
+ {
+  "source": ".replit",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 50,
+  "reason": null
+ },
+ {
+  "source": ".vercelignore",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 11,
+  "reason": null
+ },
+ {
+  "source": "PROJECT_DESCRIPTION.md",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 118,
+  "reason": null
+ },
+ {
+  "source": "PROJECT_KNOWLEDGE.md",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 99,
+  "reason": null
+ },
+ {
+  "source": "README.md",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 141,
+  "reason": null
+ },
+ {
+  "source": "SETUP.md",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 49,
+  "reason": null
+ },
+ {
+  "source": "ai-chat.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 389,
+  "reason": null
+ },
+ {
+  "source": "autogit.py",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 154,
+  "reason": null
+ },
+ {
+  "source": "background-paths.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 71,
+  "reason": null
+ },
+ {
+  "source": "beams-background.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 194,
+  "reason": null
+ },
+ {
+  "source": "create-function.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 80,
+  "reason": null
+ },
+ {
+  "source": "create-team-tables.sql",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 207,
+  "reason": null
+ },
+ {
+  "source": "drizzle.config.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 14,
+  "reason": null
+ },
+ {
+  "source": "multimodal-input.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 337,
+  "reason": null
+ },
+ {
+  "source": "package-lock.json",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 27909,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "package-lock.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.11.md",
+  "first": 27910,
+  "last": 27911,
+  "reason": "upstream or generated, review integration",
+  "lessons": [
+   "00.11"
+  ]
+ },
+ {
+  "source": "package-lock.json",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 27912,
+  "last": 29664,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "package.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 9,
+  "reason": null
+ },
+ {
+  "source": "package.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.12.md",
+  "first": 10,
+  "last": 12,
+  "reason": null,
+  "lessons": [
+   "00.12"
+  ]
+ },
+ {
+  "source": "package.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.16.md",
+  "first": 13,
+  "last": 13,
+  "reason": null,
+  "lessons": [
+   "00.16"
+  ]
+ },
+ {
+  "source": "package.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 14,
+  "last": 139,
+  "reason": null
+ },
+ {
+  "source": "package.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.11.md",
+  "first": 140,
+  "last": 140,
+  "reason": null,
+  "lessons": [
+   "00.11"
+  ]
+ },
+ {
+  "source": "package.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 141,
+  "last": 144,
+  "reason": null
+ },
+ {
+  "source": "package.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.11.md",
+  "first": 145,
+  "last": 145,
+  "reason": null,
+  "lessons": [
+   "00.11"
+  ]
+ },
+ {
+  "source": "package.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 146,
+  "last": 147,
+  "reason": null
+ },
+ {
+  "source": "postcss.config.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 6,
+  "reason": null
+ },
+ {
+  "source": "render.yaml",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 22,
+  "reason": null
+ },
+ {
+  "source": "replit.nix",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 5,
+  "reason": null
+ },
+ {
+  "source": "requirements_filtered.txt",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 39,
+  "reason": null
+ },
+ {
+  "source": "setup-team-db.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 76,
+  "reason": null
+ },
+ {
+  "source": "tailwind.config.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 94,
+  "reason": null
+ },
+ {
+  "source": "test-riva.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 101,
+  "reason": null
+ },
+ {
+  "source": "test.cpp",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 30,
+  "reason": null
+ },
+ {
+  "source": "test.txt",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": null
+ },
+ {
+  "source": "theme.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 6,
+  "reason": null
+ },
+ {
+  "source": "tsconfig.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 6,
+  "reason": null
+ },
+ {
+  "source": "tsconfig.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.06.md",
+  "first": 7,
+  "last": 11,
+  "reason": null,
+  "lessons": [
+   "02.06"
+  ]
+ },
+ {
+  "source": "tsconfig.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 12,
+  "last": 23,
+  "reason": null
+ },
+ {
+  "source": "vercel.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2,
+  "reason": null
+ },
+ {
+  "source": "vercel.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.16.md",
+  "first": 3,
+  "last": 5,
+  "reason": null,
+  "lessons": [
+   "00.16"
+  ]
+ },
+ {
+  "source": "vercel.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 6,
+  "last": 7,
+  "reason": null
+ },
+ {
+  "source": "vercel.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.13.md",
+  "first": 8,
+  "last": 9,
+  "reason": null,
+  "lessons": [
+   "00.13"
+  ]
+ },
+ {
+  "source": "vercel.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 10,
+  "last": 59,
+  "reason": null
+ },
+ {
+  "source": "vercel.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.16.md",
+  "first": 60,
+  "last": 61,
+  "reason": null,
+  "lessons": [
+   "00.16"
+  ]
+ },
+ {
+  "source": "vercel.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 62,
+  "last": 130,
+  "reason": null
+ },
+ {
+  "source": "vite.config.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 5,
+  "reason": null
+ },
+ {
+  "source": "vite.config.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.07.md",
+  "first": 6,
+  "last": 7,
+  "reason": null,
+  "lessons": [
+   "00.07"
+  ]
+ },
+ {
+  "source": "vite.config.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 8,
+  "last": 10,
+  "reason": null
+ },
+ {
+  "source": "vite.config.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.06.md",
+  "first": 11,
+  "last": 11,
+  "reason": null,
+  "lessons": [
+   "00.06"
+  ]
+ },
+ {
+  "source": "vite.config.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 12,
+  "last": 12,
+  "reason": null
+ },
+ {
+  "source": "vite.config.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.16.md",
+  "first": 13,
+  "last": 17,
+  "reason": null,
+  "lessons": [
+   "00.16"
+  ]
+ },
+ {
+  "source": "vite.config.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 18,
+  "last": 19,
+  "reason": null
+ },
+ {
+  "source": "vite.config.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.07.md",
+  "first": 20,
+  "last": 21,
+  "reason": null,
+  "lessons": [
+   "00.07"
+  ]
+ },
+ {
+  "source": "vite.config.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 22,
+  "last": 25,
+  "reason": null
+ },
+ {
+  "source": "vite.config.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.12.md",
+  "first": 26,
+  "last": 29,
+  "reason": null,
+  "lessons": [
+   "00.12"
+  ]
+ },
+ {
+  "source": "vite.config.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 30,
+  "last": 47,
+  "reason": null
+ },
+ {
+  "source": ".cursor/mcp.json",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": ".vscode/settings.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 3,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/.env.example",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": "AI_UI/.env.local",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": "AI_UI/.eslintrc.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 3,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/.gitignore",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 42,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/README.md",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 38,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/components.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/eslint.config.mjs",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 17,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/index.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 7,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/index.html",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.03.md",
+  "first": 8,
+  "last": 11,
+  "reason": null,
+  "lessons": [
+   "01.03"
+  ]
+ },
+ {
+  "source": "AI_UI/index.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 12,
+  "last": 20,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/index.html",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.04.md",
+  "first": 21,
+  "last": 27,
+  "reason": null,
+  "lessons": [
+   "01.04"
+  ]
+ },
+ {
+  "source": "AI_UI/index.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 28,
+  "last": 64,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/nav-user.tsx.bak",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 98,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/next-env.d.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 5,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/next.config.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 86,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/package-lock.json",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 15233,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "AI_UI/package-lock.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.11.md",
+  "first": 15234,
+  "last": 15235,
+  "reason": "upstream or generated, review integration",
+  "lessons": [
+   "00.11"
+  ]
+ },
+ {
+  "source": "AI_UI/package-lock.json",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 15236,
+  "last": 16504,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "AI_UI/package.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 5,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/package.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.12.md",
+  "first": 6,
+  "last": 6,
+  "reason": null,
+  "lessons": [
+   "00.12"
+  ]
+ },
+ {
+  "source": "AI_UI/package.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 7,
+  "last": 93,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/package.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.11.md",
+  "first": 94,
+  "last": 94,
+  "reason": null,
+  "lessons": [
+   "00.11"
+  ]
+ },
+ {
+  "source": "AI_UI/package.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 95,
+  "last": 98,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/postcss.config.mjs",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 5,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/speech_recognition.py",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 198,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/test.java",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.04.md",
+  "first": 1,
+  "last": 5,
+  "reason": null,
+  "lessons": [
+   "00.04"
+  ]
+ },
+ {
+  "source": "AI_UI/tsconfig.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 27,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/tsconfig.tsbuildinfo",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "AI_UI/vercel.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/vercel.json",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.16.md",
+  "first": 3,
+  "last": 5,
+  "reason": null,
+  "lessons": [
+   "00.16"
+  ]
+ },
+ {
+  "source": "AI_UI/vercel.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 6,
+  "last": 6,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/java-runner/build/com/enggbot/Bridge.class",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$BridgeInputStream.class",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$BridgeOutputStream.class",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$ByteArrayClassLoader.class",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$ByteArrayOutputObject.class",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$InMemoryFileManager.class",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$SourceSpec.class",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/java-runner/build/com/enggbot/InMemoryRunner$StringSourceObject.class",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/java-runner/build/com/enggbot/InMemoryRunner.class",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/java-runner/src/com/enggbot/Bridge.java",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 22,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/java-runner/src/com/enggbot/InMemoryRunner.java",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 870,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/JSCPP.min.js",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "AI_UI/public/file.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/globe.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/icon.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 11,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/next.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/sw.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 70,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/vercel.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/window.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/workers/cWorker.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 244,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/workers/cWorkerInteractive.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 180,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/workers/java-runner.jar",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/public/workers/javaWorker.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 266,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/workers/pythonWorker.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 460,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/workers/tinyasr/tinyasr-helper.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 39,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/workers/tinyasr/tinyasr-mt-relaxed.wasm",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/public/workers/tinyasr/tinyasr-mt.wasm",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/public/workers/tinyasr/tinyasr-pcm-worklet.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 51,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/workers/tinyasr/tinyasr-relaxed.wasm",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/public/workers/tinyasr/tinyasr-worker.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 267,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/public/workers/tinyasr/tinyasr.wasm",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/reports/nlp_progress_results.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 185,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/scripts/build-java-runner.sh",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 3,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/scripts/build-java-runner.sh",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.08.md",
+  "first": 4,
+  "last": 6,
+  "reason": null,
+  "lessons": [
+   "00.08"
+  ]
+ },
+ {
+  "source": "AI_UI/scripts/build-java-runner.sh",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 7,
+  "last": 20,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/scripts/nlp_progress_demo.mjs",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 244,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/scripts/verify_engineering.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 69,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/scripts/verify_plotly.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 69,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/favicon.ico",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/src/app/globals.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 490,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/layout.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 86,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 54,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/sidebar-fixes.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 111,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/AI_UI/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 70,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/google/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 51,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/google/callback/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 101,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/login-password/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 69,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/otp/send/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 57,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/otp/verify/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 149,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/reset-password/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 101,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/auth/status/route.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.16.md",
+  "first": 1,
+  "last": 7,
+  "reason": null,
+  "lessons": [
+   "00.16"
+  ]
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 142,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 79,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.03.md",
+  "first": 80,
+  "last": 80,
+  "reason": null,
+  "lessons": [
+   "00.03"
+  ]
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.03.md",
+  "first": 81,
+  "last": 81,
+  "reason": null,
+  "lessons": [
+   "00.03",
+   "01.07"
+  ]
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.07.md",
+  "first": 82,
+  "last": 82,
+  "reason": null,
+  "lessons": [
+   "01.07"
+  ]
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 83,
+  "last": 86,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.13.md",
+  "first": 87,
+  "last": 94,
+  "reason": null,
+  "lessons": [
+   "01.13"
+  ]
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 95,
+  "last": 123,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.03.md",
+  "first": 124,
+  "last": 126,
+  "reason": null,
+  "lessons": [
+   "00.03"
+  ]
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 127,
+  "last": 189,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.07.md",
+  "first": 190,
+  "last": 190,
+  "reason": null,
+  "lessons": [
+   "01.07",
+   "01.08"
+  ]
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.08.md",
+  "first": 191,
+  "last": 198,
+  "reason": null,
+  "lessons": [
+   "01.08"
+  ]
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 199,
+  "last": 294,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.08.md",
+  "first": 295,
+  "last": 297,
+  "reason": null,
+  "lessons": [
+   "01.08"
+  ]
+ },
+ {
+  "source": "AI_UI/src/app/api/chat/stream/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 298,
+  "last": 432,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/compile/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 16,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 104,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 198,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/conversations/[id]/messages/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 108,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/document-generation/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 14,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/files/process/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 75,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/files/process/route.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.05.md",
+  "first": 76,
+  "last": 77,
+  "reason": null,
+  "lessons": [
+   "02.05"
+  ]
+ },
+ {
+  "source": "AI_UI/src/app/api/files/process/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 78,
+  "last": 424,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/health/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 8,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/invites/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 46,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/invites/[inviteId]/accept/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 57,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/invites/[inviteId]/decline/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 43,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 120,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 162,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 118,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 172,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/projects/[id]/conversations/[convId]/messages/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 109,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/settings/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 101,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 82,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 36,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/archive/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 36,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/invites/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 64,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/members/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 55,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/members/[email]/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 60,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/messages/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 80,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/messages/[messageId]/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 58,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/stream/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 76,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/[id]/unarchive/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 36,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/teams/archived/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 45,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/api/transcribe/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 132,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/compiler/metadata.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 7,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/compiler/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 11,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/layout.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 15,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 17,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/profile-form.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 280,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/settings-layout-content.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 56,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/account/account-form.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 364,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/account/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 290,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/appearance/appearance-form.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 482,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/appearance/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 18,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/components/sidebar-nav.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 44,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/display/display-form.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 231,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/display/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 17,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/notifications/notifications-form.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 338,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/examples/forms/notifications/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 17,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/project/[projectId]/client-page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 360,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/project/[projectId]/loading.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 27,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/project/[projectId]/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 19,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/project/[projectId]/c/[conversationId]/client-page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 138,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/project/[projectId]/c/[conversationId]/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/team/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 9,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/terms/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 256,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/test-dynamic/[id]/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 14,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/app/test-popover/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 53,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/calendar-22.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 49,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/calendar-demo.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 19,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/chat-interface.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 333,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/chat-interface.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.18.md",
+  "first": 334,
+  "last": 334,
+  "reason": null,
+  "lessons": [
+   "01.18"
+  ]
+ },
+ {
+  "source": "AI_UI/src/components/chat-interface.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 335,
+  "last": 354,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/client-code-editor.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 99,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/client-compiler.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 39,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/code-editor.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 147,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/compiler.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 812,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/conversation-sidebar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 449,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/background/background-renderer.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 52,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/blocks/sidebar-wrapper.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 13,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/blocks/sidebar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 762,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/dialogs/add-team-member-dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 107,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/layout/app-sidebar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1468,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/layout/nav-documents.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 39,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/layout/nav-main.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 36,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/layout/nav-secondary.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 42,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/layout/nav-team.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 80,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/layout/nav-user.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 131,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/layout/nav-user.tsx.bak",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 119,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/layout/profile-visibility-fixer.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 105,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/liquid-glass/glass-menu.module.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 123,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 13,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "first": 14,
+  "last": 14,
+  "reason": null,
+  "lessons": [
+   "01.06"
+  ]
+ },
+ {
+  "source": "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 15,
+  "last": 23,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "first": 24,
+  "last": 24,
+  "reason": null,
+  "lessons": [
+   "01.06"
+  ]
+ },
+ {
+  "source": "AI_UI/src/components/liquid-glass/glass-menu.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 25,
+  "last": 65,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/teams/add-people-dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 121,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/teams/archived-teams-dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 126,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/teams/chat-interface.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 824,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/teams/desktop-teams-layout.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 192,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/teams/image-crop-dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 238,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/teams/team-management-dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 606,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/teams/teams-section.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 152,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/teams/teams-sidebar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 482,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/ai-text-loading.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 74,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/ai-voice-input.tsx.bak",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 145,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/alert-dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 138,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/avatar-group.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 149,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/avatar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 53,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/badge.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 36,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/button.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 61,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/calendar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 87,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/card.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 92,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/chat-input.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 98,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/chat-input.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.18.md",
+  "first": 99,
+  "last": 99,
+  "reason": null,
+  "lessons": [
+   "01.18"
+  ]
+ },
+ {
+  "source": "AI_UI/src/components/ui/chat-input.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 100,
+  "last": 139,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/chat-input.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.04.md",
+  "first": 140,
+  "last": 154,
+  "reason": null,
+  "lessons": [
+   "02.04"
+  ]
+ },
+ {
+  "source": "AI_UI/src/components/ui/chat-input.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 155,
+  "last": 730,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/chat-message-list.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 103,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/chat-message.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 578,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/checkbox.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 30,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/code-block.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 519,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/command.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 177,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 122,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/dropdown-menu.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 258,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/enggbot-logo.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 25,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/flickering-grid.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 196,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/form.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 154,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/input.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/label.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 24,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/loader.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 242,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/loading.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 184,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/message.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 94,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/popover.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 40,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/profile-card.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 200,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/radio-group.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 45,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/scroll-area.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 46,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/scroll-progress.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 49,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/select.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 185,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/separator.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 28,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/sheet.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 140,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/skeleton.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 15,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/slider.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 63,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/switch.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 26,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/tabs.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 53,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/text-generate-effect.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 198,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/textarea.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 17,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/theme-switch.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 136,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/theme-toggle.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 40,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/toast.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 129,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/toaster.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 26,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/tooltip.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 39,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/components/ui/voice-input-modal.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 80,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/avatar-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 146,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/background-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 178,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 6,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.02.md",
+  "first": 7,
+  "last": 12,
+  "reason": null,
+  "lessons": [
+   "02.02"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 13,
+  "last": 14,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.02.md",
+  "first": 15,
+  "last": 20,
+  "reason": null,
+  "lessons": [
+   "02.02"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 21,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.02.md",
+  "first": 22,
+  "last": 28,
+  "reason": null,
+  "lessons": [
+   "02.02"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 29,
+  "last": 29,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.02.md",
+  "first": 30,
+  "last": 31,
+  "reason": null,
+  "lessons": [
+   "02.02"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 32,
+  "last": 63,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.02.md",
+  "first": 64,
+  "last": 64,
+  "reason": null,
+  "lessons": [
+   "02.02"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.01.md",
+  "first": 65,
+  "last": 68,
+  "reason": null,
+  "lessons": [
+   "02.01"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 69,
+  "last": 316,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.12.md",
+  "first": 317,
+  "last": 318,
+  "reason": null,
+  "lessons": [
+   "01.12"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 319,
+  "last": 359,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.18.md",
+  "first": 360,
+  "last": 367,
+  "reason": null,
+  "lessons": [
+   "01.18"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 368,
+  "last": 374,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.16.md",
+  "first": 375,
+  "last": 391,
+  "reason": null,
+  "lessons": [
+   "01.16"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 392,
+  "last": 392,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.16.md",
+  "first": 393,
+  "last": 400,
+  "reason": null,
+  "lessons": [
+   "01.16"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 401,
+  "last": 405,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.13.md",
+  "first": 406,
+  "last": 407,
+  "reason": null,
+  "lessons": [
+   "01.13"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 408,
+  "last": 444,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.12.md",
+  "first": 445,
+  "last": 449,
+  "reason": null,
+  "lessons": [
+   "01.12"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 450,
+  "last": 459,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.17.md",
+  "first": 460,
+  "last": 466,
+  "reason": null,
+  "lessons": [
+   "01.17"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.16.md",
+  "first": 467,
+  "last": 467,
+  "reason": null,
+  "lessons": [
+   "01.16",
+   "01.17"
+  ]
+ },
+ {
+  "source": "AI_UI/src/context/chat-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 468,
+  "last": 1009,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/font-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 169,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/context/language-context.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 75,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/fonts/Geist-Variable.woff2",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/src/fonts/GeistMono-Variable.woff2",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/src/hooks/use-auto-scroll.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 134,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/hooks/use-mobile.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 19,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/hooks/use-toast.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 194,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/auth-helpers.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 212,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/bundler.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 10,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/bundler.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.11.md",
+  "first": 11,
+  "last": 19,
+  "reason": null,
+  "lessons": [
+   "01.11"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/bundler.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 20,
+  "last": 20,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/bundler.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.11.md",
+  "first": 21,
+  "last": 25,
+  "reason": null,
+  "lessons": [
+   "01.11"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/bundler.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 26,
+  "last": 206,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/image-utils.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 39,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/judge0.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 274,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/password-reset-token.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 82,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/storage.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 59,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/storage.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.10.md",
+  "first": 60,
+  "last": 60,
+  "reason": null,
+  "lessons": [
+   "01.10"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/storage.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 61,
+  "last": 86,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/storage.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.10.md",
+  "first": 87,
+  "last": 89,
+  "reason": null,
+  "lessons": [
+   "01.10"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/storage.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 90,
+  "last": 99,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/storage.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.10.md",
+  "first": 100,
+  "last": 104,
+  "reason": null,
+  "lessons": [
+   "01.10"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/storage.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 105,
+  "last": 358,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/storage.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.17.md",
+  "first": 359,
+  "last": 365,
+  "reason": null,
+  "lessons": [
+   "01.17"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/storage.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 366,
+  "last": 1424,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/supabase-admin.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 53,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/supabase-client.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 19,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/supabase.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 39,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/teams-api.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 147,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/theme-animations.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 108,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/tinyasr.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 9,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/tinyasr.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.04.md",
+  "first": 10,
+  "last": 14,
+  "reason": null,
+  "lessons": [
+   "02.04"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/tinyasr.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 15,
+  "last": 28,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/tinyasr.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.05.md",
+  "first": 29,
+  "last": 34,
+  "reason": null,
+  "lessons": [
+   "02.05"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/tinyasr.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 35,
+  "last": 41,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/tinyasr.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.05.md",
+  "first": 42,
+  "last": 42,
+  "reason": null,
+  "lessons": [
+   "00.05"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/tinyasr.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 43,
+  "last": 51,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/tinyasr.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.07.md",
+  "first": 52,
+  "last": 55,
+  "reason": null,
+  "lessons": [
+   "01.07"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/tinyasr.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 56,
+  "last": 407,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/tinyasr.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.05.md",
+  "first": 408,
+  "last": 410,
+  "reason": null,
+  "lessons": [
+   "00.05"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/tinyasr.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 411,
+  "last": 677,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/translations.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 139,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/user.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 28,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/utils.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 54,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/wandbox.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 185,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/web-search.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 46,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/whisper-preloader.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 119,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/ai/openrouter-client.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 17,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/ai/openrouter-client.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.09.md",
+  "first": 18,
+  "last": 19,
+  "reason": null,
+  "lessons": [
+   "01.09"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/ai/openrouter-client.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 20,
+  "last": 20,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/ai/openrouter-client.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.08.md",
+  "first": 21,
+  "last": 21,
+  "reason": null,
+  "lessons": [
+   "01.08"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/ai/openrouter-client.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 22,
+  "last": 33,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/ai/openrouter-client.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.09.md",
+  "first": 34,
+  "last": 39,
+  "reason": null,
+  "lessons": [
+   "01.09"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/ai/openrouter-client.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 40,
+  "last": 247,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/ai/openrouter-client.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.09.md",
+  "first": 248,
+  "last": 248,
+  "reason": null,
+  "lessons": [
+   "01.09"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/ai/openrouter-client.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 249,
+  "last": 251,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/ai/openrouter-client.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.17.md",
+  "first": 252,
+  "last": 254,
+  "reason": null,
+  "lessons": [
+   "01.17"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/ai/openrouter-client.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 255,
+  "last": 368,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/ai/predefined-answers.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 505,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/ai/predefined-answers.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.13.md",
+  "first": 506,
+  "last": 509,
+  "reason": null,
+  "lessons": [
+   "01.13"
+  ]
+ },
+ {
+  "source": "AI_UI/src/lib/ai/predefined-answers.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 510,
+  "last": 520,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/ai/preload-client.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 83,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/ai/response-middleware.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 230,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/executors/cExecutor.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 229,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/executors/javaExecutor.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 450,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/executors/javascriptExecutor.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 232,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/executors/pythonExecutor.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 394,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/executors/rustExecutor.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 39,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/lib/prompts/engineering-prompt.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 52,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/pages/_document.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 33,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/providers/theme-provider.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/registry/new-york/hooks/use-toast.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 188,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/styles/chatgpt-theme.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 914,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/types/blob-stream.d.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/types/pdf-parse.d.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.05.md",
+  "first": 1,
+  "last": 15,
+  "reason": null,
+  "lessons": [
+   "02.05"
+  ]
+ },
+ {
+  "source": "AI_UI/src/types/pdf-parse.d.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 16,
+  "last": 16,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/types/react-plotly.d.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 22,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/src/types/tesseract.d.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/supabase/conversations_schema.sql",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 76,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/supabase/email_auth_migration.sql",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 16,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/supabase/projects_schema.sql",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 105,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/supabase/teams_schema.sql",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 182,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/supabase/user_settings_schema.sql",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 48,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/supabase/migrations/20240101000000_create_profiles.sql",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 42,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/supabase/migrations/20260725000000_add_conversation_pinning.sql",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 6,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/.gitignore",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 27,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/ENV_EXAMPLE.txt",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/next-env.d.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 5,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/next.config.mjs",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 14,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/package-lock.json",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 4021,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/package.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 73,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/pnpm-lock.yaml",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 5,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/postcss.config.mjs",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 8,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/tsconfig.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 27,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/tsconfig.tsbuildinfo",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/app/globals.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 127,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/app/layout.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 41,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/app/page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 9,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/app/api/transcribe/route.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 101,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/add-people-dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 237,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/chat-interface.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 399,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/desktop-teams-layout.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 100,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/image-crop-dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 236,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/team-management-dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 396,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/teams-flicker-background.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 23,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/teams-section.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 117,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/teams-sidebar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 134,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/theme-provider.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 11,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/accordion.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 66,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert-dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 157,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/alert.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 66,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/aspect-ratio.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 11,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/avatar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 53,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/badge.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 46,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/breadcrumb.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 109,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/button.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 59,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/calendar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 213,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/card.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 92,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/carousel.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 241,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/chart.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 353,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/checkbox.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 32,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/collapsible.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 33,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/command.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 184,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/context-menu.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 252,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 143,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/drawer.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 135,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/dropdown-menu.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 257,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/form.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 167,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/hover-card.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 44,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/input-otp.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 77,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/input.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/label.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 24,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/menubar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 276,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/navigation-menu.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 168,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/pagination.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 127,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/popover.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 48,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/progress.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 31,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/radio-group.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 45,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/resizable.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 56,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/scroll-area.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 58,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/select.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 185,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/separator.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 28,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sheet.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 139,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sidebar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 726,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/skeleton.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 13,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/slider.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 63,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/sonner.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 25,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/switch.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 31,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/table.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 116,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/tabs.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 66,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/textarea.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 18,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/toast.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 129,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/toaster.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 35,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/toggle-group.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 73,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/toggle.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 47,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/tooltip.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 61,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/use-mobile.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 19,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/components/ui/use-toast.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 194,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/hooks/use-mobile.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 19,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/hooks/use-toast.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 194,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/lib/utils.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 6,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/public/placeholder-logo.png",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/public/placeholder-logo.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/public/placeholder-user.jpg",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/public/placeholder.jpg",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/public/placeholder.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": null
+ },
+ {
+  "source": "AI_UI/whatsapp-teams/styles/globals.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 123,
+  "reason": null
+ },
+ {
+  "source": "ENGGBOT/data/documents/.gitkeep",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": 0,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "ENGGBOT/data/processed/.gitkeep",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": 0,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "ENGGBOT/data/vectordb/.gitkeep",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": 0,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "api/.env",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": "api/.env copy",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": "api/.env.example",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": "api/.env.fixed",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": "api/.env.local",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": "api/api-auth.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 57,
+  "reason": null
+ },
+ {
+  "source": "api/api-main.js",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 48,
+  "reason": null
+ },
+ {
+  "source": "api/check_db.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 29,
+  "reason": null
+ },
+ {
+  "source": "api/index.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 225,
+  "reason": null
+ },
+ {
+  "source": "api/index.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.09.md",
+  "first": 226,
+  "last": 227,
+  "reason": null,
+  "lessons": [
+   "00.09"
+  ]
+ },
+ {
+  "source": "api/index.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 228,
+  "last": 236,
+  "reason": null
+ },
+ {
+  "source": "api/package-lock.json",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2196,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "api/package.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 39,
+  "reason": null
+ },
+ {
+  "source": "api/tsconfig.json",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 24,
+  "reason": null
+ },
+ {
+  "source": "api/user.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 32,
+  "reason": null
+ },
+ {
+  "source": "api/auth/email.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 257,
+  "reason": null
+ },
+ {
+  "source": "api/auth/google.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 377,
+  "reason": null
+ },
+ {
+  "source": "api/auth/google.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.15.md",
+  "first": 378,
+  "last": 382,
+  "reason": null,
+  "lessons": [
+   "00.15"
+  ]
+ },
+ {
+  "source": "api/auth/google.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 383,
+  "last": 391,
+  "reason": null
+ },
+ {
+  "source": "api/auth/password.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 268,
+  "reason": null
+ },
+ {
+  "source": "api/auth/status.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 43,
+  "reason": null
+ },
+ {
+  "source": "api/auth/test.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 47,
+  "reason": null
+ },
+ {
+  "source": "api/db/schema.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 12,
+  "reason": null
+ },
+ {
+  "source": "api/lib/supabase.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 31,
+  "reason": null
+ },
+ {
+  "source": "attached_assets/animated-group.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 127,
+  "reason": null
+ },
+ {
+  "source": "attached_assets/content-3.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 47,
+  "reason": null
+ },
+ {
+  "source": "attached_assets/features-8.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 235,
+  "reason": null
+ },
+ {
+  "source": "attached_assets/hero-section.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 279,
+  "reason": null
+ },
+ {
+  "source": "attached_assets/hero5-header.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 106,
+  "reason": null
+ },
+ {
+  "source": "attached_assets/image_1742147223374.png",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "attached_assets/logo.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 26,
+  "reason": null
+ },
+ {
+  "source": "attached_assets/text-effect.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 268,
+  "reason": null
+ },
+ {
+  "source": "client/.env",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": "client/.env.example",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": "client/chat.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 8,
+  "reason": null
+ },
+ {
+  "source": "client/chat.html",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.01.md",
+  "first": 9,
+  "last": 10,
+  "reason": null,
+  "lessons": [
+   "01.01"
+  ]
+ },
+ {
+  "source": "client/chat.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 11,
+  "last": 22,
+  "reason": null
+ },
+ {
+  "source": "client/index.html",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.01.md",
+  "first": 1,
+  "last": 2,
+  "reason": null,
+  "lessons": [
+   "01.01"
+  ]
+ },
+ {
+  "source": "client/index.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 3,
+  "last": 4,
+  "reason": null
+ },
+ {
+  "source": "client/index.html",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.03.md",
+  "first": 5,
+  "last": 5,
+  "reason": null,
+  "lessons": [
+   "00.03"
+  ]
+ },
+ {
+  "source": "client/index.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 6,
+  "last": 7,
+  "reason": null
+ },
+ {
+  "source": "client/index.html",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.01.md",
+  "first": 8,
+  "last": 10,
+  "reason": null,
+  "lessons": [
+   "01.01"
+  ]
+ },
+ {
+  "source": "client/index.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 11,
+  "last": 12,
+  "reason": null
+ },
+ {
+  "source": "client/index.html",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.13.md",
+  "first": 13,
+  "last": 13,
+  "reason": null,
+  "lessons": [
+   "00.13"
+  ]
+ },
+ {
+  "source": "client/index.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 14,
+  "last": 75,
+  "reason": null
+ },
+ {
+  "source": "client/index.html",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.14.md",
+  "first": 76,
+  "last": 77,
+  "reason": null,
+  "lessons": [
+   "00.14"
+  ]
+ },
+ {
+  "source": "client/index.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 78,
+  "last": 151,
+  "reason": null
+ },
+ {
+  "source": "client/index.html",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.06.md",
+  "first": 152,
+  "last": 152,
+  "reason": null,
+  "lessons": [
+   "00.06"
+  ]
+ },
+ {
+  "source": "client/index.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 153,
+  "last": 155,
+  "reason": null
+ },
+ {
+  "source": "client/components/DocumentGenerator.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 160,
+  "reason": null
+ },
+ {
+  "source": "client/public/200.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "client/public/404.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 99,
+  "reason": null
+ },
+ {
+  "source": "client/public/_redirects",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": null
+ },
+ {
+  "source": "client/public/chat.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 84,
+  "reason": null
+ },
+ {
+  "source": "client/public/favicon.ico",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "client/public/google-auth.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 96,
+  "reason": null
+ },
+ {
+  "source": "client/public/icon.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 11,
+  "reason": null
+ },
+ {
+  "source": "client/public/api/hello.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "client/public/api/auth/google.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 16,
+  "reason": null
+ },
+ {
+  "source": "client/public/api/auth/status.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "client/public/api/auth/google/callback.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 16,
+  "reason": null
+ },
+ {
+  "source": "client/public/chat/index.html",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 82,
+  "reason": null
+ },
+ {
+  "source": "client/src/App.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 5,
+  "reason": null
+ },
+ {
+  "source": "client/src/App.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.07.md",
+  "first": 6,
+  "last": 6,
+  "reason": null,
+  "lessons": [
+   "00.07"
+  ]
+ },
+ {
+  "source": "client/src/App.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 7,
+  "last": 38,
+  "reason": null
+ },
+ {
+  "source": "client/src/App.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.09.md",
+  "first": 39,
+  "last": 39,
+  "reason": null,
+  "lessons": [
+   "00.09"
+  ]
+ },
+ {
+  "source": "client/src/App.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.15.md",
+  "first": 40,
+  "last": 45,
+  "reason": null,
+  "lessons": [
+   "00.15"
+  ]
+ },
+ {
+  "source": "client/src/App.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 46,
+  "last": 83,
+  "reason": null
+ },
+ {
+  "source": "client/src/App.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.07.md",
+  "first": 84,
+  "last": 84,
+  "reason": null,
+  "lessons": [
+   "00.07"
+  ]
+ },
+ {
+  "source": "client/src/App.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 85,
+  "last": 141,
+  "reason": null
+ },
+ {
+  "source": "client/src/index.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 74,
+  "reason": null
+ },
+ {
+  "source": "client/src/main.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.06.md",
+  "first": 1,
+  "last": 4,
+  "reason": null,
+  "lessons": [
+   "00.06"
+  ]
+ },
+ {
+  "source": "client/src/main.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 5,
+  "last": 5,
+  "reason": null
+ },
+ {
+  "source": "client/src/main.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.14.md",
+  "first": 6,
+  "last": 10,
+  "reason": null,
+  "lessons": [
+   "00.14"
+  ]
+ },
+ {
+  "source": "client/src/assets/auth/OFL.txt",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 93,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/google-sans.woff2",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "client/src/assets/auth/icon-github-white.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 10,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/icon-github.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 10,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/icon-google.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 14,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/logoipsum-muted-1.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 17,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/logoipsum-muted-2.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 13,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/logoipsum-muted-3.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 12,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/logoipsum-muted-4.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 15,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/logoipsum-muted-5.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/logoipsum-muted-white-1.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 17,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/logoipsum-muted-white-2.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 13,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/logoipsum-muted-white-3.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 12,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/logoipsum-muted-white-4.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 15,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/logoipsum-muted-white-5.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "client/src/assets/auth/shadcn-space.svg",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 7,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/RivaTest.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 113,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ThemeToggle.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 9,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ThemeToggle.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.14.md",
+  "first": 10,
+  "last": 17,
+  "reason": null,
+  "lessons": [
+   "01.14"
+  ]
+ },
+ {
+  "source": "client/src/components/ThemeToggle.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 18,
+  "last": 43,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ThemeToggle.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.02.md",
+  "first": 44,
+  "last": 44,
+  "reason": null,
+  "lessons": [
+   "00.02"
+  ]
+ },
+ {
+  "source": "client/src/components/ThemeToggle.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 45,
+  "last": 47,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ThemeToggle.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.01.md",
+  "first": 48,
+  "last": 48,
+  "reason": null,
+  "lessons": [
+   "00.01"
+  ]
+ },
+ {
+  "source": "client/src/components/ThemeToggle.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 49,
+  "last": 53,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ThemeToggle.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.11.md",
+  "first": 54,
+  "last": 54,
+  "reason": null,
+  "lessons": [
+   "01.11"
+  ]
+ },
+ {
+  "source": "client/src/components/ThemeToggle.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 55,
+  "last": 97,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/UserProfile.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 129,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/VoiceInput.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 122,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/background-paths.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 190,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/beams-background.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 164,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/content-section.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 62,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/features-section.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 163,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/footer.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 96,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/hero-section-skeleton.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 47,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/hero-section.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 33,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/hero-section.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.15.md",
+  "first": 34,
+  "last": 40,
+  "reason": null,
+  "lessons": [
+   "01.15"
+  ]
+ },
+ {
+  "source": "client/src/components/hero-section.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 41,
+  "last": 154,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/hero5-header.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 16,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/hero5-header.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.14.md",
+  "first": 17,
+  "last": 21,
+  "reason": null,
+  "lessons": [
+   "01.14"
+  ]
+ },
+ {
+  "source": "client/src/components/hero5-header.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 22,
+  "last": 82,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/logo.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 16,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/theme-toggle.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 48,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/motion-primitives/animated-group.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 152,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/motion-primitives/text-effect.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 293,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/accordion.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 56,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/alert-dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 139,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/alert.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 59,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/aspect-ratio.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 5,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/avatar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 48,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/badge.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 36,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/breadcrumb.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 115,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/button.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 56,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/calendar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 64,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/card-deal.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 463,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/card.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 79,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/carousel.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 260,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/chart.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 13,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/chart.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.06.md",
+  "first": 14,
+  "last": 15,
+  "reason": null,
+  "lessons": [
+   "02.06"
+  ]
+ },
+ {
+  "source": "client/src/components/ui/chart.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 16,
+  "last": 363,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/checkbox.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 28,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/collapsible.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 9,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/command.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 153,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/context-menu.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 198,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/dialog.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 120,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/drawer.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 116,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/dropdown-menu.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 198,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/form.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 176,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/hover-card.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 27,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/input-otp.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 71,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/input.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 25,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/label.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 24,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/menubar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 234,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/navigation-menu.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 128,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/pagination.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 117,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/popover.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 29,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/progress.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 26,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/radio-group.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 42,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/resizable.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 43,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/scroll-area.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 46,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/select.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 158,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/separator.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 29,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/sheet.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 138,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/sidebar.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 762,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/skeleton.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 35,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/slider.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 26,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/switch.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 27,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/table.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 117,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/tabs.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 53,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/text-generate-effect.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 62,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/textarea.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 24,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/toast.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 127,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/toaster.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 33,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/toggle-group.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 59,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/toggle.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 43,
+  "reason": null
+ },
+ {
+  "source": "client/src/components/ui/tooltip.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 28,
+  "reason": null
+ },
+ {
+  "source": "client/src/contexts/ThemeProvider.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2,
+  "reason": null
+ },
+ {
+  "source": "client/src/contexts/ThemeProvider.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.01.md",
+  "first": 3,
+  "last": 3,
+  "reason": null,
+  "lessons": [
+   "02.01"
+  ]
+ },
+ {
+  "source": "client/src/contexts/ThemeProvider.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 4,
+  "last": 43,
+  "reason": null
+ },
+ {
+  "source": "client/src/contexts/ThemeProvider.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.01.md",
+  "first": 44,
+  "last": 44,
+  "reason": null,
+  "lessons": [
+   "02.01"
+  ]
+ },
+ {
+  "source": "client/src/contexts/ThemeProvider.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 45,
+  "last": 83,
+  "reason": null
+ },
+ {
+  "source": "client/src/hooks/use-mobile.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 19,
+  "reason": null
+ },
+ {
+  "source": "client/src/hooks/use-toast.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 10,
+  "reason": null
+ },
+ {
+  "source": "client/src/hooks/use-toast.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.03.md",
+  "first": 11,
+  "last": 16,
+  "reason": null,
+  "lessons": [
+   "02.03"
+  ]
+ },
+ {
+  "source": "client/src/hooks/use-toast.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 17,
+  "last": 139,
+  "reason": null
+ },
+ {
+  "source": "client/src/hooks/use-toast.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.03.md",
+  "first": 140,
+  "last": 140,
+  "reason": null,
+  "lessons": [
+   "02.03"
+  ]
+ },
+ {
+  "source": "client/src/hooks/use-toast.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 141,
+  "last": 191,
+  "reason": null
+ },
+ {
+  "source": "client/src/lib/auth-storage.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 101,
+  "reason": null
+ },
+ {
+  "source": "client/src/lib/queryClient.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 9,
+  "reason": null
+ },
+ {
+  "source": "client/src/lib/queryClient.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.06.md",
+  "first": 10,
+  "last": 14,
+  "reason": null,
+  "lessons": [
+   "02.06"
+  ]
+ },
+ {
+  "source": "client/src/lib/queryClient.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 15,
+  "last": 57,
+  "reason": null
+ },
+ {
+  "source": "client/src/lib/theme-animations.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 10,
+  "reason": null
+ },
+ {
+  "source": "client/src/lib/theme-animations.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.03.md",
+  "first": 11,
+  "last": 12,
+  "reason": null,
+  "lessons": [
+   "02.03"
+  ]
+ },
+ {
+  "source": "client/src/lib/theme-animations.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 13,
+  "last": 25,
+  "reason": null
+ },
+ {
+  "source": "client/src/lib/theme-animations.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.03.md",
+  "first": 26,
+  "last": 33,
+  "reason": null,
+  "lessons": [
+   "02.03"
+  ]
+ },
+ {
+  "source": "client/src/lib/theme-animations.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 34,
+  "last": 106,
+  "reason": null
+ },
+ {
+  "source": "client/src/lib/utils.ts",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.12.md",
+  "first": 1,
+  "last": 6,
+  "reason": null,
+  "lessons": [
+   "01.12"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.03.md",
+  "first": 1,
+  "last": 6,
+  "reason": null,
+  "lessons": [
+   "01.03"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 7,
+  "last": 7,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "first": 8,
+  "last": 10,
+  "reason": null,
+  "lessons": [
+   "01.06"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 11,
+  "last": 17,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "first": 18,
+  "last": 19,
+  "reason": null,
+  "lessons": [
+   "01.06"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 20,
+  "last": 22,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "first": 23,
+  "last": 25,
+  "reason": null,
+  "lessons": [
+   "01.06"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 26,
+  "last": 45,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.03.md",
+  "first": 46,
+  "last": 52,
+  "reason": null,
+  "lessons": [
+   "01.03"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 53,
+  "last": 67,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.04.md",
+  "first": 68,
+  "last": 72,
+  "reason": null,
+  "lessons": [
+   "01.04"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 73,
+  "last": 125,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "first": 126,
+  "last": 128,
+  "reason": null,
+  "lessons": [
+   "01.06"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 129,
+  "last": 288,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.06.md",
+  "first": 289,
+  "last": 294,
+  "reason": null,
+  "lessons": [
+   "01.06"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.css",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 295,
+  "last": 320,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 80,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.06.md",
+  "first": 81,
+  "last": 81,
+  "reason": null,
+  "lessons": [
+   "02.06"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 82,
+  "last": 205,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.05.md",
+  "first": 206,
+  "last": 209,
+  "reason": null,
+  "lessons": [
+   "01.05"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 210,
+  "last": 232,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.02.md",
+  "first": 233,
+  "last": 233,
+  "reason": null,
+  "lessons": [
+   "01.02"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 234,
+  "last": 266,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.02.md",
+  "first": 267,
+  "last": 267,
+  "reason": null,
+  "lessons": [
+   "01.02"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 268,
+  "last": 268,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.02.md",
+  "first": 269,
+  "last": 270,
+  "reason": null,
+  "lessons": [
+   "01.02"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-page.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 271,
+  "last": 324,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-panel.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 57,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/auth-panel.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/01-html-css-javascript/01.05.md",
+  "first": 58,
+  "last": 58,
+  "reason": null,
+  "lessons": [
+   "01.05"
+  ]
+ },
+ {
+  "source": "client/src/pages/auth-panel.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 59,
+  "last": 98,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/chat-dashboard.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 14,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/chat-dashboard.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.04.md",
+  "first": 15,
+  "last": 19,
+  "reason": null,
+  "lessons": [
+   "02.04"
+  ]
+ },
+ {
+  "source": "client/src/pages/chat-dashboard.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 20,
+  "last": 69,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/chat-dashboard.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.04.md",
+  "first": 70,
+  "last": 75,
+  "reason": null,
+  "lessons": [
+   "02.04"
+  ]
+ },
+ {
+  "source": "client/src/pages/chat-dashboard.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 76,
+  "last": 81,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/chat-dashboard.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.13.md",
+  "first": 82,
+  "last": 82,
+  "reason": null,
+  "lessons": [
+   "00.13"
+  ]
+ },
+ {
+  "source": "client/src/pages/chat-dashboard.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 83,
+  "last": 86,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/chat-dashboard.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.13.md",
+  "first": 87,
+  "last": 87,
+  "reason": null,
+  "lessons": [
+   "00.13"
+  ]
+ },
+ {
+  "source": "client/src/pages/chat-dashboard.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 88,
+  "last": 297,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/home.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 14,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/home.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.07.md",
+  "first": 15,
+  "last": 15,
+  "reason": null,
+  "lessons": [
+   "00.07"
+  ]
+ },
+ {
+  "source": "client/src/pages/home.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 16,
+  "last": 115,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/loading.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 49,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/login.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 5,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/not-found.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 21,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/sign-up.tsx",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2,
+  "reason": null
+ },
+ {
+  "source": "client/src/pages/sign-up.tsx",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/02-typescript-programming/02.06.md",
+  "first": 3,
+  "last": 5,
+  "reason": null,
+  "lessons": [
+   "02.06"
+  ]
+ },
+ {
+  "source": "python-clients/.gitignore",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 188,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/.gitmodules",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 4,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/Acknowledgments.txt",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 663,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/LICENSE",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 19,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/MANIFEST.in",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 3,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/README.md",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 213,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/SECURITY.md",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 24,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/requirements.txt",
+  "status": "partially explained",
+  "verification": "exact excerpt",
+  "explanation": "volumes/00-computer-foundations/00.11.md",
+  "first": 1,
+  "last": 3,
+  "reason": "upstream or generated, review integration",
+  "lessons": [
+   "00.11"
+  ]
+ },
+ {
+  "source": "python-clients/setup.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 152,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/data/examples/de-DE_sample.wav",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "python-clients/data/examples/en-US_AntiBERTa_for_word_boosting_testing.wav",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "python-clients/data/examples/en-US_percent.wav",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "python-clients/data/examples/en-US_sample.wav",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "python-clients/data/examples/es-US_sample.wav",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "python-clients/data/examples/punctuation_queries.txt",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 3,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/data/examples/qa_contexts.txt",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/data/examples/qa_questions.txt",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/data/examples/ru-RU_sample.wav",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "python-clients/data/examples/token_queries.txt",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 1,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/data/nlp_test_metrics/flatCar.eval.tsv",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 41320,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/data/nlp_test_metrics/flatPOI.eval.tsv",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 760,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/data/nlp_test_metrics/weather.eval.tsv",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 6500,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/data/nlp_test_metrics/weather.fixed.eval.small.tsv",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 50,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/data/nlp_test_metrics/weather.fixed.eval.tsv",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 6500,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/riva/client/__init__.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 43,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/riva/client/argparse_utils.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 110,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/riva/client/asr.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 445,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/riva/client/audio_io.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 143,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/riva/client/auth.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 71,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/riva/client/health.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": 0,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "python-clients/riva/client/nlp.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 402,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/riva/client/nmt.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 184,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/riva/client/package_info.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 26,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/riva/client/tts.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 152,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/riva/client/proto/__init__.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": 0,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "python-clients/scripts/__init__.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/asr/__init__.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/asr/riva_streaming_asr_client.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 135,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/asr/transcribe_file.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 148,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/asr/transcribe_file_offline.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 91,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/asr/transcribe_mic.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 93,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/nlp/__init__.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/nlp/punctuation_client.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 170,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/nmt/__init__.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/nmt/nmt.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 154,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/nmt/nmt_speech_to_speech.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 98,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/nmt/nmt_speech_to_text.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 100,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/tts/__init__.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/scripts/tts/talk.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 192,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/README.md",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 32,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/asr.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 33,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/export_server_vars.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 14,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/helpers.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 13,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/init_server_cli_params.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 14,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/launch_all_scripts_testing.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 16,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/nlp.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 42,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/prepare_test_output_dir.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 7,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/test_functions.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 26,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/tts.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 28,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/asr/define_test_control_vars.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 18,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/asr/test_functions.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 135,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/asr/test_riva_streaming_asr_client.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 126,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/asr/test_transcribe_file.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 71,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/asr/test_transcribe_file_offline.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 18,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/asr/test_transcribe_mic.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 15,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/asr/reference_outputs/test_riva_streaming_asr_client/time_stamps_AntiBERTa.txt",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 28,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/nlp/test_eval_intent_slot.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 50,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/nlp/test_functions.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 43,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/nlp/test_intentslot_client.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 143,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/nlp/test_ner_client.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 53,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/nlp/test_punctuation_client.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 101,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/nlp/test_qa_client.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 14,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/nlp/test_text_classify_client.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 18,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/nlp/reference_outputs/eval_intent_slot_small_metrics.txt",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 20,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/tts/test_talk.sh",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 88,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/integration/tts/reference_outputs/2_phrases.wav",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "binary or empty"
+ },
+ {
+  "source": "python-clients/tests/unit/__init__.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 2,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/unit/helpers.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 12,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/unit/test_asr.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 94,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/unit/test_auth.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 26,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/unit/test_nlp.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 218,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tests/unit/test_tts.py",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 117,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tutorials/ASR.ipynb",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 609,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tutorials/NLP.ipynb",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 651,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "python-clients/tutorials/TTS.ipynb",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 380,
+  "reason": "upstream or generated, review integration"
+ },
+ {
+  "source": "scripts/commit_changes_to_github.sh",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 172,
+  "reason": null
+ },
+ {
+  "source": "server/.env.example",
+  "status": "excluded",
+  "verification": "pending",
+  "explanation": null,
+  "first": null,
+  "last": null,
+  "reason": "private metadata only"
+ },
+ {
+  "source": "server/index.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 69,
+  "reason": null
+ },
+ {
+  "source": "server/routes.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 378,
+  "reason": null
+ },
+ {
+  "source": "server/storage.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 38,
+  "reason": null
+ },
+ {
+  "source": "server/vite.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 94,
+  "reason": null
+ },
+ {
+  "source": "shared/schema.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 17,
+  "reason": null
+ },
+ {
+  "source": "shared/services/document-service.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 409,
+  "reason": null
+ },
+ {
+  "source": "shared/types/blob-stream.d.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 11,
+  "reason": null
+ },
+ {
+  "source": "shared/types/next.d.ts",
+  "status": "pending",
+  "verification": "pending",
+  "explanation": null,
+  "first": 1,
+  "last": 23,
+  "reason": null
+ }
+]
